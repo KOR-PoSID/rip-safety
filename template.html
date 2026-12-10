@@ -6,61 +6,80 @@
 <meta name="theme-color" content="#0f3a61">
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="출장안전">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>국외출장 안전 안내</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: 출장자가 문자 링크로 한 손에 들고 보는 공적 안내 — 차분하고 즉시 행동 가능하게
+/* VOICE: 출장자가 문자 링크로 한 손에 들고 보는 공적 안내 — 차분하고 바로 행동할 수 있게
    IDEA: 휴대폰 속 '안전 탑승권' — 경보 색 띠가 붙은 카드, 하단 탭은 여행 앱처럼
-   PICTURE: 첫 화면의 경보 카드(단계 숫자 + 국가명 + 색 띠)
+   PICTURE: 국가 선택 후 첫 화면의 경보 카드(단계 숫자 + 국가명 + 요약 3칸 + 빠른 버튼)
    COLOUR and TYPE: 여권 남청 헤더, 흰 카드, 외교부 경보 4색만 강조 / IBM Plex Sans KR
-   LAYOUT: 고정 헤더(검색) → 탭별 한 화면 → 하단 고정 탭 5개, PC에서는 가운데 480px 기둥 */
+   LAYOUT: 헤더(검색) → 탭별 한 화면 → 하단 고정 탭 5개, PC에서는 가운데 520px 기둥 */
 :root{color-scheme:light dark;
 --bg:light-dark(#eef1f4,#0b131b);--paper:light-dark(#fff,#15212d);--ink:light-dark(#13202d,#e8eef4);
---muted:light-dark(#5a6a7a,#9db0c2);--line:light-dark(#dfe5ea,#283a4c);--soft:light-dark(#f3f6f8,#1b2a39);
---brand:#0f3a61;--accent:light-dark(#c8382b,#ff7a6b);--link:light-dark(#2b4b9b,#9bb8ff);
+--muted:light-dark(#5a6a7a,#9db0c2);--line:light-dark(#e1e6eb,#283a4c);--soft:light-dark(#f3f6f8,#1b2a39);
+--brand:#0f3a61;--brand-soft:light-dark(#e6eef6,#17304a);--accent:light-dark(#c8382b,#ff7a6b);--link:light-dark(#2b4b9b,#9bb8ff);
 --l0:#6b7a88;--l1:#2b4b9b;--l2:#e2aa00;--l3:#cf3a2c;--l4:#121212;--sp:#e06f14;
 --tabh:64px;--safe:env(safe-area-inset-bottom,0px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
 a{color:var(--link)}
 h1,h2,h3{margin:0;line-height:1.25}
 .app{max-width:520px;margin:0 auto;min-height:100vh;background:var(--bg);padding-bottom:calc(var(--tabh) + var(--safe) + 16px)}
 /* 헤더 */
-.top{position:relative;z-index:10;background:var(--brand);color:#f2f6fa;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 12px}
-.top .org{font-size:13px;opacity:.85}
-.top h1{font-size:21px;margin:2px 0 10px}
+.top{background:var(--brand);color:#f2f6fa;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 14px}
+.top .org{font-size:12px;opacity:.8;letter-spacing:.02em}
+.top h1{font-size:20px;margin:2px 0 12px}
 .search{position:relative}
-.search input{width:100%;height:48px;border-radius:12px;border:0;padding:0 14px;font-size:16px;background:#fff;color:#13202d}
+.search svg{position:absolute;left:14px;top:14px;width:20px;height:20px;color:#7a8a9a;pointer-events:none}
+.search input{width:100%;height:48px;border-radius:12px;border:0;padding:0 14px 0 42px;font-size:16px;background:#fff;color:#13202d}
 .search input:focus-visible{outline:3px solid #8fc1ff;outline-offset:1px}
-.sug{position:absolute;left:0;right:0;top:52px;background:var(--paper);color:var(--ink);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.3);overflow:hidden;max-height:60vh;overflow-y:auto}
-.sug button{display:flex;justify-content:space-between;gap:10px;width:100%;min-height:50px;padding:10px 14px;border:0;border-top:1px solid var(--line);background:none;text-align:left}
+.sug{position:absolute;left:0;right:0;top:52px;background:var(--paper);color:var(--ink);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.3);overflow:hidden;max-height:60vh;overflow-y:auto;z-index:15}
+.sug button{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:10px 14px;border:0;border-top:1px solid var(--line);background:none;text-align:left}
 .sug button:first-child{border-top:0}
-.sug small{color:var(--muted);white-space:nowrap}
-.cur{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font-size:14px}
+.sug span.k{flex:1}
+.sug small{color:var(--muted);white-space:nowrap;font-size:13px}
+.cur{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;font-size:14px}
 .cur b{font-size:16px}
-.cur button{min-height:36px;padding:4px 12px;border-radius:18px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff}
-.sample{background:var(--accent);color:#fff;font-size:13px;font-weight:600;padding:8px 16px}
+.cur button{min-height:36px;padding:4px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font-size:14px}
+.notice{font-size:13px;font-weight:600;padding:8px 16px;color:#fff}
+.notice.sample{background:var(--accent)}.notice.off{background:#3d4b59}
 main{padding:14px 12px 0}
 .view[hidden]{display:none}
 .card{background:var(--paper);border-radius:16px;padding:16px;margin-bottom:12px}
-.card h2{font-size:18px;margin-bottom:10px}
-.card h3{font-size:14px;color:var(--muted);font-weight:600;margin-bottom:8px}
+.card h2{font-size:18px;margin-bottom:6px}
+.card h3{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);font-weight:600;margin-bottom:10px}
 .sub{color:var(--muted);font-size:14px;margin:0 0 12px}
-.empty{color:var(--muted);font-size:15px}
-/* 국가 선택 화면 */
+.empty{color:var(--muted);font-size:15px;margin:0}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;display:inline-block}
+/* 저장된 출장 */
+.saved{display:flex;align-items:center;gap:12px;background:var(--brand-soft);border:1px solid color-mix(in srgb,var(--brand) 25%,transparent)}
+.saved .t{flex:1}
+.saved b{display:block;font-size:17px}
+.saved small{color:var(--muted);font-size:13px}
+.saved .go{min-height:42px;padding:6px 14px;border-radius:12px;border:0;background:var(--brand);color:#fff;font-weight:600;white-space:nowrap}
+.linkbtn{border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;padding:6px 0;min-height:32px}
+/* 국가 선택 */
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.grid button{min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:600}
+.grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:68px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:700;font-size:16px;padding:6px}
+.grid button small{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:400;color:var(--muted)}
 .sel{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);padding:0 10px;font-size:16px;margin-top:10px}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.feat div{background:var(--soft);border-radius:12px;padding:12px;font-size:14px;line-height:1.45}
+.feat b{display:block;font-size:15px;margin-bottom:2px}
 /* 경보 카드 */
-.pass{border-radius:18px;overflow:hidden;background:var(--paper);margin-bottom:12px;box-shadow:0 6px 20px rgba(10,30,50,.12)}
-.band{display:flex;align-items:center;gap:14px;padding:16px;color:#fff;position:relative}
+.pass{border-radius:18px;overflow:hidden;background:var(--paper);margin-bottom:12px;box-shadow:0 8px 24px rgba(10,30,50,.12)}
+.band{display:flex;align-items:center;gap:14px;padding:16px 16px 18px;color:#fff;position:relative}
 .band::after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;border-bottom:3px dotted var(--paper)}
-.band .no{font-size:52px;font-weight:700;line-height:1;min-width:44px;text-align:center}
-.band .no.t{font-size:30px}
+.band .no{font-size:52px;font-weight:700;line-height:1;min-width:48px;text-align:center}
+.band .no.t{font-size:28px}
 .band small{display:block;font-size:12px;opacity:.85}
 .band .lv{font-size:17px;font-weight:700;line-height:1.35}
 .l0{background:var(--l0)}.l1{background:var(--l1)}.l2{background:var(--l2);color:#1d1600}.l3{background:var(--l3)}.l4{background:var(--l4)}.sp{background:var(--sp)}
@@ -68,26 +87,40 @@ main{padding:14px 12px 0}
 .cname{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .cname h2{font-size:28px}
 .cname span{color:var(--muted);font-size:14px}
-.badge{display:block;margin-top:10px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--sp) 14%,transparent);border-left:4px solid var(--sp);font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.chip{display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;border-radius:17px;background:var(--soft);border:1px solid var(--line);font-size:14px;font-weight:600}
+.badge{display:block;margin-top:10px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--sp) 13%,transparent);border-left:4px solid var(--sp);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.facts div{background:var(--soft);border-radius:12px;padding:10px 6px;text-align:center}
+.facts b{display:block;font-size:20px;line-height:1.2}
+.facts small{color:var(--muted);font-size:12px}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.quick button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
+.quick button.red{background:var(--accent);border-color:var(--accent);color:#fff}
+.quick svg{width:18px;height:18px}
 ul.list{margin:0;padding:0;list-style:none}
 ul.list li{padding:10px 0;border-top:1px solid var(--line)}
 ul.list li:first-child{border-top:0;padding-top:0}
+ul.list li:last-child{padding-bottom:0}
 .reg{display:flex;gap:10px}
-.dot{flex:none;width:12px;height:12px;border-radius:50%;margin-top:6px}
+.reg .dot{width:12px;height:12px;margin-top:6px}
 .date{color:var(--muted);font-size:13px;white-space:nowrap}
 .addr{color:var(--muted);font-size:13px}
-.rmap{margin:0}
+.rmap{margin:14px 0 0}
 .rmap img{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;display:block}
 .rmap figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:600;text-decoration:none;color:var(--ink);margin-top:10px;padding:8px 12px;text-align:center}
 .btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
 .btn.red{background:var(--accent);border-color:var(--accent);color:#fff}
-.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.btns .btn{margin-top:8px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.row2 .btn{margin-top:8px}
+/* 예방접종 */
+.vac{display:flex;gap:10px;padding:12px;border-radius:12px;background:var(--soft);margin-top:8px}
+.vac:first-of-type{margin-top:0}
+.vac .tag{flex:none;align-self:flex-start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--brand);color:#fff}
+.vac b{display:block}
+.vac span{font-size:14px}
+/* 공관 */
 .emb{padding:12px;border:1px solid var(--line);border-radius:12px;margin-top:10px}
-.emb:first-child{margin-top:0}
+.emb:first-of-type{margin-top:0}
 .emb b{display:block}
 .emb .num{font-size:14px;margin-top:4px}
 details.more{margin-top:10px}
@@ -95,22 +128,27 @@ details.more summary{min-height:44px;display:flex;align-items:center;color:var(-
 /* 귀국 후 */
 .dlabel{display:grid;gap:6px;font-weight:600}
 .dlabel input{height:52px;border-radius:12px;border:1px solid var(--line);background:var(--soft);padding:0 12px;font-size:17px;width:100%}
-.hero{margin-top:14px;padding:14px;border-radius:14px;background:var(--soft)}
-.hero strong{display:block;font-size:26px;line-height:1.2}
+.keep{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-top:6px;min-height:32px}
+.hero{margin-top:12px;padding:16px;border-radius:14px;background:var(--brand-soft)}
+.hero strong{display:block;font-size:26px;line-height:1.2;margin:2px 0}
 .hero span{color:var(--muted);font-size:14px}
+.meter{height:8px;border-radius:4px;background:color-mix(in srgb,var(--brand) 15%,transparent);overflow:hidden;margin-top:10px}
+.meter i{display:block;height:100%;background:var(--brand)}
 .dz{padding:12px;border:1px solid var(--line);border-radius:12px;margin-top:10px}
 .dz .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .dz b{font-size:16px}
 .dz .end{font-weight:700;white-space:nowrap}
 .dz small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
-.dz.done{opacity:.55}
-.warn{margin:12px 0 0;padding:12px 14px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0;font-size:15px}
+.dz.done{opacity:.5}
+.warn{margin:0;padding:12px 14px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0;font-size:15px}
+.warn+.warn,.btn+.warn{margin-top:12px}
 /* 체크리스트 */
 .chk{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
 .chk:first-of-type{border-top:0}
 .chk input{width:24px;height:24px;flex:none;margin-top:1px;accent-color:var(--l1)}
 .chk small{display:block;color:var(--muted);font-size:13px}
-.prog{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;margin:4px 0 10px}
+.prog{display:flex;align-items:center;gap:10px;margin:2px 0 8px;font-size:13px;color:var(--muted)}
+.prog .bar{flex:1;height:8px;border-radius:4px;background:var(--soft);overflow:hidden}
 .prog i{display:block;height:100%;background:var(--l1);width:0;transition:width .2s}
 /* 행동요령 */
 details.acc{border-top:1px solid var(--line)}
@@ -124,25 +162,27 @@ summary::-webkit-details-marker{display:none}
 /* 긴급 */
 .call{display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--paper);text-decoration:none;color:var(--ink);margin-bottom:10px;min-height:72px}
 .call .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff}
+.call>span:last-child{display:block;color:var(--ink)}
 .call b{display:block;font-size:16px}
 .call span span{display:block;font-size:14px;color:var(--muted)}
-.call>span:last-child{display:block;color:var(--ink)}
 .call span .n{color:var(--ink);font-weight:700;font-size:17px;white-space:nowrap}
 .call.off{opacity:.6}
-.foot{color:var(--muted);font-size:12px;padding:6px 4px 10px}
+.foot{color:var(--muted);font-size:12px;padding:6px 4px 10px;margin:0}
 /* 하단 탭 */
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:1px solid var(--line);padding-bottom:var(--safe)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:1px solid var(--line);padding-bottom:var(--safe);box-shadow:0 -4px 16px rgba(10,30,50,.06)}
 .tabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:var(--tabh)}
-.tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;color:var(--muted);padding:0}
+.tabs button{position:relative;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;color:var(--muted);padding:0}
 .tabs button svg{width:24px;height:24px}
 .tabs button[aria-selected=true]{color:var(--brand);font-weight:700}
+.tabs button[aria-selected=true]::before{content:"";position:absolute;top:0;left:50%;width:28px;height:3px;margin-left:-14px;border-radius:0 0 3px 3px;background:currentColor}
 :root[data-theme=dark] .tabs button[aria-selected=true]{color:#9bb8ff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-selected=true]{color:#9bb8ff}}
 .tabs button.sos{color:var(--accent)}
 .lb{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:30;display:flex;align-items:center;justify-content:center;padding:10px}
 .lb img{max-width:100%;max-height:100%;background:#fff}
-.toast{position:fixed;left:50%;bottom:calc(var(--tabh) + var(--safe) + 14px);transform:translateX(-50%);background:#13202d;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;z-index:40}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
 @media(min-width:560px){body{background:light-dark(#dfe5ea,#070d13)}}
+@media(max-width:350px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.facts b{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){.pass{animation:in .3s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
 </style>
 </head>
@@ -152,28 +192,29 @@ summary::-webkit-details-marker{display:none}
     <div class="org">우체국금융개발원 안전보건관리팀</div>
     <h1>국외출장 안전·건강 안내</h1>
     <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       <label for="q" style="position:absolute;left:-9999px">출장 국가 검색</label>
       <input id="q" type="search" placeholder="출장 국가 검색 (예: 베트남)" autocomplete="off" enterkeyhint="search">
       <div id="sug" class="sug" hidden></div>
     </div>
     <div id="cur" class="cur" hidden></div>
   </header>
-  <div id="sampleNote" class="sample" hidden>예시 데이터입니다. 실제 정보가 아니므로 출장 판단에 쓰지 마십시오.</div>
+  <div id="sampleNote" class="notice sample" hidden>예시 데이터입니다. 실제 정보가 아니므로 출장 판단에 쓰지 마십시오.</div>
+  <div id="offNote" class="notice off" hidden>인터넷 연결 없음 · 마지막으로 저장된 정보를 보여주고 있습니다</div>
 
   <main>
-    <!-- 국가 정보 -->
     <section class="view" id="v-info"></section>
 
-    <!-- 귀국 후 -->
     <section class="view" id="v-health" hidden>
       <div class="card">
         <h2>귀국 후 건강관리</h2>
         <p class="sub">귀국일을 넣으면 감염병별 잠복기가 끝나는 날을 알려드립니다.</p>
         <label class="dlabel" for="ret">귀국일<input id="ret" type="date"></label>
+        <div class="keep" id="keep" hidden><span>이 휴대폰에 저장됨 · 다시 열어도 그대로 보입니다</span><button class="linkbtn" id="clearTrip">지우기</button></div>
         <div id="res"></div>
       </div>
       <div class="card">
-        <p class="warn" style="margin-top:0"><b>잠복기 중 발열·설사·발진·기침이 생기면</b> 질병관리청 콜센터 1339에 먼저 상담하고, 병원에 갈 때 출장 국가를 꼭 알리십시오.</p>
+        <p class="warn"><b>잠복기 중 발열·설사·발진·기침이 생기면</b> 질병관리청 콜센터 1339에 먼저 상담하고, 병원에 갈 때 출장 국가를 꼭 알리십시오.</p>
         <a class="btn red" href="tel:1339">1339 전화 상담</a>
         <p class="warn"><b>입국할 때</b> 검역관리지역을 방문(경유 포함)했고 증상이 있으면 Q-CODE 또는 건강상태질문서를 제출하십시오. 중점검역관리지역은 증상이 없어도 제출해야 합니다.</p>
         <p class="sub" style="margin:12px 0 0">감염병 목록은 질병관리청 검역관리지역 지정 기준입니다. 말라리아 등 그 밖의 질환은 여행건강알림e에서 확인하십시오.</p>
@@ -181,12 +222,11 @@ summary::-webkit-details-marker{display:none}
       </div>
     </section>
 
-    <!-- 출국 전 -->
     <section class="view" id="v-prep" hidden>
+      <div id="prepVac"></div>
       <div class="card" id="checks">
         <h2>출국 전 점검</h2>
-        <p class="sub">체크한 항목은 이 휴대폰에만 저장됩니다.</p>
-        <div class="prog"><i id="progBar"></i></div>
+        <div class="prog"><span class="bar"><i id="progBar"></i></span><span id="progTxt">0/8</span></div>
         <label class="chk"><input type="checkbox" data-k="c1"><span>여행경보·안전공지 확인<small>이 페이지와 외교부 해외안전여행에서 최신 정보 확인</small></span></label>
         <label class="chk"><input type="checkbox" data-k="c2"><span>예방접종·예방약 상담<small>출국 최소 2주 전, 여행건강알림e·해외여행클리닉</small></span></label>
         <label class="chk"><input type="checkbox" data-k="c3"><span>여행자보험 확인<small>해외 의료비·긴급 이송 보장 여부</small></span></label>
@@ -194,11 +234,11 @@ summary::-webkit-details-marker{display:none}
         <label class="chk"><input type="checkbox" data-k="c5"><span>여권 사본·사진 2매 따로 보관<small>분실 시 재발급·여행증명서 신청에 필요</small></span></label>
         <label class="chk"><input type="checkbox" data-k="c6"><span>상비약·복용약 준비<small>복용 중인 약은 영문 처방전 또는 약품명 메모</small></span></label>
         <label class="chk"><input type="checkbox" data-k="c7"><span>일정·숙소를 기관과 공유<small>비상 시 연락이 닿도록 숙소 주소·연락처 전달</small></span></label>
-        <label class="chk"><input type="checkbox" data-k="c8"><span>긴급연락처 저장<small>'긴급' 탭 번호를 휴대폰 연락처에 저장</small></span></label>
+        <label class="chk"><input type="checkbox" data-k="c8"><span>이 페이지를 홈 화면에 추가<small>브라우저 메뉴 → '홈 화면에 추가'. 해외에서 인터넷이 끊겨도 열립니다</small></span></label>
+        <p class="sub" style="margin:8px 0 0">체크한 항목은 이 휴대폰에만 저장됩니다.</p>
       </div>
     </section>
 
-    <!-- 행동요령 -->
     <section class="view" id="v-guide" hidden>
       <div class="card">
         <h2>상황별 행동요령</h2>
@@ -240,16 +280,15 @@ summary::-webkit-details-marker{display:none}
       </div>
     </section>
 
-    <!-- 긴급 -->
     <section class="view" id="v-sos" hidden>
       <div id="sosCountry"></div>
-      <a class="call" href="tel:+80021000404"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·무료)</b><span class="n">+800-2100-0404</span><span>해외 사건·사고, 7개 국어 통역</span></span></a>
-      <a class="call" href="tel:+82232100404"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·유료)</b><span class="n">+82-2-3210-0404</span><span>무료 번호가 안 될 때</span></span></a>
+      <a class="call" href="tel:+80021000404"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·무료)</b><span class="n">+800-2100-0404</span><span>해외 사건·사고, 7개 국어 통역</span></span></a>
+      <a class="call" href="tel:+82232100404"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·유료)</b><span class="n">+82-2-3210-0404</span><span>무료 번호가 안 될 때</span></span></a>
       <a class="call" href="tel:+82443200119"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span><span><b>재외국민 응급의료상담 (소방청)</b><span class="n">+82-44-320-0119</span><span>24시간 응급의학 전문의 상담</span></span></a>
       <a class="call" href="tel:1339"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span><span><b>질병관리청 콜센터</b><span class="n">1339</span><span>귀국 후 감염병 의심 증상 (국내)</span></span></a>
       <div id="orgCall"></div>
       <a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행 (최신 경보) ↗</a>
-      <p class="foot">해외에서는 번호를 누르면 바로 걸립니다(로밍 요금 발생 가능). 이 화면을 캡처해 두면 인터넷이 안 될 때도 볼 수 있습니다.</p>
+      <p class="foot" style="margin-top:10px">해외에서는 번호를 누르면 바로 걸립니다(로밍 요금 발생 가능). 홈 화면에 추가해 두면 인터넷이 끊겨도 이 화면이 열립니다.</p>
     </section>
     <p class="foot" id="foot"></p>
   </main>
@@ -271,31 +310,39 @@ const $=s=>document.querySelector(s);
 const D=JSON.parse($('#trip-data').textContent);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LV=['경보 없음','1단계 여행유의','2단계 여행자제','3단계 출국권고','4단계 여행금지'];
-const SRC={alarm:'여행경보',special:'특별여행주의보',notice:'경보조정 공지',embassy:'재외공관',quarantine:'검역관리지역'};
+const LVS=['경보 없음','1단계','2단계','3단계','4단계'];
+const SRC=['alarm','special','notice','embassy','quarantine'];
 const W='일월화수목금토';
 const fmt=d=>`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}(${W[d.getDay()]})`;
+const md=d=>`${d.getMonth()+1}.${d.getDate()}(${W[d.getDay()]})`;
 const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null};
 const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
 const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
 const lvl=n=>Math.max(0,Math.min(4,+n||0));
+const PH=`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>`;
 const DATA={};(D.countries||[]).forEach(c=>{DATA[c.iso.toUpperCase()]=c});
 const ALL=JSON.parse($('#country-list').textContent).map(([iso,ko,en,al])=>DATA[iso]?Object.assign({},DATA[iso],{iso,ko,en,al:[al||'',DATA[iso].ko||'',DATA[iso].en||''].join(' '),has:true}):{iso,ko,en,al:al||'',has:false});
 Object.values(DATA).forEach(c=>{if(!ALL.some(a=>a.iso===c.iso.toUpperCase()))ALL.push(Object.assign({al:'',has:true},c))});
 ALL.sort((a,b)=>a.ko.localeCompare(b.ko,'ko'));
 const byIso=iso=>ALL.find(c=>c.iso.toLowerCase()===String(iso||'').toLowerCase());
-const stubOf=c=>{if(!c.has&&D.sample)return{cls:'l0',no:'?',t:'자료 반영 전'};const L=lvl(c.alarm&&c.alarm.level),p=c.alarm&&c.alarm.partial&&L>0;
-  if(c.special&&L<3)return{cls:'sp',no:'특별',t:'특별여행주의보 (2~3단계 사이)'};
-  return{cls:'l'+L,no:L||'–',t:LV[L]+(p?' · 일부 지역':'')}};
+const stubOf=c=>{if(!c.has&&D.sample)return{cls:'l0',no:'?',t:'자료 반영 전',s:'자료 없음'};const L=lvl(c.alarm&&c.alarm.level),p=c.alarm&&c.alarm.partial&&L>0;
+  if(c.special&&L<3)return{cls:'sp',no:'특별',t:'특별여행주의보 (2~3단계 사이)',s:'특별주의보'};
+  return{cls:'l'+L,no:L||'–',t:LV[L]+(p?' · 일부 지역':''),s:LVS[L]+(p?' 일부':'')}};
+const dzOf=c=>(c&&c.diseases||[]).map(k=>D.diseases[k]).filter(Boolean);
 /* 전화번호 → tel: 링크 */
 const telHref=s=>{if(!s)return'';let t=String(s).split(/[,~/]/)[0].replace(/\(0\)/g,'').replace(/[가-힣]/g,'');const plus=/^\s*[+(]/.test(t);const d=t.replace(/[^\d]/g,'');if(d.length<6)return'';return'tel:'+(plus&&!/^0/.test(d)?'+':'')+d};
 const telBtn=(label,num,cls='')=>{const h=telHref(num);return h?`<a class="btn ${cls}" href="${esc(h)}">${esc(label)}</a>`:''};
-let cur=null,tab='info';
+/* 저장 (이 휴대폰에만) */
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let cur=null;
 
 $('#sampleNote').hidden=!D.sample;
-const u=D.updated||{};
-$('#foot').textContent=`자료: 외교부·질병관리청 공공데이터 (기준일 ${Object.keys(SRC).map(k=>u[k]).filter(Boolean).sort().pop()||'-'}). 실시간 정보가 아니므로 출국 직전 외교부 해외안전여행에서 최신 경보를 확인하십시오.`;
+const upd=SRC.map(k=>(D.updated||{})[k]).filter(Boolean).sort().pop()||'';
+$('#foot').textContent=`자료: 외교부·질병관리청 공공데이터 (기준일 ${upd||'-'}). 실시간 정보가 아니므로 출국 직전 외교부 해외안전여행에서 최신 경보를 확인하십시오.`;
+const net=()=>{$('#offNote').hidden=navigator.onLine!==false};net();
+window.addEventListener('online',net);window.addEventListener('offline',net);
 
-function setTab(t){tab=t;
+function setTab(t){
   document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!=='v-'+t);
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t?'true':'false'));
   window.scrollTo(0,0);
@@ -303,98 +350,117 @@ function setTab(t){tab=t;
 function pick(iso){const c=byIso(iso);if(!c)return;$('#q').value='';$('#sug').hidden=true;$('#q').blur();
   if(location.hash.slice(1).toLowerCase()!==c.iso.toLowerCase())location.hash=c.iso.toLowerCase();else{show(c);setTab('info');}}
 
+function tripLeft(t){const c=byIso(t&&t.iso),d=parse(t&&t.ret);if(!c||!d)return null;
+  const mx=Math.max(0,...dzOf(c).filter(x=>x.max!=null).map(x=>x.max));const end=add(d,mx);return{c,d,end,left:Math.round((end-today())/864e5),mx}}
+
 function chooser(){
   const feat=(D.featured||[]).map(byIso).filter(Boolean);
-  return `<div class="card"><h2>출장 국가를 선택하세요</h2><p class="sub">위 검색창에 국가명을 입력하거나 아래에서 고르세요.</p>
-   <div class="grid">${(feat.length?feat:ALL.slice(0,6)).map(c=>`<button data-iso="${esc(c.iso)}">${esc(c.ko)}</button>`).join('')}</div>
+  const t=tripLeft(store.get('trip-saved'));
+  const savedCard=t?`<div class="card saved"><div class="t"><small>저장된 출장</small><b>${esc(t.c.ko)} · 귀국 ${md(t.d)}</b><small>${t.mx?(t.left>=0?`잠복기 관찰 ${t.left}일 남음`:'잠복기 관찰 종료'):'지정 감염병 없음'}</small></div><button class="go" data-iso="${esc(t.c.iso)}">열기</button></div>`:'';
+  return `${savedCard}<div class="card"><h2>출장 국가를 선택하세요</h2><p class="sub">검색창에 국가명을 입력하거나 아래에서 고르세요.</p>
+   <div class="grid">${(feat.length?feat:ALL.slice(0,6)).map(c=>{const s=stubOf(c);return`<button data-iso="${esc(c.iso)}">${esc(c.ko)}<small><span class="dot ${s.cls}"></span>${esc(s.s)}</small></button>`}).join('')}</div>
    <select class="sel" id="all" aria-label="전체 국가 목록"><option value="">전체 국가 목록 (가나다순)</option>${ALL.map(c=>`<option value="${esc(c.iso)}">${esc(c.ko)}</option>`).join('')}</select></div>
-   <div class="card"><h3>이 페이지에서 볼 수 있는 것</h3><ul class="list"><li>여행경보 단계와 위험 지역, 외교부 위험지도</li><li>현지 대한민국 대사관·영사관 전화</li><li>주의 감염병과 귀국 후 잠복기 종료일</li><li>상황별 행동요령과 긴급 전화</li></ul></div>`;
+   <div class="card"><h3>이 페이지에서 볼 수 있는 것</h3><div class="feat">
+     <div><b>여행경보</b>단계·위험 지역·외교부 위험지도</div><div><b>공관 전화</b>대사관·영사관 바로 연결</div>
+     <div><b>감염병</b>예방접종 안내·귀국 후 잠복기</div><div><b>긴급 대응</b>상황별 행동요령·긴급 전화</div></div></div>`;
+}
+
+function vacHtml(c,compact){
+  const v=dzOf(c).filter(d=>d.vac);
+  const list=v.length?v.map(d=>`<div class="vac"><span class="tag">접종</span><span><b>${esc(d.name)}</b>${esc(d.vac)}</span></div>`).join(''):'<p class="empty">검역관리지역 기준으로 따로 안내할 예방접종은 없습니다.</p>';
+  return `<div class="card"><h3>출국 전 예방접종${compact?` · ${esc(c.ko)}`:''}</h3>${list}<p class="sub" style="margin:10px 0 0">A형간염·장티푸스·파상풍 등은 일정과 지역에 따라 출국 2주 전 해외여행클리닉에서 상담하십시오.</p></div>`;
 }
 
 function show(c){
   cur=c||null;
   const V=$('#v-info'),C=$('#cur');
-  if(!c){V.innerHTML=chooser();C.hidden=true;document.title='국외출장 안전 안내';renderSos();calc();return;}
+  const saved=store.get('trip-saved');
+  $('#ret').value=(c&&saved&&saved.iso===c.iso&&saved.ret)||'';
+  if(!c){V.innerHTML=chooser();C.hidden=true;document.title='국외출장 안전 안내';after();return;}
   C.hidden=false;C.innerHTML=`<span>출장 국가 <b>${esc(c.ko)}</b></span><button id="chg">국가 변경</button>`;
   document.title=`${c.ko} 출장 안전 안내`;
   const S=stubOf(c);
-  if(!c.has&&D.sample){V.innerHTML=`<div class="pass"><div class="band ${S.cls}"><div class="no">${S.no}</div><div><small>여행경보</small><div class="lv">${S.t}</div></div></div><div class="pbody"><div class="cname"><h2>${esc(c.ko)}</h2><span>${esc(c.en)}</span></div><p>이 국가는 아직 자료가 반영되지 않았습니다.</p><a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행에서 확인 ↗</a></div></div>`;renderSos();calc();return;}
+  if(!c.has&&D.sample){V.innerHTML=`<div class="pass"><div class="band ${S.cls}"><div class="no">${S.no}</div><div><small>여행경보</small><div class="lv">${S.t}</div></div></div><div class="pbody"><div class="cname"><h2>${esc(c.ko)}</h2><span>${esc(c.en)}</span></div><p>이 국가는 아직 자료가 반영되지 않았습니다.</p><a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행에서 확인 ↗</a></div></div>`;after();return;}
   const regs=(c.alarm&&c.alarm.regions)||[];
-  const dz=(c.diseases||[]).map(k=>D.diseases[k]).filter(Boolean);
-  const em=c.embassy||[];
-  const nts=(c.notices||[]).slice(0,3);
-  const embCard=e=>`<div class="emb"><b>${esc(e.name)}</b><div class="addr">${esc(e.addr)}</div><div class="num">대표 ${esc(e.tel||'-')}${e.emg?` · 긴급 ${esc(e.emg)}`:''}</div><div class="btns">${telBtn('대표 전화',e.tel)}${telBtn('긴급 전화',e.emg,'red')}</div></div>`;
+  const dz=dzOf(c),em=c.embassy||[],nts=(c.notices||[]).slice(0,3);
+  const ud=parse(upd);
+  const embCard=e=>`<div class="emb"><b>${esc(e.name)}</b><div class="addr">${esc(e.addr)}</div><div class="num">대표 ${esc(e.tel||'-')}${e.emg?` · 긴급 ${esc(e.emg)}`:''}</div><div class="row2">${telBtn('대표 전화',e.tel)}${telBtn('긴급 전화',e.emg,'red')}</div></div>`;
   V.innerHTML=`
   <div class="pass">
     <div class="band ${S.cls}"><div class="no ${String(S.no).length>1?'t':''}">${esc(S.no)}</div><div><small>여행경보</small><div class="lv">${esc(S.t)}</div></div></div>
     <div class="pbody">
       <div class="cname"><h2>${esc(c.ko)}</h2><span>${esc(c.en)}</span></div>
       ${c.special?`<span class="badge"><b>특별여행주의보 지역</b><br>${esc(c.special.note||'발령 중')}</span>`:''}
-      ${dz.length?`<div class="chips">${dz.map(d=>`<span class="chip">${esc(d.name)}</span>`).join('')}</div>`:''}
+      <div class="facts"><div><b>${dz.length}</b><small>주의 감염병</small></div><div><b>${em.length}</b><small>현지 공관</small></div><div><b>${ud?`${ud.getMonth()+1}.${ud.getDate()}`:'-'}</b><small>자료 기준일</small></div></div>
+      <div class="quick"><button class="red" data-tab="sos">${PH}긴급 전화</button><button data-go="health">귀국 후 관리</button></div>
     </div>
   </div>
-  <div class="card"><h3>지역별 여행경보</h3><ul class="list">${regs.length?regs.map(r=>`<li class="reg"><span class="dot l${lvl(r.level)}"></span><span><b>${esc(LV[lvl(r.level)])}</b><br>${esc(r.area)}</span></li>`).join(''):(c.special?'<li class="empty">일반 여행경보는 없습니다. 위 특별여행주의보 지역에 특히 유의하십시오.</li>':'<li class="empty">지정된 여행경보가 없습니다. 일반적인 안전 수칙을 지켜 주십시오.</li>')}</ul>
-    ${c.mapImg?`<figure class="rmap" style="margin-top:12px"><img src="${esc(c.mapImg)}" alt="${esc(c.ko)} 외교부 위험지도" loading="lazy" referrerpolicy="no-referrer"><figcaption>외교부 위험지도 · 누르면 크게 보기</figcaption></figure>`:''}
-    ${c.map?`<a class="btn" href="${esc(c.map)}" target="_blank" rel="noopener">위험지도 원본 열기 ↗</a>`:''}
-    <a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 최신 경보 확인 ↗</a></div>
+  <div class="card"><h3>지역별 여행경보</h3><ul class="list">${regs.length?regs.map(r=>`<li class="reg"><span class="dot l${lvl(r.level)}"></span><span><b>${esc(LV[lvl(r.level)])}</b><br>${esc(r.area)}</span></li>`).join(''):`<li class="empty">${c.special?'일반 여행경보는 없습니다. 위 특별여행주의보 지역에 특히 유의하십시오.':'지정된 여행경보가 없습니다. 일반적인 안전 수칙을 지켜 주십시오.'}</li>`}</ul>
+    ${c.mapImg?`<figure class="rmap"><img src="${esc(c.mapImg)}" alt="${esc(c.ko)} 외교부 위험지도" loading="lazy" referrerpolicy="no-referrer"><figcaption>외교부 위험지도 · 누르면 크게 보기</figcaption></figure>`:''}
+    <div class="row2">${c.map?`<a class="btn" href="${esc(c.map)}" target="_blank" rel="noopener">위험지도 원본 ↗</a>`:''}<a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">최신 경보 확인 ↗</a></div></div>
+  ${vacHtml(c)}
   <div class="card"><h3>대한민국 공관</h3>${em.length?em.slice(0,2).map(embCard).join('')+(em.length>2?`<details class="more"><summary>공관 ${em.length-2}곳 더 보기</summary>${em.slice(2).map(embCard).join('')}</details>`:'')+'<p class="addr" style="margin:10px 0 0">외교부 공공데이터 원문입니다. 출국 전 공관 누리집에서 연락처를 다시 확인하십시오.</p>':'<p class="empty">공관 정보가 없습니다. 영사콜센터로 연락하십시오.</p>'}</div>
-  <div class="card"><h3>주의 감염병</h3>${dz.length?`<ul class="list">${dz.map(d=>`<li><b>${esc(d.name)}</b> <span class="date">잠복기 ${esc(d.min)}~${esc(d.max)}일</span><br><span class="addr">예방: ${esc(d.prev)}</span></li>`).join('')}</ul><button class="btn pri" data-go="health">귀국 후 잠복기 계산하기</button>`:'<p class="empty">현재 검역관리지역으로 지정된 감염병이 없습니다.</p>'}</div>
+  <div class="card"><h3>주의 감염병</h3>${dz.length?`<ul class="list">${dz.map(d=>`<li><b>${esc(d.name)}</b> <span class="date">잠복기 ${esc(d.min)}~${esc(d.max)}일</span><br><span class="addr">예방: ${esc(d.prev)}</span></li>`).join('')}</ul><button class="btn pri" data-go="health">귀국일 넣고 잠복기 계산하기</button>`:'<p class="empty">현재 검역관리지역으로 지정된 감염병이 없습니다.</p>'}</div>
   ${nts.length?`<div class="card"><h3>최근 경보 조정 공지</h3><ul class="list">${nts.map(n=>`<li>${n.url?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)} ↗</a>`:esc(n.title)}<br><span class="date">${esc(n.date)}</span></li>`).join('')}</ul></div>`:''}`;
   const im=V.querySelector('.rmap img');if(im)im.addEventListener('error',()=>{const f=im.closest('figure');if(f)f.remove();});
-  renderSos();calc();
+  after();
 }
+function after(){renderSos();calc();$('#prepVac').innerHTML=cur&&(cur.has||!D.sample)?vacHtml(cur,true):'';}
 
 function renderSos(){
-  const el=$('#sosCountry');
-  const e=cur&&cur.embassy&&cur.embassy[0];
-  if(!e){el.innerHTML='';return;}
-  const h=telHref(e.emg||e.tel);
-  el.innerHTML=h?`<a class="call" href="${esc(h)}"><span class="ic" style="background:var(--brand)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>${esc(e.name)}</b><span class="n">${esc(e.emg||e.tel)}</span><span>${esc(cur.ko)} 공관 ${e.emg?'긴급':'대표'} 연락처</span></span></a>`:'';
+  const el=$('#sosCountry');const e=cur&&cur.embassy&&cur.embassy[0];
+  const h=e&&telHref(e.emg||e.tel);
+  el.innerHTML=h?`<a class="call" href="${esc(h)}"><span class="ic" style="background:var(--brand)">${PH}</span><span><b>${esc(e.name)}</b><span class="n">${esc(e.emg||e.tel)}</span><span>${esc(cur.ko)} 공관 ${e.emg?'긴급':'대표'} 연락처</span></span></a>`:'';
 }
 
 function calc(){
-  const R=$('#res');
+  const R=$('#res'),K=$('#keep');K.hidden=true;
   if(!cur){R.innerHTML='<p class="empty" style="margin-top:12px">먼저 국가정보 탭에서 출장 국가를 선택하십시오.</p>';return;}
   if(!cur.has&&D.sample){R.innerHTML='<p class="empty" style="margin-top:12px">이 국가는 감염병 자료가 아직 반영되지 않았습니다.</p>';return;}
   const d=parse($('#ret').value);
-  const dz=(cur.diseases||[]).map(k=>D.diseases[k]).filter(x=>x&&x.max!=null);
-  if(!dz.length){R.innerHTML=`<div class="hero"><span>${esc(cur.ko)}</span><strong>지정 감염병 없음</strong></div><p class="sub" style="margin-top:10px">그래도 귀국 후 2주간 발열·설사가 있으면 1339에 상담하십시오.</p>`;return;}
+  const s=store.get('trip-saved');K.hidden=!(d&&s&&s.iso===cur.iso&&s.ret===$('#ret').value);
+  const dz=dzOf(cur).filter(x=>x.max!=null);
+  if(!dz.length){R.innerHTML=`<div class="hero"><span>${esc(cur.ko)}</span><strong>지정 감염병 없음</strong><span>귀국 후 2주간 발열·설사가 있으면 1339에 상담하십시오.</span></div>`;return;}
   if(!d){R.innerHTML=`<p class="empty" style="margin-top:12px">${esc(cur.ko)} 출장의 귀국일을 선택하십시오.</p>`;return;}
-  const t=today();
-  const rows=dz.map(x=>({x,end:add(d,x.max)})).sort((a,b)=>b.end-a.end);
-  const last=rows[0].end,left=Math.round((last-t)/864e5);
+  const t=today(),rows=dz.map(x=>({x,end:add(d,x.max)})).sort((a,b)=>b.end-a.end);
+  const last=rows[0].end,left=Math.round((last-t)/864e5),total=Math.max(1,Math.round((last-d)/864e5));
+  const pct=Math.max(0,Math.min(100,(1-left/total)*100));
   const st=left>0?`관찰 기간 ${left}일 남음`:left===0?'오늘이 관찰 마지막 날':'관찰 기간이 끝났습니다';
-  R.innerHTML=`<div class="hero"><span>최장 잠복기 종료일</span><strong>${fmt(last)}</strong><span>${st}</span></div>
-   ${rows.map(r=>{const l=Math.round((r.end-t)/864e5);return`<div class="dz ${l<0?'done':''}"><div class="row"><b>${esc(r.x.name)}</b><span class="end">${fmt(r.end).slice(5)}</span></div><small>잠복기 ${esc(r.x.min)}~${esc(r.x.max)}일${r.x.note?' · '+esc(r.x.note):''}${l>=0?` · ${l}일 남음`:' · 종료'}</small><small>주요 증상: ${esc(r.x.sym)}</small></div>`}).join('')}`;
+  R.innerHTML=`<div class="hero"><span>최장 잠복기 종료일</span><strong>${fmt(last)}</strong><span>${st}</span><div class="meter"><i style="width:${pct}%"></i></div></div>
+   ${rows.map(r=>{const l=Math.round((r.end-t)/864e5);return`<div class="dz ${l<0?'done':''}"><div class="row"><b>${esc(r.x.name)}</b><span class="end">${md(r.end)}</span></div><small>잠복기 ${esc(r.x.min)}~${esc(r.x.max)}일${r.x.note?' · '+esc(r.x.note):''}${l>=0?` · ${l}일 남음`:' · 종료'}</small><small>주요 증상: ${esc(r.x.sym)}</small></div>`}).join('')}`;
 }
 
 /* 검색 */
 const q=$('#q'),S=$('#sug');
 q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();if(!v){S.hidden=true;return;}
   const m=ALL.filter(c=>c.ko.includes(v)||c.en.toLowerCase().includes(v)||c.iso.toLowerCase()===v||c.al.toLowerCase().includes(v)).slice(0,8);
-  S.innerHTML=m.length?m.map(c=>`<button data-iso="${esc(c.iso)}"><span>${esc(c.ko)}</span><small>${esc(stubOf(c).t)}</small></button>`).join(''):'<button disabled><span>검색 결과가 없습니다</span></button>';S.hidden=false;});
+  S.innerHTML=m.length?m.map(c=>{const s=stubOf(c);return`<button data-iso="${esc(c.iso)}"><span class="dot ${s.cls}"></span><span class="k">${esc(c.ko)}</span><small>${esc(s.s)}</small></button>`}).join(''):'<button disabled><span class="k">검색 결과가 없습니다</span></button>';S.hidden=false;});
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=S.querySelector('button[data-iso]');if(b)pick(b.dataset.iso);}if(e.key==='Escape')S.hidden=true;});
 document.addEventListener('click',e=>{
   const p=e.target.closest('[data-iso]');if(p){pick(p.dataset.iso);return;}
   if(!e.target.closest('.search'))S.hidden=true;
   const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return;}
-  const g=e.target.closest('[data-go]');if(g){setTab(g.dataset.go);if(g.dataset.go==='health')setTimeout(()=>$('#ret').focus(),50);return;}
+  const g=e.target.closest('[data-go]');if(g){setTab(g.dataset.go);if(g.dataset.go==='health'&&!$('#ret').value)setTimeout(()=>$('#ret').focus(),60);return;}
   if(e.target.closest('#chg')){setTab('info');q.focus();return;}
+  if(e.target.closest('#clearTrip')){store.set('trip-saved',null);$('#ret').value='';calc();return;}
   const im=e.target.closest('.rmap img');if(im){const d=document.createElement('div');d.className='lb';d.innerHTML=`<img src="${esc(im.getAttribute('src'))}" alt="">`;d.addEventListener('click',()=>d.remove());document.body.appendChild(d);}
 });
 document.addEventListener('change',e=>{if(e.target.id==='all'&&e.target.value)pick(e.target.value);});
 window.addEventListener('hashchange',()=>{const c=byIso(location.hash.slice(1));if(c){show(c);setTab('info');}});
-$('#ret').addEventListener('change',calc);
+$('#ret').addEventListener('change',()=>{const v=$('#ret').value;if(cur&&v)store.set('trip-saved',{iso:cur.iso,ret:v});calc();});
 
 /* 기관 연락처 */
 const ct=D.contact||{};const oh=telHref(ct.tel);
-$('#orgCall').innerHTML=oh?`<a class="call" href="${esc(oh)}"><span class="ic" style="background:var(--brand)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>${esc(ct.name||'기관 담당자')}</b><span class="n">${esc(ct.tel)}</span><span>${esc(ct.note||'')}</span></span></a>`:`<div class="call off"><span class="ic" style="background:var(--l0)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>${esc(ct.name||'기관 담당자')}</b><span>연락처 등록 예정</span></span></div>`;
+$('#orgCall').innerHTML=oh?`<a class="call" href="${esc(oh)}"><span class="ic" style="background:var(--brand)">${PH}</span><span><b>${esc(ct.name||'기관 담당자')}</b><span class="n">${esc(ct.tel)}</span><span>${esc(ct.note||'')}</span></span></a>`:`<div class="call off"><span class="ic" style="background:var(--l0)">${PH}</span><span><b>${esc(ct.name||'기관 담당자')}</b><span>연락처 등록 예정</span></span></div>`;
 
 /* 점검표 저장 */
-const KEY='trip-checks';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
+let saved=store.get('trip-checks')||{};
 const boxes=[...document.querySelectorAll('#checks input')];
-const prog=()=>{$('#progBar').style.width=(boxes.filter(b=>b.checked).length/boxes.length*100)+'%'};
-boxes.forEach(i=>{i.checked=!!saved[i.dataset.k];i.addEventListener('change',()=>{saved[i.dataset.k]=i.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}prog();});});prog();
+const prog=()=>{const n=boxes.filter(b=>b.checked).length;$('#progBar').style.width=(n/boxes.length*100)+'%';$('#progTxt').textContent=`${n}/${boxes.length}`};
+boxes.forEach(i=>{i.checked=!!saved[i.dataset.k];i.addEventListener('change',()=>{saved[i.dataset.k]=i.checked;store.set('trip-checks',saved);prog();});});prog();
+
+/* 오프라인 저장(지원되는 곳에서만) */
+try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}
 
 show(byIso(location.hash.slice(1)));
 }

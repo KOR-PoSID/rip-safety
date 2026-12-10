@@ -239,6 +239,12 @@ def main():
     os.makedirs(os.path.join(ROOT, 'site'), exist_ok=True)
     with open(os.path.join(ROOT, 'site', 'index.html'), 'w', encoding='utf-8') as f:
         f.write(tpl.replace('__TRIP_DATA__', '\n' + blob + '\n'))
+    # 오프라인·홈 화면 아이콘 파일 복사
+    import shutil
+    static = os.path.join(ROOT, 'static')
+    if os.path.isdir(static):
+        for f in os.listdir(static):
+            shutil.copy(os.path.join(static, f), os.path.join(ROOT, 'site', f))
     print('[완료] 국가 %d곳, 실패 %s' % (len(countries), failed or '없음'))
 
 
