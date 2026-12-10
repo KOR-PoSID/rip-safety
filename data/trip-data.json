@@ -1311,9 +1311,7 @@
 }
 ]
 },
-"special": {
-"note": "과나후아토주"
-},
+"special": null,
 "map": "https://www.0404.go.kr/files/image/COUNTRY_58/3",
 "notices": [
 {
@@ -1386,7 +1384,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": ""
+"emg": "+82-2-3210-0404"
 }
 ],
 "diseases": [
@@ -1842,7 +1840,7 @@
 "name": "주 방글라데시 대한민국 대사관",
 "type": "대사관",
 "addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
-"tel": "+880-2-5881-2088~90",
+"tel": "+880-2-5881-2088",
 "emg": "+880-175-563-9618"
 }
 ],
@@ -1916,7 +1914,7 @@
 "type": "대사관",
 "addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
 "tel": "+58-212-954-1270",
-"emg": ""
+"emg": "+58-412-261-0754"
 }
 ],
 "diseases": [
@@ -3271,6 +3269,55 @@
 "yellowfever"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_156/3"
+},
+{
+"iso": "SV",
+"ko": "엘살바도르",
+"en": "El Salvador",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_157/3",
+"notices": [
+{
+"title": "엘살바도르, 멕시코 등 12개국 특별여행주의보 연장 또는 해제",
+"date": "2026-12-02",
+"url": "https://0404.go.kr/files/download/FILE_000000000101384/1,https://0404.go.kr/files/download/FILE_000000000101384/2,https://0404.go.kr/files/download/FILE_000000000101384/3"
+},
+{
+"title": "특별여행주의보 연장(16개국)",
+"date": "2026-06-19",
+"url": ""
+},
+{
+"title": "엘살바도르 특별여행주의보 연장",
+"date": "2024-02-23",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 엘살바도르 대한민국 대사관",
+"type": "대사관",
+"addr": "Calle del mirador &, 87 Avenida Norte, San Salvador, 엘살바도르",
+"tel": "(503) 2263-9145",
+"emg": "(503) 7609-1117"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_157/3"
 },
 {
 "iso": "GB",
@@ -5622,7 +5669,7 @@
 "regions": []
 },
 "special": {
-"note": "룸비니 주,코시 주,간다키 주,바그마티 주"
+"note": "바그마티 주"
 },
 "map": "https://www.0404.go.kr/files/image/COUNTRY_22/3",
 "notices": [
@@ -6297,47 +6344,6 @@
 "embassy": [],
 "diseases": [],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_154/3"
-},
-{
-"iso": "SV",
-"ko": "엘살바도르",
-"en": "El Salvador",
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": {
-"note": "전 지역"
-},
-"map": "https://www.0404.go.kr/files/image/COUNTRY_157/3",
-"notices": [
-{
-"title": "특별여행주의보 연장(16개국)",
-"date": "2026-06-19",
-"url": ""
-},
-{
-"title": "엘살바도르 특별여행주의보 연장",
-"date": "2024-02-23",
-"url": ""
-}
-],
-"embassy": [
-{
-"name": "주 엘살바도르 대한민국 대사관",
-"type": "대사관",
-"addr": "Calle del mirador &, 87 Avenida Norte, San Salvador, 엘살바도르",
-"tel": "(503) 2263-9145",
-"emg": "(503) 7609-1117"
-}
-],
-"diseases": [
-"dengue",
-"zika",
-"chikungunya"
-],
-"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_157/3"
 },
 {
 "iso": "UG",
