@@ -46,6 +46,11 @@ h1,h2,h3{margin:0;line-height:1.25}
 .sug button:first-child{border-top:0}
 .sug span.k{flex:1}
 .sug small{color:var(--muted);white-space:nowrap;font-size:13px}
+.pickrow{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px}
+.pickrow span{opacity:.85;white-space:nowrap}
+.pick{flex:1;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.4%27%3E%3Cpath d=%27M6 9l6 6 6-6%27/%3E%3C/svg%3E") no-repeat right 12px center/18px;color:#fff;padding:0 40px 0 14px;font-size:16px;font-weight:700;-webkit-appearance:none;appearance:none}
+.pick option{color:#13202d;font-weight:400}
+.pick:focus-visible{outline:3px solid #8fc1ff;outline-offset:1px}
 .cur{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;font-size:14px}
 .cur b{font-size:16px}
 .cur button{min-height:36px;padding:4px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font-size:14px}
@@ -167,6 +172,9 @@ summary::-webkit-details-marker{display:none}
 .call span span{display:block;font-size:14px;color:var(--muted)}
 .call span .n{color:var(--ink);font-weight:700;font-size:17px;white-space:nowrap}
 .call.off{opacity:.6}
+.call .ic.med{background:#0e7c86}
+.grp{font-size:13px;font-weight:700;color:var(--muted);margin:16px 4px 8px}
+.grp:first-child{margin-top:0}
 .foot{color:var(--muted);font-size:12px;padding:6px 4px 10px;margin:0}
 /* 하단 탭 */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:1px solid var(--line);padding-bottom:var(--safe);box-shadow:0 -4px 16px rgba(10,30,50,.06)}
@@ -197,7 +205,7 @@ summary::-webkit-details-marker{display:none}
       <input id="q" type="search" placeholder="출장 국가 검색 (예: 베트남)" autocomplete="off" enterkeyhint="search">
       <div id="sug" class="sug" hidden></div>
     </div>
-    <div id="cur" class="cur" hidden></div>
+    <label class="pickrow" for="allTop"><span>출장 국가</span><select id="allTop" class="pick"><option value="">목록에서 선택 (가나다순)</option></select></label>
   </header>
   <div id="sampleNote" class="notice sample" hidden>예시 데이터입니다. 실제 정보가 아니므로 출장 판단에 쓰지 마십시오.</div>
   <div id="offNote" class="notice off" hidden>인터넷 연결 없음 · 마지막으로 저장된 정보를 보여주고 있습니다</div>
@@ -281,11 +289,14 @@ summary::-webkit-details-marker{display:none}
     </section>
 
     <section class="view" id="v-sos" hidden>
+      <p class="grp">사건·사고 (영사 지원)</p>
       <div id="sosCountry"></div>
       <a class="call" href="tel:+80021000404"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·무료)</b><span class="n">+800-2100-0404</span><span>해외 사건·사고, 7개 국어 통역</span></span></a>
       <a class="call" href="tel:+82232100404"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>영사콜센터 (24시간·유료)</b><span class="n">+82-2-3210-0404</span><span>무료 번호가 안 될 때</span></span></a>
-      <a class="call" href="tel:+82443200119"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span><span><b>재외국민 응급의료상담 (소방청)</b><span class="n">+82-44-320-0119</span><span>24시간 응급의학 전문의 상담</span></span></a>
-      <a class="call" href="tel:1339"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span><span><b>질병관리청 콜센터</b><span class="n">1339</span><span>귀국 후 감염병 의심 증상 (국내)</span></span></a>
+      <p class="grp">의료 상담</p>
+      <a class="call" href="tel:+82443200119"><span class="ic med"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>재외국민 응급의료상담 (소방청)</b><span class="n">+82-44-320-0119</span><span>24시간 응급의학 전문의 상담</span></span></a>
+      <a class="call" href="tel:1339"><span class="ic med"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>질병관리청 콜센터</b><span class="n">1339</span><span>귀국 후 감염병 의심 증상 (국내)</span></span></a>
+      <p class="grp">기관 보고</p>
       <div id="orgCall"></div>
       <a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행 (최신 경보) ↗</a>
       <p class="foot" style="margin-top:10px">해외에서는 번호를 누르면 바로 걸립니다(로밍 요금 발생 가능). 홈 화면에 추가해 두면 인터넷이 끊겨도 이 화면이 열립니다.</p>
@@ -357,9 +368,8 @@ function chooser(){
   const feat=(D.featured||[]).map(byIso).filter(Boolean);
   const t=tripLeft(store.get('trip-saved'));
   const savedCard=t?`<div class="card saved"><div class="t"><small>저장된 출장</small><b>${esc(t.c.ko)} · 귀국 ${md(t.d)}</b><small>${t.mx?(t.left>=0?`잠복기 관찰 ${t.left}일 남음`:'잠복기 관찰 종료'):'지정 감염병 없음'}</small></div><button class="go" data-iso="${esc(t.c.iso)}">열기</button></div>`:'';
-  return `${savedCard}<div class="card"><h2>출장 국가를 선택하세요</h2><p class="sub">검색창에 국가명을 입력하거나 아래에서 고르세요.</p>
-   <div class="grid">${(feat.length?feat:ALL.slice(0,6)).map(c=>{const s=stubOf(c);return`<button data-iso="${esc(c.iso)}">${esc(c.ko)}<small><span class="dot ${s.cls}"></span>${esc(s.s)}</small></button>`}).join('')}</div>
-   <select class="sel" id="all" aria-label="전체 국가 목록"><option value="">전체 국가 목록 (가나다순)</option>${ALL.map(c=>`<option value="${esc(c.iso)}">${esc(c.ko)}</option>`).join('')}</select></div>
+  return `${savedCard}<div class="card"><h2>출장 국가를 선택하세요</h2><p class="sub">위 검색창이나 「목록에서 선택」으로 고르거나, 아래 자주 가는 국가를 누르세요.</p>
+   <div class="grid">${(feat.length?feat:ALL.slice(0,6)).map(c=>{const s=stubOf(c);return`<button data-iso="${esc(c.iso)}">${esc(c.ko)}<small><span class="dot ${s.cls}"></span>${esc(s.s)}</small></button>`}).join('')}</div></div>
    <div class="card"><h3>이 페이지에서 볼 수 있는 것</h3><div class="feat">
      <div><b>여행경보</b>단계·위험 지역·외교부 위험지도</div><div><b>공관 전화</b>대사관·영사관 바로 연결</div>
      <div><b>감염병</b>예방접종 안내·귀국 후 잠복기</div><div><b>긴급 대응</b>상황별 행동요령·긴급 전화</div></div></div>`;
@@ -373,11 +383,11 @@ function vacHtml(c,compact){
 
 function show(c){
   cur=c||null;
-  const V=$('#v-info'),C=$('#cur');
+  const V=$('#v-info');
   const saved=store.get('trip-saved');
   $('#ret').value=(c&&saved&&saved.iso===c.iso&&saved.ret)||'';
-  if(!c){V.innerHTML=chooser();C.hidden=true;document.title='국외출장 안전 안내';after();return;}
-  C.hidden=false;C.innerHTML=`<span>출장 국가 <b>${esc(c.ko)}</b></span><button id="chg">국가 변경</button>`;
+  $('#allTop').value=c?c.iso:'';
+  if(!c){V.innerHTML=chooser();document.title='국외출장 안전 안내';after();return;}
   document.title=`${c.ko} 출장 안전 안내`;
   const S=stubOf(c);
   if(!c.has&&D.sample){V.innerHTML=`<div class="pass"><div class="band ${S.cls}"><div class="no">${S.no}</div><div><small>여행경보</small><div class="lv">${S.t}</div></div></div><div class="pbody"><div class="cname"><h2>${esc(c.ko)}</h2><span>${esc(c.en)}</span></div><p>이 국가는 아직 자료가 반영되지 않았습니다.</p><a class="btn" href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행에서 확인 ↗</a></div></div>`;after();return;}
@@ -445,7 +455,8 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#clearTrip')){store.set('trip-saved',null);$('#ret').value='';calc();return;}
   const im=e.target.closest('.rmap img');if(im){const d=document.createElement('div');d.className='lb';d.innerHTML=`<img src="${esc(im.getAttribute('src'))}" alt="">`;d.addEventListener('click',()=>d.remove());document.body.appendChild(d);}
 });
-document.addEventListener('change',e=>{if(e.target.id==='all'&&e.target.value)pick(e.target.value);});
+$('#allTop').insertAdjacentHTML('beforeend',ALL.map(c=>`<option value="${esc(c.iso)}">${esc(c.ko)}</option>`).join(''));
+$('#allTop').addEventListener('change',e=>{if(e.target.value)pick(e.target.value);});
 window.addEventListener('hashchange',()=>{const c=byIso(location.hash.slice(1));if(c){show(c);setTab('info');}});
 $('#ret').addEventListener('change',()=>{const v=$('#ret').value;if(cur&&v)store.set('trip-saved',{iso:cur.iso,ret:v});calc();});
 
