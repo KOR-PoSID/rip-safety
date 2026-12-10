@@ -1,0 +1,7174 @@
+{
+"sample": false,
+"partial": [],
+"updated": {
+"alarm": "2026-12-10",
+"special": "2026-12-10",
+"embassy": "2026-12-10",
+"quarantine": "2026-12-10",
+"notice": "2026-12-10"
+},
+"contact": {
+"name": "우체국금융개발원 안전보건관리팀",
+"tel": "",
+"note": "출장 중 사고·질병 발생 시 연락"
+},
+"featured": [
+"CN",
+"VN",
+"JP",
+"US",
+"PH",
+"TH"
+],
+"diseases": {
+"dengue": {
+"name": "뎅기열",
+"min": 3,
+"max": 14,
+"sym": "고열, 두통, 눈 뒤 통증, 근육·관절통, 발진",
+"prev": "긴 옷, 모기기피제 사용"
+},
+"zika": {
+"name": "지카바이러스감염증",
+"min": 3,
+"max": 14,
+"sym": "발진, 발열, 관절통, 결막염",
+"prev": "모기 회피, 귀국 후 일정 기간 임신 계획 연기 권고"
+},
+"chikungunya": {
+"name": "치쿤구니야열",
+"min": 1,
+"max": 12,
+"sym": "고열, 심한 관절통, 발진",
+"prev": "모기기피제, 긴 옷"
+},
+"yellowfever": {
+"name": "황열",
+"min": 3,
+"max": 6,
+"sym": "발열, 두통, 근육통, 황달",
+"prev": "출국 10일 전까지 예방접종"
+},
+"cholera": {
+"name": "콜레라",
+"min": 0,
+"max": 5,
+"sym": "쌀뜨물 같은 심한 설사, 구토",
+"prev": "끓인 물·익힌 음식, 손 씻기"
+},
+"polio": {
+"name": "폴리오",
+"min": 3,
+"max": 35,
+"sym": "발열, 피로, 두통, 팔다리 근력 저하",
+"prev": "예방접종 이력 확인"
+},
+"measles": {
+"name": "홍역",
+"min": 7,
+"max": 21,
+"sym": "발열, 기침, 콧물, 결막염 후 발진",
+"prev": "예방접종 이력 확인(MMR)"
+},
+"mpox": {
+"name": "엠폭스",
+"min": 5,
+"max": 21,
+"sym": "발열, 림프절 부종, 수포성 발진",
+"prev": "발진 있는 사람과 밀접 접촉 피하기"
+},
+"mers": {
+"name": "중동호흡기증후군(MERS)",
+"min": 2,
+"max": 14,
+"sym": "발열, 기침, 호흡곤란",
+"prev": "낙타 접촉·낙타유 섭취 금지"
+},
+"avianflu": {
+"name": "동물인플루엔자 인체감염증",
+"min": 1,
+"max": 10,
+"sym": "발열, 기침, 인후통, 호흡곤란",
+"prev": "가금류 시장·농장 방문 자제"
+},
+"plague": {
+"name": "페스트",
+"min": 1,
+"max": 7,
+"sym": "고열, 림프절 부종, 기침",
+"prev": "설치류·벼룩 접촉 피하기"
+},
+"ebola": {
+"name": "에볼라바이러스병",
+"min": 2,
+"max": 21,
+"sym": "발열, 근육통, 구토·설사, 출혈",
+"prev": "환자 체액·야생동물 접촉 금지"
+},
+"marburg": {
+"name": "마버그열",
+"min": 2,
+"max": 21,
+"sym": "고열, 두통, 근육통, 출혈",
+"prev": "동굴·광산 방문 자제, 환자 체액 접촉 금지"
+},
+"lassa": {
+"name": "라싸열",
+"min": 6,
+"max": 21,
+"sym": "발열, 인후통, 근육통, 구토",
+"prev": "설치류 배설물 접촉 금지"
+},
+"cchf": {
+"name": "크리미안콩고출혈열",
+"min": 1,
+"max": 13,
+"sym": "갑작스러운 고열, 근육통, 출혈",
+"prev": "진드기 물림·가축 혈액 접촉 피하기"
+},
+"nipah": {
+"name": "니파바이러스감염증",
+"min": 4,
+"max": 14,
+"note": "드물게 최대 45일",
+"sym": "발열, 두통, 의식 저하",
+"prev": "박쥐 오염 대추야자 수액·과일 섭취 금지"
+}
+},
+"countries": [
+{
+"iso": "GH",
+"ko": "가나",
+"en": "Ghana",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/FILE_000000000010504/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 가나 대한민국 대사관",
+"type": "대사관",
+"addr": "No.10, Fifth Avenue Extension, Cantonments, P.O.Box GP 13700, Accra, Ghana",
+"tel": "+233-302-776-157",
+"emg": "+233-244-321 858"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/FILE_000000000010504/3"
+},
+{
+"iso": "GA",
+"ko": "가봉",
+"en": "Gabon",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_2/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 가봉 대한민국 대사관",
+"type": "대사관",
+"addr": "F9GV+VHC, Libreville, 가봉",
+"tel": "+241 6530-1900",
+"emg": "+241 6607-0640"
+}
+],
+"diseases": [
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_2/3"
+},
+{
+"iso": "GY",
+"ko": "가이아나",
+"en": "Guyana",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_315/3",
+"notices": [
+{
+"title": "가이아나 여행경보 2단계로 상향",
+"date": "2024-08-01",
+"url": "https://0404.go.kr/files/download/FILE_000000000032496/1"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_315/3"
+},
+{
+"iso": "GM",
+"ko": "감비아",
+"en": "Gambia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_5/3",
+"notices": [
+{
+"title": "감비아 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032429/0"
+}
+],
+"embassy": [],
+"diseases": [
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_5/3"
+},
+{
+"iso": "GT",
+"ko": "과테말라",
+"en": "Guatemala",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_7/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 과테말라 대한민국 대사관",
+"type": "대사관",
+"addr": "Euro Plaza Business Center, 5 Avenida 5-55, Cdad. de Guatemala, 과테말라",
+"tel": "(502) 2382-4051 ~ 4",
+"emg": "(502) 4013-5184"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_7/3"
+},
+{
+"iso": "GR",
+"ko": "그리스",
+"en": "Greece",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_11/3",
+"notices": [
+{
+"title": "그리스 산토리니 및 인근 지역 특별여행주의보 해제",
+"date": "2025-03-14",
+"url": "https://0404.go.kr/files/download/FILE_000000000032632/0"
+},
+{
+"title": "그리스 산토리니 및 인근 지역 특별여행주의보 발령",
+"date": "2025-02-08",
+"url": "https://0404.go.kr/files/download/FILE_000000000032618/0"
+}
+],
+"embassy": [
+{
+"name": "주 그리스 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea , Athens Tower A' building ,19th Floor, 2-4 Messogion Avenue, 115 27, Athens, Greece",
+"tel": "+30-210-698-4080",
+"emg": "+30-694-611-7098"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_11/3"
+},
+{
+"iso": "GN",
+"ko": "기니",
+"en": "Guinea",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_13/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"lassa",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_13/3"
+},
+{
+"iso": "GW",
+"ko": "기니비사우",
+"en": "Guinea-Bissau",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_14/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_14/3"
+},
+{
+"iso": "NA",
+"ko": "나미비아",
+"en": "Namibia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_15/3",
+"notices": [
+{
+"title": "외교부 2025년 하반기 여행경보단계 정기조정",
+"date": "2025-12-19",
+"url": "https://0404.go.kr/files/download/FILE_000000000100722/1,https://0404.go.kr/files/download/FILE_000000000100722/2,https://0404.go.kr/files/download/FILE_000000000100722/3,https://0404.go.kr/files/download/FILE_000000000100722/4,https://0404.go.kr/files/download/FILE_000000000100722/5,https://0404.go.kr/files/download/FILE_000000000100722/6,https://0404.go.kr/files/download/FILE_000000000100722/7,https://0404.go.kr/files/download/FILE_000000000100722/8,https://0404.go.kr/files/download/FILE_000000000100722/9,https://0404.go.kr/files/download/FILE_000000000100722/10"
+}
+],
+"embassy": [
+{
+"name": "주 앙골라 대한민국 대사관",
+"type": "대사관",
+"addr": "Condominio Zenith, Torre 1, 3º Andar, Via AL 16, Talatona, Luanda, Angola",
+"tel": "(+244) 222-778-794",
+"emg": "(+244) 938-880-573"
+}
+],
+"diseases": [
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_15/3"
+},
+{
+"iso": "NR",
+"ko": "나오에로",
+"en": "Nauru",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_306/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_306/3"
+},
+{
+"iso": "NG",
+"ko": "나이지리아",
+"en": "Nigeria",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "2단계를 제외한 전지역"
+},
+{
+"level": 2,
+"area": "주(에보니,에키티,에누구,라고스,오군,온도,오순,오요,베누에)"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_18/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 나이지리아 대한민국 대사관",
+"type": "대사관",
+"addr": "No.9 Ovia Crescent Off Pope John Paul II Street Maitama, Abuja, Federal Republic of Nigeria",
+"tel": "(+234) 0810-389-0991",
+"emg": "(234) 707-482-5218"
+},
+{
+"name": "주 라고스 대한민국 분관",
+"type": "분관",
+"addr": "No.9 Ovia Crescent, Off Pope John Paul II St, Maitama, Abuja",
+"tel": "(+234) 810-389-0991",
+"emg": "(234) 707-482-5218"
+}
+],
+"diseases": [
+"dengue",
+"lassa",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_18/3"
+},
+{
+"iso": "SS",
+"ko": "남수단",
+"en": "South Sudan",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_373/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"marburg",
+"ebola",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_373/3"
+},
+{
+"iso": "ZA",
+"ko": "남아프리카공화국",
+"en": "South Africa",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_20/3",
+"notices": [
+{
+"title": "8개국 특별여행주의보 발령 연장(일부지역 포함)",
+"date": "2024-10-16",
+"url": ""
+},
+{
+"title": "남아공 특별여행주의보 연장",
+"date": "2024-02-23",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 남아프리카공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "265 Melk St, Nieuw Muckleneuk, Pretoria, 0181 남아프리카",
+"tel": "+27-12-460-2508",
+"emg": "+27-66-332-5897"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_20/3"
+},
+{
+"iso": "NE",
+"ko": "니제르",
+"en": "Niger",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "수도 니아메 제외 전 지역"
+},
+{
+"level": 3,
+"area": "니아메"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_27/3",
+"notices": [
+{
+"title": "니제르 여행금지(여행경보 4단계) 발령",
+"date": "2025-11-07",
+"url": "https://0404.go.kr/files/download/FILE_000000000100600/1"
+}
+],
+"embassy": [],
+"diseases": [
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_27/3"
+},
+{
+"iso": "NI",
+"ko": "니카라과",
+"en": "Nicaragua",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_28/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 니카라과 대한민국 대사관",
+"type": "대사관",
+"addr": "De la rotonda universitaria 100mts al norte, 100mts al oeste, Mano derecha, Managua, Nicaragua",
+"tel": "(505)2267-6777",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_28/3"
+},
+{
+"iso": "DK",
+"ko": "덴마크",
+"en": "Denmark",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_31/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 덴마크 대한민국 대사관",
+"type": "대사관",
+"addr": "Svanemøllevej 104, 2900 Hellerup, 덴마크",
+"tel": "+45 39 46 04 00",
+"emg": "+45 25 21 74 61"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_31/3"
+},
+{
+"iso": "DO",
+"ko": "도미니카공화국",
+"en": "Dominican Republic",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_33/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 도미니카공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "Av Enriquillo 75, Santo Domingo, 도미니카 공화국",
+"tel": "+1-809-482-6505",
+"emg": "+1-809-383-9091"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_33/3"
+},
+{
+"iso": "TL",
+"ko": "동티모르",
+"en": "Timor-Leste",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_304/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 동티모르 대한민국 대사관",
+"type": "대사관",
+"addr": "FH26+JF5, Díli, 동티모르",
+"tel": "+670-332-1635",
+"emg": "+670 7723 5068"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_304/3"
+},
+{
+"iso": "LA",
+"ko": "라오스",
+"en": "Laos",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "골든트라이앵글 경제특구"
+},
+{
+"level": 1,
+"area": "4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_36/3",
+"notices": [
+{
+"title": "라오스 골든트라이앵글 경제특구 ‘여행금지’ 지정",
+"date": "2024-02-01",
+"url": "https://0404.go.kr/files/download/FILE_000000000032264/0"
+}
+],
+"embassy": [
+{
+"name": "주 라오스 대한민국 대사관",
+"type": "대사관",
+"addr": "Lao-Thai Friendship Road, Watnak Village, Sisattanak District, Vientiane, Lao P.D.R, P.O.Box 7567",
+"tel": "+856-(0)21-255-770",
+"emg": "+856-(0)20-5839-0080"
+}
+],
+"diseases": [
+"dengue",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_36/3"
+},
+{
+"iso": "LR",
+"ko": "라이베리아",
+"en": "Liberia",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_37/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"lassa",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_37/3"
+},
+{
+"iso": "RU",
+"ko": "러시아",
+"en": "Russia",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "우크라이나 접경지역(쿠르스크주 전체 및 로스토프·벨고로드·보로네시·브랸스크 지역 내 우크라이나 국경에서 30km 구간)"
+},
+{
+"level": 3,
+"area": "북카프카즈 지역(체첸/다게스탄/세베로오세티아/카바르디노발카르/잉귀시/까라차예보체르케스카야/아디게이) 및 우크라이나 접경지역(4단계 제외 로스토프, 벨고로드, 보로네시, 브랸스크 주 및 오룔 주 일부(샤블리키노, 드미트롭스크, 사스코보, 크로믜, 트로스나 5개 지역))"
+}
+]
+},
+"special": {
+"note": "3, 4단계 지정 지역을 제외한 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_39/3",
+"notices": [
+{
+"title": "특별여행주의보 연장(8개국)",
+"date": "2026-03-20",
+"url": ""
+},
+{
+"title": "러시아 쿠르스크주(州) 여행경보 4단계(여행금지) 발령",
+"date": "2024-11-21",
+"url": "https://0404.go.kr/files/download/FILE_000000000032573/0"
+},
+{
+"title": "러시아(3,4단계 지역 제외) 특별여행주의보 연장",
+"date": "2024-02-23",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 러시아 대한민국 대사관",
+"type": "대사관",
+"addr": "Ulitsa Plyushchikha, 56, Moscow, 러시아 119121",
+"tel": "+7-495-783-2727",
+"emg": "+7-495-783-2727"
+},
+{
+"name": "주 이르쿠츠크 대한민국 총영사관",
+"type": "총영사관",
+"addr": "3F, Gagarina Blvd, 44, Irkutsk 664025, Russia",
+"tel": "+7-3952-250-301",
+"emg": "+(7) 964-650-9403"
+},
+{
+"name": "주 상트페테르부르크 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Ulitsa Nekrasova, 32А, St Petersburg, 러시아 191014",
+"tel": "+7- 812-448-1909",
+"emg": "+7- 905-255-5496"
+},
+{
+"name": "주 블라디보스톡 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Consulate General of the Republic of Korea Pologaya St. 19 Vladivostok, 690091, Russia",
+"tel": "(7) 423-240-2222",
+"emg": "+(7) 914-072-8347"
+},
+{
+"name": "주 블라디보스톡 대한민국 총영사관 유즈노사할린스크 출장소",
+"type": "총영사관 댈러스 출장소",
+"addr": "283 Bm Lennin St., Yuzhno-Sakhalinsk, Russia",
+"tel": "(7) 4242-462-430",
+"emg": "(7) 984-132-8098"
+}
+],
+"diseases": [
+"cchf",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_39/3"
+},
+{
+"iso": "LB",
+"ko": "레바논",
+"en": "Lebanon",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "남부 이스라엘 접경 지역(블루라인으로부터 5km 포함), 남부주, 나바티예주, 다히예의 일부 지역(베이루트 공항 및 M51 도로 제외),바알벡헤르멜주,베카주(서베카구,라샤야구)"
+},
+{
+"level": 3,
+"area": "4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_40/3",
+"notices": [
+{
+"title": "레바논 일부 지역 여행금지(4단계) 추가",
+"date": "2026-03-20",
+"url": "https://0404.go.kr/files/download/FILE_000000000100932/1"
+},
+{
+"title": "레바논 베이루트 남부 다히예 일부 지역 여행금지 추가 지정",
+"date": "2026-03-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000100904/1"
+},
+{
+"title": "레바논(남부 주, 나바티예 주) 여행경보 4단계(여행금지) 발령",
+"date": "2024-10-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000032555/0"
+}
+],
+"embassy": [
+{
+"name": "주 레바논 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea, Bldg.4, Elias Sarkis Road 1209, Yarzeh, Baabda P.O.Box 40-290 Baabda, Lebanon",
+"tel": "(961)5 922 846",
+"emg": "(961) 81 007 491"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_40/3"
+},
+{
+"iso": "LS",
+"ko": "레소토",
+"en": "Lesotho",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_370/3",
+"notices": [
+{
+"title": "레소토 2단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032277/0"
+}
+],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_370/3"
+},
+{
+"iso": "RO",
+"ko": "루마니아",
+"en": "Romania",
+"alarm": {
+"level": 2,
+"partial": true,
+"regions": [
+{
+"level": 2,
+"area": "우크라이나 접경 20KM지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_43/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 루마니아 대한민국 대사관",
+"type": "대사관",
+"addr": "Sky Tower Building S.R.L, Calea Floreasca 246C, București, 루마니아",
+"tel": "+40-(0)21-230-7198",
+"emg": "+40-(0)741-185-558"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_43/3"
+},
+{
+"iso": "RW",
+"ko": "르완다",
+"en": "Rwanda",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "루바부 주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_45/3",
+"notices": [
+{
+"title": "르완다 일부지역 여행경보단계 3단계로 상향조정 발령",
+"date": "2025-02-04",
+"url": "https://0404.go.kr/files/download/FILE_000000000032610/0"
+}
+],
+"embassy": [
+{
+"name": "주 르완다 대한민국 대사관",
+"type": "대사관",
+"addr": "P.O. Box 6404, 34 KG 13 Ave(Golf Course Road), Nyarutarama, Kigali, Rwanda",
+"tel": "+250-252-577-577",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"ebola",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_45/3"
+},
+{
+"iso": "LY",
+"ko": "리비아",
+"en": "Libya",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/FILE_000000000002230/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 리비아 대한민국 대사관",
+"type": "대사관",
+"addr": "Golden Tulip, La Marsa, Tunis (W858+9J)",
+"tel": "(216) 71-274-759",
+"emg": "(216) 27-385-369"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/FILE_000000000002230/3"
+},
+{
+"iso": "LT",
+"ko": "리투아니아",
+"en": "Lithuania",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_345/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_345/3"
+},
+{
+"iso": "LI",
+"ko": "리히텐슈타인",
+"en": "Liechtenstein",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_48/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_48/3"
+},
+{
+"iso": "MG",
+"ko": "마다가스카르",
+"en": "Madagascar",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_49/3",
+"notices": [
+{
+"title": "마다가스카르 특별여행주의보 해제",
+"date": "2025-12-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000100669/1"
+},
+{
+"title": "마다가스카르 특별여행주의보 발령",
+"date": "2025-09-26",
+"url": "https://0404.go.kr/files/download/FILE_000000000100537/1"
+}
+],
+"embassy": [
+{
+"name": "주 마다가스카르 대한민국 대사관",
+"type": "대사관",
+"addr": "Villa Pervenches, Lotissement Bonnet, Ivandry, Antananarivo, Madagascar",
+"tel": "+261-20-222-2933",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"chikungunya",
+"plague",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_49/3"
+},
+{
+"iso": "MH",
+"ko": "마셜제도",
+"en": "Marshall Islands",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_307/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_307/3"
+},
+{
+"iso": "FM",
+"ko": "마이크로네시아연방",
+"en": "Federated States of Micronesia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_308/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_308/3"
+},
+{
+"iso": "MW",
+"ko": "말라위",
+"en": "Malawi",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_55/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_55/3"
+},
+{
+"iso": "MY",
+"ko": "말레이시아",
+"en": "Malaysia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "사바주 동부도서 지역 및 동부해안"
+},
+{
+"level": 2,
+"area": "사바주 동부 해안"
+},
+{
+"level": 1,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_56/3",
+"notices": [
+{
+"title": "외교부 2025년 상반기 여행경보단계 정기조정",
+"date": "2025-06-30",
+"url": "https://0404.go.kr/files/download/FILE_000000000032666/0,https://0404.go.kr/files/download/FILE_000000000032666/1,https://0404.go.kr/files/download/FILE_000000000032666/2,https://0404.go.kr/files/download/FILE_000000000032666/3,https://0404.go.kr/files/download/FILE_000000000032666/4,https://0404.go.kr/files/download/FILE_000000000032666/5"
+}
+],
+"embassy": [
+{
+"name": "주 말레이시아 대한민국 대사관",
+"type": "대사관",
+"addr": "9 & 11, Jalan Ampang & Jalan Nipah, Kampung Berembang, 55000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, 말레이시아",
+"tel": "+60 3 4251-2336",
+"emg": "+60-17-623-8343"
+}
+],
+"diseases": [
+"dengue",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_56/3"
+},
+{
+"iso": "ML",
+"ko": "말리",
+"en": "Mali",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_57/3",
+"notices": [
+{
+"title": "말리 여행금지(여행경보 4단계) 발령",
+"date": "2025-11-03",
+"url": "https://0404.go.kr/files/download/FILE_000000000100590/1"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_57/3"
+},
+{
+"iso": "MX",
+"ko": "멕시코",
+"en": "Mexico",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "치아파스주, 시날로아주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": {
+"note": "과나후아토주"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_58/3",
+"notices": [
+{
+"title": "멕시코 일부 지역 특별여행주의보 조정",
+"date": "2026-05-22",
+"url": "https://0404.go.kr/files/download/FILE_000000000101002/1"
+},
+{
+"title": "멕시코 일부지역 특별여행주의보 발령",
+"date": "2026-02-24",
+"url": "https://0404.go.kr/files/download/FILE_000000000100792/1"
+},
+{
+"title": "멕시코 시날로아주 특별여행주의보 발령",
+"date": "2024-09-13",
+"url": "https://0404.go.kr/files/download/FILE_000000000032522/0"
+}
+],
+"embassy": [
+{
+"name": "주 멕시코 대한민국 대사관",
+"type": "대사관",
+"addr": "5ta Avenida entre Calle 76 y 78, Edificio Barcelona, Oficina 301, Centro de Negocios Miramar, Playa, La Habana, Cuba",
+"tel": "+53) 7204-0977, 0988",
+"emg": ""
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_58/3"
+},
+{
+"iso": "MA",
+"ko": "모로코",
+"en": "Morocco",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "서사하라 내 모래방어벽 동쪽"
+},
+{
+"level": 2,
+"area": "서사하라 내 모래방어벽 서쪽"
+},
+{
+"level": 1,
+"area": "서사하라 이외 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_60/3",
+"notices": [
+{
+"title": "모로코 일부지역 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032430/0"
+}
+],
+"embassy": [
+{
+"name": "주 모로코 대한민국 대사관",
+"type": "대사관",
+"addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
+"tel": "+212(0)5 3775 1767",
+"emg": ""
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_60/3"
+},
+{
+"iso": "MR",
+"ko": "모리타니아",
+"en": "Mauritania",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "2단계 지정 지역을 제외한 지역"
+},
+{
+"level": 2,
+"area": "누악쇼트, 누아디브, 인시리, 트라르자 및 아다르(우아단까지 일부지역)"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_62/3",
+"notices": [
+{
+"title": "모리타니아 일부지역 여행경보 2단계로 하향조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032431/0"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_62/3"
+},
+{
+"iso": "MZ",
+"ko": "모잠비크",
+"en": "Mozambique",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "카보델가도 주"
+},
+{
+"level": 2,
+"area": "3단계 및 특별여행주의보 지정 지역을 제외한 지역"
+}
+]
+},
+"special": {
+"note": "에리티 시, 멤버 시"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_63/3",
+"notices": [
+{
+"title": "모잠비크 여행경보 하향 조정 발령(일부지역 제외)",
+"date": "2025-02-04",
+"url": "https://0404.go.kr/files/download/FILE_000000000032608/0"
+},
+{
+"title": "모잠비크 특별여행주의보 발령",
+"date": "2024-12-27",
+"url": "https://0404.go.kr/files/download/FILE_000000000032591/0"
+},
+{
+"title": "모잠비크(3단계 카보델가두주 제외) 2단계로 상향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032275/0"
+}
+],
+"embassy": [
+{
+"name": "주 모잠비크공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "338 Av. do Zimbábwe, Maputo, 모잠비크",
+"tel": "(+258) 21 495 625",
+"emg": "+82-2-6747-0404"
+}
+],
+"diseases": [
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_63/3"
+},
+{
+"iso": "MV",
+"ko": "몰디브",
+"en": "Maldives",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_309/3",
+"notices": [
+{
+"title": "몰디브 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032432/0"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"zika",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_309/3"
+},
+{
+"iso": "MT",
+"ko": "몰타",
+"en": "Malta",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_297/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_297/3"
+},
+{
+"iso": "MN",
+"ko": "몽골",
+"en": "Mongolia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_68/3",
+"notices": [
+{
+"title": "몽골 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032433/0"
+}
+],
+"embassy": [
+{
+"name": "주 몽골 대한민국 대사관",
+"type": "대사관",
+"addr": "WW3C+HHW, Mahatma Gandhi Street Ulan, Batar 14220 몽골",
+"tel": "+976-7007-1020",
+"emg": "+976-9911-4119"
+}
+],
+"diseases": [
+"plague",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_68/3"
+},
+{
+"iso": "MM",
+"ko": "미얀마",
+"en": "Myanmar",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "샨주 북부 및 동부, 까야주, 라카인주, 미야와디 지역"
+},
+{
+"level": 3,
+"area": "4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_75/3",
+"notices": [
+{
+"title": "외교부 하반기 여행경보단계 정기조정",
+"date": "2024-12-26",
+"url": "https://0404.go.kr/files/download/FILE_000000000032589/0,https://0404.go.kr/files/download/FILE_000000000032589/1,https://0404.go.kr/files/download/FILE_000000000032589/2,https://0404.go.kr/files/download/FILE_000000000032589/3,https://0404.go.kr/files/download/FILE_000000000032589/4,https://0404.go.kr/files/download/FILE_000000000032589/5"
+},
+{
+"title": "미얀마 라카인주 여행금지 추가 지정",
+"date": "2024-04-30",
+"url": "https://0404.go.kr/files/download/FILE_000000000032374/1"
+}
+],
+"embassy": [
+{
+"name": "주 미얀마연방공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "No.97, University Avenue Road, Bahan Township, P.O.Box 1408, Yangon, Union of Myanmar",
+"tel": "+95(국가번호)-1(지역번호)-7527142",
+"emg": "+95(국가번호)-94-2115-8030"
+}
+],
+"diseases": [
+"dengue",
+"cholera"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_75/3"
+},
+{
+"iso": "US",
+"ko": "미합중국",
+"en": "United States of America",
+"alarm": {
+"level": 1,
+"partial": true,
+"regions": [
+{
+"level": 1,
+"area": "하와이 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_69/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 미국 대한민국 대사관",
+"type": "대사관",
+"addr": "2320 Massachusetts Avenue, N.W., Washington, D.C. 20008, U.S.A.",
+"tel": "(1) 202-939-5600",
+"emg": "(1) 202-939-5653"
+},
+{
+"name": "주 애틀랜타 대한민국 총영사관",
+"type": "총영사관",
+"addr": "229 Peachtree St., Suite 2100, International tower, Atlanta, GA 30303. USA",
+"tel": "(1) 404-522-1611",
+"emg": "(1) 470-880-1986"
+},
+{
+"name": "주 보스턴 대한민국 총영사관",
+"type": "총영사관",
+"addr": "1 Gateway Center Suite 800, Newton, MA 02458 미국",
+"tel": "(1) 617-641-2830",
+"emg": "+1-617-264-0404"
+},
+{
+"name": "주 시카고 대한민국 총영사관",
+"type": "총영사관",
+"addr": "NBC Tower Suite 2700, 455 North Cityfront Plaza Drive, Chicago, Illinois 60611 U.S.A.",
+"tel": "(1) 312-822-9485",
+"emg": "+1-312-405-4425"
+},
+{
+"name": "주 호놀룰루 대한민국 총영사관",
+"type": "총영사관",
+"addr": "2756 Pali Highway, Honolulu, Hawaii 96817, U.S.A",
+"tel": "+1-808-595-6109",
+"emg": "+1-808-265-9349"
+},
+{
+"name": "주 휴스턴 대한민국 총영사관",
+"type": "총영사관",
+"addr": "1990 Post Oak Blvd. Suite 1250, Houston, TX 77056",
+"tel": "(1) 713-961-0186",
+"emg": "(1) 281-785-4231"
+},
+{
+"name": "주 로스앤젤레스 대한민국 총영사관",
+"type": "총영사관",
+"addr": "3243 Wilshire Blvd, Los Angeles, CA 90010",
+"tel": "+1-213-385-9300",
+"emg": "+1-213-700-1147"
+},
+{
+"name": "주 뉴욕 대한민국 총영사관",
+"type": "총영사관",
+"addr": "460 Park Ave 6th Fl, New York, NY 10022 미국",
+"tel": "(1) 646-674-6000",
+"emg": "+1-646-965-3639"
+},
+{
+"name": "주 샌프란시스코 대한민국 총영사관",
+"type": "총영사관",
+"addr": "3500 Clay street San Francisco, CA 94118, U.S.A",
+"tel": "(1) 415-921-2251",
+"emg": "(1) 415-265-4859"
+},
+{
+"name": "주 시애틀 대한민국 총영사관",
+"type": "총영사관",
+"addr": "115 W Mercer St. Seattle, WA 98119",
+"tel": "(1) 206-441-1011",
+"emg": "+1-206-947-8293"
+},
+{
+"name": "주 앵커리지 대한민국 출장소",
+"type": "출장소",
+"addr": "800 E. Dimond Blvd, Suite 3-695, Anchorage, AK 99515, U.S.A.",
+"tel": "(1) 907-339-7955",
+"emg": "(1) 907-331-7135"
+},
+{
+"name": "주 휴스턴 대한민국 총영사관 댈러스 출장소",
+"type": "총영사관 댈러스 출장소",
+"addr": "14001 N Dallas Parkway Ste.450, Dallas, TX 75240",
+"tel": "(1) 972-701-0180",
+"emg": "+82-2-6747-0404"
+},
+{
+"name": "주 하갓냐 대한민국 출장소",
+"type": "출장소",
+"addr": "153 Zoilo St., Oka, 96913 괌",
+"tel": "(1) 671-647-6488/9",
+"emg": "(82)-2-3210-0404"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_69/3"
+},
+{
+"iso": "VU",
+"ko": "바누아투",
+"en": "Vanuatu",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_310/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_310/3"
+},
+{
+"iso": "BH",
+"ko": "바레인",
+"en": "Bahrain",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_288/3",
+"notices": [
+{
+"title": "중동 7개국 일부 지역 여행경보 3단계(철수권고)로 상향",
+"date": "2026-03-08",
+"url": "https://0404.go.kr/files/download/FILE_000000000100897/1,https://0404.go.kr/files/download/FILE_000000000100897/2,https://0404.go.kr/files/download/FILE_000000000100897/3,https://0404.go.kr/files/download/FILE_000000000100897/4,https://0404.go.kr/files/download/FILE_000000000100897/5,https://0404.go.kr/files/download/FILE_000000000100897/6,https://0404.go.kr/files/download/FILE_000000000100897/7"
+},
+{
+"title": "바레인 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032434/0"
+}
+],
+"embassy": [
+{
+"name": "주 바레인 대한민국 대사관",
+"type": "대사관",
+"addr": "6HCH+6XP, Rd No 915, Manama, 바레인",
+"tel": "+973-1753-1120",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"mers"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_288/3"
+},
+{
+"iso": "BD",
+"ko": "방글라데시",
+"en": "Bangladesh",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "동남부 치타공 힐 트랙스 지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_82/3",
+"notices": [
+{
+"title": "방글라데시 특별여행주의보 해제",
+"date": "2024-10-16",
+"url": "https://0404.go.kr/files/download/FILE_000000000032561/1"
+},
+{
+"title": "방글라데시 특별여행주의보 발령",
+"date": "2024-07-22",
+"url": "https://0404.go.kr/files/download/FILE_000000000032489/0"
+},
+{
+"title": "방글라데시(3단계 지역 제외) 2단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032280/0"
+}
+],
+"embassy": [
+{
+"name": "주 방글라데시 대한민국 대사관",
+"type": "대사관",
+"addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
+"tel": "+880-2-5881-2088~90",
+"emg": "+880-175-563-9618"
+}
+],
+"diseases": [
+"nipah",
+"dengue",
+"avianflu",
+"zika",
+"chikungunya",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_82/3"
+},
+{
+"iso": "BJ",
+"ko": "베냉",
+"en": "Benin",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "북부 부르키나파소 접경지역(Pendjari 국립공원 및 W 국립공원)"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_289/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_289/3"
+},
+{
+"iso": "VE",
+"ko": "베네수엘라볼리바르",
+"en": "Venezuela",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_85/3",
+"notices": [
+{
+"title": "베네수엘라 일부지역 여행금지 발령",
+"date": "2025-11-21",
+"url": "https://0404.go.kr/files/download/FILE_000000000100621/1"
+}
+],
+"embassy": [
+{
+"name": "주 베네수엘라 대한민국 대사관",
+"type": "대사관",
+"addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
+"tel": "+58-212-954-1270",
+"emg": ""
+}
+],
+"diseases": [
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_85/3"
+},
+{
+"iso": "VN",
+"ko": "베트남",
+"en": "Vietnam",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_86/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 베트남 대한민국 대사관",
+"type": "대사관",
+"addr": "Tang 3-4, Lo A1-2 Chuong Duong, P. Khue My, Q. Ngu Hanh Son, TP. Da Nang, Vietnam, Vietnam",
+"tel": "+84-(0)236-3566-100",
+"emg": "+82-(0)2-3210-0404"
+},
+{
+"name": "주 다낭 대한민국 총영사관",
+"type": "총영사관",
+"addr": "SQ4 Diplomatic Complex, Nguyen Xuan Khoat st., Xuan Tao, Bac Tu Liem, Hanoi",
+"tel": "+84-(0)24-3831-5111",
+"emg": "+84-(0)90-402-6126"
+},
+{
+"name": "주 호치민 대한민국 총영사관",
+"type": "총영사관",
+"addr": "107 Nguyen Du Street, Districr 1, Hochiminh City, Vietnam",
+"tel": "(84) 28-3822-5757",
+"emg": "+84-93-850-0238"
+}
+],
+"diseases": [
+"dengue",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_86/3"
+},
+{
+"iso": "BE",
+"ko": "벨기에",
+"en": "Belgium",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_87/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 벨기에 유럽연합 대한민국 대사관",
+"type": "대사관",
+"addr": "Chaussee de la Hulpe 175, 1170 Brussels, Belgium",
+"tel": "+32 (0)2 675 5777",
+"emg": "+32-(0)476-45-7506"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_87/3"
+},
+{
+"iso": "BY",
+"ko": "벨라루스",
+"en": "Belarus",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "벨라루스 브레스트 고멜 지역 내 우크라이나 국경에서 30km"
+},
+{
+"level": 3,
+"area": "4단계, 특별여행주의보 지정 지역을 제외한 지역"
+}
+]
+},
+"special": {
+"note": "출국권고 지정 지역을 제외한 전지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_333/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 벨라루스 대한민국 대사관",
+"type": "대사관",
+"addr": "220002, Minsk, Storozhevskaya str. 10",
+"tel": "+375-17-215-0170~2",
+"emg": "+375-29-369-1320"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_333/3"
+},
+{
+"iso": "BZ",
+"ko": "벨리즈",
+"en": "Belize",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_319/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_319/3"
+},
+{
+"iso": "BA",
+"ko": "보스니아헤르체고비나",
+"en": "Bosnia-Herzegovina",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_298/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_298/3"
+},
+{
+"iso": "BW",
+"ko": "보츠와나",
+"en": "Botswana",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_91/3",
+"notices": [
+{
+"title": "보츠와나 2단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032278/0"
+}
+],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_91/3"
+},
+{
+"iso": "BO",
+"ko": "볼리비아",
+"en": "Bolivia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "라파스 주"
+}
+]
+},
+"special": {
+"note": "3단계를 제외한 전지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_92/3",
+"notices": [
+{
+"title": "볼리비아 전역 여행경보 상향 조정",
+"date": "2026-05-29",
+"url": "https://0404.go.kr/files/download/FILE_000000000101019/1"
+}
+],
+"embassy": [
+{
+"name": "주 볼리비아 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. Jose Ballivián N. 555, Calle 11-12, Edif. El Dorial Piso 3-4, Calacoto, La Paz, Bolivia",
+"tel": "+591-2-211-0361~3",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_92/3"
+},
+{
+"iso": "BI",
+"ko": "부룬디",
+"en": "Burundi",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "2단계 지정 지역을 제외한 지역"
+},
+{
+"level": 2,
+"area": "부줌부라시"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_93/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"ebola",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_93/3"
+},
+{
+"iso": "BF",
+"ko": "부르키나파소",
+"en": "Burkina Faso",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_94/3",
+"notices": [
+{
+"title": "부르키나파소 와가두구 및 보보디울라소에 3단계 여행경보(철수권고) 발령",
+"date": "2025-11-07",
+"url": "https://0404.go.kr/files/download/FILE_000000000100599/1"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_94/3"
+},
+{
+"iso": "BT",
+"ko": "부탄",
+"en": "Bhutan",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_329/3",
+"notices": [
+{
+"title": "부탄 여행경보단계 1단계 발령",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032435/0"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_329/3"
+},
+{
+"iso": "BR",
+"ko": "브라질",
+"en": "Brazil",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_104/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 브라질 대한민국 대사관",
+"type": "대사관",
+"addr": "SEN 801, Lote 14, Asa Norte, Brasilia - DF, 70800-915, Brazil",
+"tel": "+55-61-3321-2500",
+"emg": "+55-61-99658-2421"
+},
+{
+"name": "주 상파울루 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Av. paulista, 37, 8 층, Cerqueira Cesar CEP: 01311-902, Sao Paulo, SP Brasil",
+"tel": "(55) 11-3141-1278",
+"emg": "(55) 11-97188-5194"
+}
+],
+"diseases": [
+"dengue",
+"avianflu",
+"zika",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_104/3"
+},
+{
+"iso": "SA",
+"ko": "사우디아라비아",
+"en": "Saudi Arabia",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_107/3",
+"notices": [
+{
+"title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+"date": "2026-10-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000101345/1"
+},
+{
+"title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+"date": "2026-04-08",
+"url": "https://0404.go.kr/files/download/FILE_000000000100947/1,https://0404.go.kr/files/download/FILE_000000000100947/2"
+},
+{
+"title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+"date": "2026-03-20",
+"url": "https://0404.go.kr/files/download/FILE_000000000100933/1"
+}
+],
+"embassy": [
+{
+"name": "주 사우디아라비아 대한민국 대사관",
+"type": "대사관",
+"addr": "MJMG+JMW Dist, Amr Aldamri St, Al Safarat, Riyadh 12512 사우디아라비아",
+"tel": "+966-11-488-2211",
+"emg": "+966-50-080-1065"
+},
+{
+"name": "주 젯다 대한민국 총영사관",
+"type": "총영사관",
+"addr": "P.O.BOX 55503, Jeddah 21544 Kingdom of Saudl Arabia Rawdah Center 2nd, Rawdah District, Jeddah, Kingdom of Saudl Arabia",
+"tel": "(966) 12-668-1990",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_107/3"
+},
+{
+"iso": "CY",
+"ko": "사이프러스",
+"en": "Cyprus",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "파마구스타 내 바로샤 지역"
+},
+{
+"level": 2,
+"area": "1, 3단계 지정 지역을 제외한 지역"
+},
+{
+"level": 1,
+"area": "남부 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_258/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_258/3"
+},
+{
+"iso": "SM",
+"ko": "산마리노",
+"en": "San Marino",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_299/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_299/3"
+},
+{
+"iso": "ST",
+"ko": "상투메프린시페",
+"en": "Sâo Tomé & Principe",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_371/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_371/3"
+},
+{
+"iso": "SN",
+"ko": "세네갈",
+"en": "Senegal",
+"alarm": {
+"level": 1,
+"partial": true,
+"regions": [
+{
+"level": 1,
+"area": "특별여행주의보를 제외한 전 지역"
+}
+]
+},
+"special": {
+"note": "바켈(Bakel) 시, 키다라(Kidara) 시,구드리(Goudri) 시,쟈부구(Diabougou) 시"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_114/3",
+"notices": [
+{
+"title": "세네갈 일부 지역 여행경보 상향 조정",
+"date": "2025-09-10",
+"url": "https://0404.go.kr/files/download/FILE_000000000100525/1"
+},
+{
+"title": "세네갈 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032436/0"
+}
+],
+"embassy": [
+{
+"name": "주 세네갈 대한민국 대사관",
+"type": "대사관",
+"addr": "Immeuble Rahmane, Lot 12 Petite, Cor des Almadies, Dakar, 세네갈",
+"tel": "+221 33 824 06 72",
+"emg": "+221-77-639-51-09"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"cchf",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_114/3"
+},
+{
+"iso": "SO",
+"ko": "소말리아",
+"en": "Somalia",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_120/3",
+"notices": [
+{
+"title": "2026 상반기 여행경보 정기 조정(여행금지 국가 및 지역 지정 기간 연장)",
+"date": "2026-07-09",
+"url": "https://0404.go.kr/files/download/FILE_000000000101104/1,https://0404.go.kr/files/download/FILE_000000000101104/2"
+}
+],
+"embassy": [],
+"diseases": [
+"chikungunya",
+"cholera",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_120/3"
+},
+{
+"iso": "SB",
+"ko": "솔로몬제도",
+"en": "Solomon Islands",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_311/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_311/3"
+},
+{
+"iso": "SD",
+"ko": "수단",
+"en": "Sudan",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_122/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 수단 대한민국 대사관",
+"type": "대사관",
+"addr": "House No.55, Al-Jazira Street 56، Khartoum 2، الخرطوم 수단",
+"tel": "+20-2-2754-7340~1,3",
+"emg": "+82-2-6747-0404"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_122/3"
+},
+{
+"iso": "SR",
+"ko": "수리남",
+"en": "Suriname",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_323/3",
+"notices": [
+{
+"title": "수리남 여행경보 2단계로 상향",
+"date": "2024-08-01",
+"url": "https://0404.go.kr/files/download/FILE_000000000032498/0"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_323/3"
+},
+{
+"iso": "LK",
+"ko": "스리랑카",
+"en": "Sri Lanka",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_124/3",
+"notices": [
+{
+"title": "스리랑카 여행경보단계 1단계로 하향 조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032437/1"
+}
+],
+"embassy": [
+{
+"name": "주 스리랑카 대한민국 대사관",
+"type": "대사관",
+"addr": "No. 98, Dharmapala Mawatha, Colombo 7, Sri Lanka",
+"tel": "+94 -11-269-9036~9038",
+"emg": "+94-77-332-5676"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_124/3"
+},
+{
+"iso": "CH",
+"ko": "스위스",
+"en": "Swiss",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_127/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 스위스 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea, Kalcheggweg 38, P.O. Box 1220, 3000 Bern 16, Switzerland",
+"tel": "+41-(0)31-356-2444",
+"emg": "+41-(0)79-897-4086"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_127/3"
+},
+{
+"iso": "ES",
+"ko": "스페인",
+"en": "Spain",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_128/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 스페인 대한민국 대사관",
+"type": "대사관",
+"addr": "C. de González Amigo, 15, Cdad. Lineal, 28033 Madrid, 스페인",
+"tel": "+34-91-353-2000",
+"emg": "+34-648-924-695"
+},
+{
+"name": "주 바르셀로나 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Paseo de Gracia 103, 3층, 08008, Barcelona",
+"tel": "(34) 93-487-3153",
+"emg": "+82-2-3210-0404"
+},
+{
+"name": "주 라스팔마스 대한민국 분관",
+"type": "분관",
+"addr": "Luis Doreste Silva 60-1, 35004 Las Palmas de Gran Canaria, SPAIN",
+"tel": "(34) 928-230-499",
+"emg": "+34-680-77-0404"
+}
+],
+"diseases": [
+"cchf",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_128/3"
+},
+{
+"iso": "SI",
+"ko": "슬로베니아",
+"en": "Slovenia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_130/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_130/3"
+},
+{
+"iso": "SY",
+"ko": "시리아",
+"en": "Syria",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "3단계를 제외한 전 지역"
+},
+{
+"level": 3,
+"area": "골란고원 일부(레바논 접경 및 UNDOF 분리선 4km 이내 지역 제외)"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_131/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"mers",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_131/3"
+},
+{
+"iso": "SL",
+"ko": "시에라리온",
+"en": "Sierra Leone",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_292/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_292/3"
+},
+{
+"iso": "AE",
+"ko": "아랍에미리트",
+"en": "United Arab Emirates : UAE",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_135/3",
+"notices": [
+{
+"title": "중동 지역 7개국 특별여행주의보 발령",
+"date": "2026-03-02",
+"url": "https://0404.go.kr/files/download/FILE_000000000100846/1,https://0404.go.kr/files/download/FILE_000000000100846/2,https://0404.go.kr/files/download/FILE_000000000100846/3,https://0404.go.kr/files/download/FILE_000000000100846/4,https://0404.go.kr/files/download/FILE_000000000100846/5,https://0404.go.kr/files/download/FILE_000000000100846/6,https://0404.go.kr/files/download/FILE_000000000100846/7"
+}
+],
+"embassy": [
+{
+"name": "주 아랍에미리트 대한민국 대사관",
+"type": "대사관",
+"addr": "33rd Airport Road, Embassies District, Abu Dhabi, United Arab Emirates",
+"tel": "+971-2-441-1520",
+"emg": "+971-50-133-7362"
+},
+{
+"name": "주 두바이 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Villa #39, Street 24b, Area 342, Jumeirah2, Dubai, United Arab Emirates",
+"tel": "(971) 4-344-9200",
+"emg": "+971-50-553-2816"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_135/3"
+},
+{
+"iso": "AM",
+"ko": "아르메니아",
+"en": "Armenia",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "아제르바이잔 접경 5km 구간"
+},
+{
+"level": 2,
+"area": "아라라트주, 게가쿠니크주, 바요츠조르주, 슈니크주, 타부시주"
+},
+{
+"level": 1,
+"area": "2, 4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_334/3",
+"notices": [
+{
+"title": "아르메니아 여행금지 아제르바이잔 접경 30Km→10Km로 축소",
+"date": "2024-08-02",
+"url": "https://0404.go.kr/files/download/FILE_000000000032499/0"
+}
+],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_334/3"
+},
+{
+"iso": "AR",
+"ko": "아르헨티나",
+"en": "Argentina",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_138/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 아르헨티나 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. del Libertador 2395, Ciudad Autónoma de Buenos Aires (C1425AAJ) Argentina",
+"tel": "(54-11) 4802-8865",
+"emg": "(54-911) 4141-1450"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_138/3"
+},
+{
+"iso": "IS",
+"ko": "아이슬란드",
+"en": "Iceland",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_139/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_139/3"
+},
+{
+"iso": "HT",
+"ko": "아이티",
+"en": "Haiti",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_324/3",
+"notices": [
+{
+"title": "아이티 전 지역 여행금지 지정",
+"date": "2024-04-30",
+"url": "https://0404.go.kr/files/download/FILE_000000000032372/0"
+}
+],
+"embassy": [],
+"diseases": [
+"cholera"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_324/3"
+},
+{
+"iso": "AZ",
+"ko": "아제르바이잔",
+"en": "Azerbaijan",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "아르메니아 접경 5km 구간"
+},
+{
+"level": 3,
+"area": "아르메니아와 인접한 아제르바이잔 서남부 지역(아그담(Aghdam), 피줄리(Fizuli), 자브라일(Jabrayil), 장길란(Zanglian), 구바들리(Guabadly), 라친(Lachin), 켈바자르(Kelbajar)), 나흐치반 아르메니아 접경지역"
+},
+{
+"level": 1,
+"area": "3, 4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_335/3",
+"notices": [
+{
+"title": "아제르바이잔 나흐치반 지역 특별여행주의보 발령",
+"date": "2026-03-07",
+"url": "https://0404.go.kr/files/download/FILE_000000000100867/1"
+}
+],
+"embassy": [
+{
+"name": "주 아제르바이잔공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "14th Floor ISR Plaza, 69 Nizami street, Baku, AZ1005",
+"tel": "+994-12-498-3950",
+"emg": "+994-51-877-9607"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_335/3"
+},
+{
+"iso": "AF",
+"ko": "아프가니스탄",
+"en": "Afghanistan",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_284/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 아프가니스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "15th floor, Tornado Tower, Bldg.17, St. No. 810, Zone 60, Doha, Qatar",
+"tel": "+974-4463-9555",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"cchf",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_284/3"
+},
+{
+"iso": "AL",
+"ko": "알바니아",
+"en": "Albania",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_300/3",
+"notices": [
+{
+"title": "알바니아 전역에 여행경보 2단계(여행자제) 발령",
+"date": "2026-11-10",
+"url": "https://0404.go.kr/files/download/FILE_000000000101366/1"
+}
+],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_300/3"
+},
+{
+"iso": "DZ",
+"ko": "알제리",
+"en": "Algeria",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "국경지역(튀니지(테베사, 엘웨드 동부, 오아글라 동부), 리비아(일리지 동부), 니제르ㆍ말리ㆍ모리타니(타만라셋 남부, 아드라르 남서부, 틴두프 남서부))"
+},
+{
+"level": 2,
+"area": "카빌리 지역 6개주 산악지역(부메르데스, 부아라, 티지 우주, 베자이아, 보르즈부아레리즈, 지젤) 포함 3단계 지정 지역을 제외한 지역"
+},
+{
+"level": 1,
+"area": "알제주"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_150/3",
+"notices": [
+{
+"title": "알제리 일부지역 여행경보 2단계로 하향조정",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032439/0"
+}
+],
+"embassy": [
+{
+"name": "주 알제리 대한민국 대사관",
+"type": "대사관",
+"addr": "Ambassade de la République de Corée, 5 Chemin Mackley (El Bakri), Ben Aknoun, Alger",
+"tel": "+213 (0)23 18 77 17",
+"emg": "+213 770 11 44 00"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_150/3"
+},
+{
+"iso": "AO",
+"ko": "앙골라",
+"en": "Angola",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_151/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 앙골라 대한민국 대사관",
+"type": "대사관",
+"addr": "Condominio Zenith, Torre 1, 3º Andar, Via AL 16, Talatona, Luanda, Angola",
+"tel": "(+244) 222-778-794",
+"emg": "(+244) 938-880-573"
+}
+],
+"diseases": [
+"dengue",
+"ebola",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_151/3"
+},
+{
+"iso": "ER",
+"ko": "에리트레아",
+"en": "Eritrea",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "에티오피아 수단 지부티 국경 25Km 이내"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_338/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_338/3"
+},
+{
+"iso": "SZ",
+"ko": "에스와티니",
+"en": "Eswatini",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_125/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_125/3"
+},
+{
+"iso": "EC",
+"ko": "에콰도르",
+"en": "Ecuador",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "과야스 주, 아수아이 주, 로스리오스 주, 산타엘레나 주, 엘오로 주, 마니비 주, 에스메랄다 주"
+},
+{
+"level": 2,
+"area": "출국권고를 제외한 전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_155/3",
+"notices": [
+{
+"title": "에콰도르 특별여행주의보 해제",
+"date": "2025-10-29",
+"url": "https://0404.go.kr/files/download/FILE_000000000100574/1"
+},
+{
+"title": "에콰도르 여행경보 상향 조정",
+"date": "2025-10-08",
+"url": "https://0404.go.kr/files/download/FILE_000000000100544/1"
+}
+],
+"embassy": [
+{
+"name": "주 에콰도르 대한민국 대사관",
+"type": "대사관",
+"addr": "Eurocenter Building, P-4 &, Quito 170102",
+"tel": "+593-2-352-0874",
+"emg": "+593-981-122-191"
+}
+],
+"diseases": [
+"dengue",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_155/3"
+},
+{
+"iso": "ET",
+"ko": "에티오피아",
+"en": "Ethiopia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "암하라 주, 티그라이 주, 소말리 주, 베니샹굴-구무즈 주, 감벨라 주, 오로미아 주 일부(East Welega, West Welega, Kelam Welega, Guji, Borena 지역), 수단 및 에리트리아 국경 10km 접경지역, 아파르주에서 티그라이주 10km 접경지역, △케냐 및 남수단 국경 10km 접경 지역"
+},
+{
+"level": 2,
+"area": "아디스아바바 시, 디레다와 시, 하라르 주, SNNPR 주, SWEPR 주, 시다마 주, 오로미아 주 일부(3단계 지역 제외), 아파르 주(3단계 지역 제외)"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_156/3",
+"notices": [
+{
+"title": "에볼라바이러스병 확산 관련 에티오피아 일부 지역 특별여행주의보 발령",
+"date": "2026-05-27",
+"url": "https://0404.go.kr/files/download/FILE_000000000101014/1"
+}
+],
+"embassy": [
+{
+"name": "주 에티오피아 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea, P.O. BOX 2047, Addis Ababa, Ethiopia",
+"tel": "+251-(0)11-372-8111",
+"emg": "+251-(0)90-766-0404"
+}
+],
+"diseases": [
+"dengue",
+"marburg",
+"ebola",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_156/3"
+},
+{
+"iso": "GB",
+"ko": "영국",
+"en": "United Kingdom",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_159/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 영국 대한민국 대사관",
+"type": "대사관",
+"addr": "60 Buckingham Gate, London SW1E 6AJ 영국",
+"tel": "+44-20-7227-5500",
+"emg": "+44-78-7650-6895"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_159/3"
+},
+{
+"iso": "YE",
+"ko": "예멘",
+"en": "Yemen",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_294/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 예멘 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea to the Kingdom of Saudi Arabia",
+"tel": "+966-11-488-2211",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"mers",
+"cholera",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_294/3"
+},
+{
+"iso": "OM",
+"ko": "오만",
+"en": "Oman",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_162/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 오만 대한민국 대사관",
+"type": "대사관",
+"addr": "Plot.42, Jamiat Al Duwal Al Arabia Street, Muscat, Sultanate of Oman",
+"tel": "(968) 2469-1490",
+"emg": "(968) 9823-2554"
+}
+],
+"diseases": [
+"mers"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_162/3"
+},
+{
+"iso": "AT",
+"ko": "오스트리아",
+"en": "Austria",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_163/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 오스트리아 대한민국 대사관 겸 주 빈 국제기구대표부",
+"type": "대사관 겸 주 빈 국제기구대표부",
+"addr": "Gregor-Mendel-Straße 25, 1180 Wien, 오스트리아",
+"tel": "+43-1-478-1991",
+"emg": "+43-664-527-0743"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_163/3"
+},
+{
+"iso": "HN",
+"ko": "온두라스",
+"en": "Honduras",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_164/3",
+"notices": [
+{
+"title": "온두라스 특별여행주의보 해제",
+"date": "2026-02-26",
+"url": "https://0404.go.kr/files/download/FILE_000000000100802/1"
+},
+{
+"title": "온두라스 특별여행주의보 발령",
+"date": "2025-11-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000100632/1"
+}
+],
+"embassy": [
+{
+"name": "주 온두라스 대한민국 대사관",
+"type": "대사관",
+"addr": "Metrópolis Torre 2, piso 15, Blvd. Suyapa, frente a Televicentro, Tegucigalpa, Honduras",
+"tel": "+504) 2235-5561",
+"emg": "+504) 9442-4972"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_164/3"
+},
+{
+"iso": "JO",
+"ko": "요르단",
+"en": "Jordan",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "자르카 시 동편 경계선의 동부 지역"
+}
+]
+},
+"special": {
+"note": "3단계를 제외한 전 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_165/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 요르단 대한민국 대사관",
+"type": "대사관",
+"addr": "P.O.Box 3060, Bahjat Homsi st. 7, Amman 11181, Jordan.",
+"tel": "+962-6-593-0745",
+"emg": "+962-79-750-0358"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_165/3"
+},
+{
+"iso": "UA",
+"ko": "우크라이나",
+"en": "Ukraine",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": {
+"note": "적색경보 지정 지역을 제외한 전지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_169/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 우크라이나 대한민국 대사관",
+"type": "대사관",
+"addr": "Strilets'ka St, 12, Kyiv, 우크라이나 02000",
+"tel": "+380 44 279 6424",
+"emg": "+380 95 119 0404"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_169/3"
+},
+{
+"iso": "IQ",
+"ko": "이라크",
+"en": "Iraq",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_174/3",
+"notices": [
+{
+"title": "여행금지 국가·지역 지정기간 2026.7.31까지 연장",
+"date": "2026-01-15",
+"url": "https://0404.go.kr/files/download/FILE_000000000100760/1"
+},
+{
+"title": "이라크, 우크라이나 등 여행금지국가·지역 지정기간 2025.7.31.까지 연장",
+"date": "2025-01-17",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 이라크 대한민국 대사관",
+"type": "대사관",
+"addr": "이라크 Baghdad, Villa W5 Dijla Diplomatic Compound",
+"tel": "+964-770-725-2006",
+"emg": "+964-773-036-3689"
+},
+{
+"name": "주 이라크 대한민국 대사관 아르빌 분관",
+"type": "분관",
+"addr": "Rotana Hotel, Gulan Street, Erbil, Iraq",
+"tel": "(964) 750-790-1678",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"mers",
+"cholera",
+"cchf",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_174/3"
+},
+{
+"iso": "IR",
+"ko": "이란",
+"en": "Iran",
+"alarm": {
+"level": 4,
+"partial": false,
+"regions": [
+{
+"level": 4,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_176/3",
+"notices": [
+{
+"title": "이란 여행금지 발령",
+"date": "2026-03-05",
+"url": "https://0404.go.kr/files/download/FILE_000000000100859/1"
+},
+{
+"title": "이란 전 지역 여행경보 3단계(출국권고) 발령",
+"date": "2025-06-17",
+"url": "https://0404.go.kr/files/download/FILE_000000000032662/0"
+},
+{
+"title": "이스라엘 및 이란 일부 지역 특별여행주의보 발령",
+"date": "2025-06-13",
+"url": "https://0404.go.kr/files/download/FILE_000000000032659/0,https://0404.go.kr/files/download/FILE_000000000032659/1"
+}
+],
+"embassy": [
+{
+"name": "주 이란 대한민국 대사관",
+"type": "대사관",
+"addr": "No. 2, West Daneshvar St, Sheikhbahai Ave, Vanak Sq, Tehran, Iran (11155-3581)",
+"tel": "+98-21-8805-4900",
+"emg": "+98-912-688-1897"
+}
+],
+"diseases": [
+"dengue",
+"mers"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_176/3"
+},
+{
+"iso": "IL",
+"ko": "이스라엘",
+"en": "Israel",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+},
+{
+"level": 3,
+"area": "4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_177/3",
+"notices": [
+{
+"title": "이스라엘 일부 지역 여행경보 3단계(출국권고) 발령",
+"date": "2025-06-17",
+"url": "https://0404.go.kr/files/download/FILE_000000000032663/0"
+},
+{
+"title": "이스라엘 여행경보 하향 조정 발령(일부지역 제외)",
+"date": "2025-02-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000032619/0"
+},
+{
+"title": "이스라엘 여행경보 4단계(여행금지) 발령",
+"date": "2024-08-06",
+"url": "https://0404.go.kr/files/download/FILE_000000000032501/0"
+}
+],
+"embassy": [
+{
+"name": "주 이스라엘 대한민국 대사관",
+"type": "대사관",
+"addr": "3rd Floor, 4 Hasadnaot St., Herzylia Pituach 46728, Israel",
+"tel": "(972) 9-959-6826",
+"emg": "(972) 50-528-8345"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_177/3"
+},
+{
+"iso": "EG",
+"ko": "이집트",
+"en": "Egypt",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "중•북부 시나이 반도(1,2단계 지역 제외), 리비아 국경으로부터 30km까지"
+},
+{
+"level": 2,
+"area": "서부사막, 시나이반도 남부 일부지역(성캐더린•타바)"
+},
+{
+"level": 1,
+"area": "다합•샴엘셰이크지역, 카이로 등 나일강 유역 도시지역, 마르트루~지중해 유역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_178/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 이집트 대한민국 대사관",
+"type": "대사관",
+"addr": "3 Boulos Hanna, Ad Doqi A, Dokki, Giza Governorate 3753210 이집트",
+"tel": "+20-2-3761-1234",
+"emg": "+20-12-8333-3236"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_178/3"
+},
+{
+"iso": "IT",
+"ko": "이탈리아",
+"en": "Italia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_179/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 이탈리아 대한민국 대사관",
+"type": "대사관",
+"addr": "Via Piemonte, 54, 00187 Roma RM, 이탈리아",
+"tel": "(+39) 06-420-402-1",
+"emg": "(+39) 3351850499"
+},
+{
+"name": "주 밀라노 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Piazza Cavour 3, 20121, Milano, Italia",
+"tel": "(39) 02-2906-2641",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_179/3"
+},
+{
+"iso": "IN",
+"ko": "인도",
+"en": "India",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "카슈미르, 카르길 시"
+},
+{
+"level": 1,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_285/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 인도 대한민국 대사관",
+"type": "대사관",
+"addr": "H5RJ+34Q, 9, Chandragupta Marg, Chanakyapuri Extension, Chanakyapuri, New Delhi, Delhi 110021 인도",
+"tel": "+91-11-4200-7000",
+"emg": "(91) 99-5359-6008"
+},
+{
+"name": "주 첸나이 대한민국 총영사관",
+"type": "총영사관",
+"addr": "5th Floor, Bannari Amman Towers, No.29, Dr. Radha Krishnan Road, Mylapore, Chennai 600 004",
+"tel": "(91) 44-4061-5500",
+"emg": "+82 2 3210 0404"
+},
+{
+"name": "주 뭄바이 대한민국 총영사관",
+"type": "총영사관",
+"addr": "12th Floor Lodha supremus, Dr E Moses road, Worli Naka, Mumbai 400018, INDIA",
+"tel": "(91) 22-6147-7000",
+"emg": "+91-96193-22425"
+}
+],
+"diseases": [
+"nipah",
+"dengue",
+"chikungunya",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_285/3"
+},
+{
+"iso": "ID",
+"ko": "인도네시아",
+"en": "Indonesia",
+"alarm": {
+"level": 2,
+"partial": true,
+"regions": [
+{
+"level": 2,
+"area": "서파푸아, 파푸아, 말루쿠, 아체"
+},
+{
+"level": 1,
+"area": "2단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_181/3",
+"notices": [
+{
+"title": "인도네시아 중부칼리만탄주 특별여행주의보 해제",
+"date": "2026-11-17",
+"url": "https://0404.go.kr/files/download/FILE_000000000101368/1"
+},
+{
+"title": "인도네시아 중부칼리만탄주 특별여행주의보 발령",
+"date": "2026-10-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000101357/1"
+}
+],
+"embassy": [
+{
+"name": "주 인도네시아 대한민국 대사관",
+"type": "대사관",
+"addr": "Jl. Gatot Subroto No.57 1, RT.1/RW.4, Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950 인도네시아",
+"tel": "+62-21-2967-2555",
+"emg": "+62-811-852-446"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_181/3"
+},
+{
+"iso": "JP",
+"ko": "일본",
+"en": "Japan",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "후쿠시마 원전 반경 30km 이내 및 일본 정부 지정 피난지시구역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_183/3",
+"notices": [
+{
+"title": "일본 여행경보 1단계 해제(미발령)",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032441/0"
+}
+],
+"embassy": [
+{
+"name": "주 일본 대한민국 대사관",
+"type": "대사관",
+"addr": "1 Chome-2-5 Minamiazabu, Minato City, Tokyo 106-0047 일본",
+"tel": "+81-3-3452-7611",
+"emg": "+81-70-2153-5454"
+},
+{
+"name": "주 후쿠오카 대한민국 총영사관",
+"type": "총영사관",
+"addr": "1-1-3 Jigyohama, chuo-ku, Fukuoka, Japan",
+"tel": "(81) 92-771-0461",
+"emg": "(81) 80-8588-2806"
+},
+{
+"name": "주 히로시마 대한민국 총영사관",
+"type": "총영사관",
+"addr": "広島市南区翠5丁目9-17",
+"tel": "(81) 82-505-2100",
+"emg": "(82)2-3210-0404"
+},
+{
+"name": "주 고베 대한민국 총영사관",
+"type": "총영사관",
+"addr": "2-21-5 Nakayamate-Dori, Chuo-ku, kobe, Japan",
+"tel": "(81) 78-221-4853",
+"emg": "+81-90-5099-0414"
+},
+{
+"name": "주 나고야 대한민국 총영사관",
+"type": "총영사관",
+"addr": "1-19-12, Meiekiminami, Nakamura-ku, Nagoya, Japan",
+"tel": "(81) 52-586-9221",
+"emg": ""
+},
+{
+"name": "주 니가타 대한민국 총영사관",
+"type": "총영사관",
+"addr": "8th Floor, Bandaijima Building, Bandaijima 5-1, Chuo-ku, Niigata, Japan",
+"tel": "(81) 25-255-5555",
+"emg": "(82) 2-3210-0404"
+},
+{
+"name": "주 오사카 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Japan 2-3-4, Nishishinsaibashi, Chuo Ward, Osaka, Japan",
+"tel": "(81) 6-4256-2345",
+"emg": "+81-90-3050-0746"
+},
+{
+"name": "주 삿포로 대한민국 총영사관",
+"type": "총영사관",
+"addr": "1-4, Nishi 12-Chome, KIta 2-jo, Chuo-ku Sapporo, Japan",
+"tel": "(81) 11-218-0288",
+"emg": "(82)2-3210-0404"
+},
+{
+"name": "주 센다이 대한민국 총영사관",
+"type": "총영사관",
+"addr": "4-3, 1-chome, Kamisugi, Aobaku, Sendai, Japan",
+"tel": "(81) 22-221-2751",
+"emg": "(81) 90-9538-0741"
+},
+{
+"name": "주 요코하마 대한민국 총영사관",
+"type": "총영사관",
+"addr": "118, Yamatecho, Naka-ku, Yokohama, Japan",
+"tel": "(81) 45-621-4531",
+"emg": "(82) 2-3210-0404"
+}
+],
+"diseases": [
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_183/3"
+},
+{
+"iso": "JM",
+"ko": "자메이카",
+"en": "Jamaica",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "킹스턴, 세인트앤드류, 세인트캐서린"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_326/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 자메이카 대한민국 대사관(주킹스턴분관)",
+"type": "대사관(주킹스턴분관)",
+"addr": "5 Oakridge, Kingston 8, Jamaica W. I.",
+"tel": "+1 (876) 924-2731",
+"emg": "+1 (876) 363-6133"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_326/3"
+},
+{
+"iso": "ZM",
+"ko": "잠비아",
+"en": "Zambia",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_186/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"ebola",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_186/3"
+},
+{
+"iso": "GQ",
+"ko": "적도기니",
+"en": "Equatorial Guinea",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_187/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 적도기니공화국 대한민국 대사관 말라보 분관",
+"type": "대사관 말라보 분관",
+"addr": "Villa 14, Hotel 3 de Agosto, Avda. Hassan II, Malabo, Guinea Ecuatorial",
+"tel": "+240 333 090 775",
+"emg": "+82 2 3210 0404"
+}
+],
+"diseases": [
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_187/3"
+},
+{
+"iso": "GE",
+"ko": "조지아",
+"en": "Georgia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "남 오세티아, 압하지아"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_332/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 조지아 대한민국 대사관 트빌리시 분관",
+"type": "대사관 트빌리시 분관",
+"addr": "Nugzar Sajia Str. 8, Tbilisi 0179, Georgia",
+"tel": "(995) 322-970-318",
+"emg": "(995) 599-230-085"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_332/3"
+},
+{
+"iso": "CN",
+"ko": "중국",
+"en": "China",
+"alarm": {
+"level": 1,
+"partial": true,
+"regions": [
+{
+"level": 1,
+"area": "특별여행주의보 지정 지역을 제외한 지역"
+}
+]
+},
+"special": {
+"note": "티베트 및 신장위구르자치구 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_189/3",
+"notices": [
+{
+"title": "6개국 특별여행주의보 발령 연장",
+"date": "2025-03-17",
+"url": ""
+},
+{
+"title": "중국(티베트 및 신장위구르자치구) 특별여행주의보 연장",
+"date": "2024-02-23",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 중국 대한민국 대사관",
+"type": "대사관",
+"addr": "20 Dongfang E Rd, Chaoyang, Beijing, 중국 100028",
+"tel": "(86)010-8531-0700",
+"emg": "(86) 186-1173-0089"
+},
+{
+"name": "주 청두 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Alcántara 74, 7550159 Santiago, Las Condes, Región Metropolitana, 칠레",
+"tel": "+56-2-2729-3999",
+"emg": "+56-9-7430-4546"
+},
+{
+"name": "주 칭다오 대한민국 총영사관",
+"type": "총영사관",
+"addr": "中国山东省青岛市城阳区春阳路88号",
+"tel": "(86) 532-8897-6001",
+"emg": "+86-186-6026-5087"
+},
+{
+"name": "주 상하이 대한민국 총영사관",
+"type": "총영사관",
+"addr": "60 WanShan Road, Changning District, Shanghai, China 200336",
+"tel": "(86) 21-6295-5000",
+"emg": "(86) 138-1650-9503, (86)"
+},
+{
+"name": "주 선양 대한민국 총영사관",
+"type": "총영사관",
+"addr": "No.37, South 13 Latitude Road, Heping District,. Shenyang, Liaoning, 110003 P.R.China",
+"tel": "(86) 24-2385-3388",
+"emg": "+86-138-0400-6338"
+},
+{
+"name": "주 우한 대한민국 총영사관",
+"type": "총영사관",
+"addr": "4F, Pudong, Develpment Bank B/D, 218, Xinhua-Road, Jianghan-District, Wuhan, 430022 P.R.China",
+"tel": "(86) 27-8556-1085",
+"emg": "(86) 159-2626-1124"
+},
+{
+"name": "주 시안 대한민국 총영사관",
+"type": "총영사관",
+"addr": "中國 陝西省 西安市 高新技術産業開發區 科技路33號 高新國際商務中心19層",
+"tel": "(86) 29-8835-1001",
+"emg": "(86) 187-1091-0838"
+},
+{
+"name": "주 홍콩 대한민국 총영사관",
+"type": "총영사관",
+"addr": "홍콩 Admiralty, Harcourt Rd, 16號, Far East Finance Centre, 5/F",
+"tel": "(+852)2529-4141",
+"emg": "(+852)9731-0092"
+},
+{
+"name": "주 다롄 대한민국 출장소",
+"type": "출장소",
+"addr": "33 FLOOR Hongyuan building, Renmin 23 Road, Zhongshan district, Dalian, 11600, China",
+"tel": "(86) 411-8235-6288",
+"emg": "（86） 158-4085-1230"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_189/3"
+},
+{
+"iso": "CF",
+"ko": "중앙아프리카",
+"en": "Central African Republic",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_190/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"ebola",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_190/3"
+},
+{
+"iso": "DJ",
+"ko": "지부티",
+"en": "Djibouti",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "에리트레아•에티오피아•소말리아 국경 10km 이내 접경지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_191/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_191/3"
+},
+{
+"iso": "ZW",
+"ko": "짐바브웨",
+"en": "Zimbabwe",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_193/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 짐바브웨 대한민국 대사관",
+"type": "대사관",
+"addr": "1 Phillips Ave, Harare, 짐바브웨",
+"tel": "+263-242-756-542",
+"emg": "+263-782-840-787"
+}
+],
+"diseases": [
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_193/3"
+},
+{
+"iso": "TD",
+"ko": "차드",
+"en": "Chad",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_295/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_295/3"
+},
+{
+"iso": "CL",
+"ko": "칠레",
+"en": "Chile",
+"alarm": {
+"level": 2,
+"partial": true,
+"regions": [
+{
+"level": 2,
+"area": "발파라이소주(이스터섬 제외), 산티아고 수도주, 비오비오주"
+},
+{
+"level": 1,
+"area": "2단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_197/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 칠레 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. Alcatara 74, Las Condes, Santiago, Chile",
+"tel": "(56) 2-2729-3999",
+"emg": "(56) 9-7430-4546"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_197/3"
+},
+{
+"iso": "CM",
+"ko": "카메룬",
+"en": "Cameroon",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_199/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 카메룬 대한민국 대사관",
+"type": "대사관",
+"addr": "House No.85, Rosa Park Avenue, Ntougou-Golf, P.O Box 13286, Yaounde, Cameroon",
+"tel": "+237-222-203-891",
+"emg": "+237-654-708-995"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_199/3"
+},
+{
+"iso": "QA",
+"ko": "카타르",
+"en": "Qatar",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_202/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 카타르 대한민국 대사관",
+"type": "대사관",
+"addr": "New Diplomatic Area, 66 Al Shabab St, Doha, 카타르",
+"tel": "+974 4483 2238",
+"emg": "+974 5001 1695"
+}
+],
+"diseases": [
+"mers",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_202/3"
+},
+{
+"iso": "KH",
+"ko": "캄보디아",
+"en": "Cambodia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "캄보디아-태국 국경 50km 이내,시하누크빌 시 ,캄폿 주 보코산 지역, 바벳 시, 포이펫 시,"
+},
+{
+"level": 2,
+"area": "시하누크빌 주"
+},
+{
+"level": 1,
+"area": "2․3 단계 발령 지역 외 전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_259/3",
+"notices": [
+{
+"title": "외교부 2026년 상반기 여행경보단계 정기조정",
+"date": "2026-06-30",
+"url": "https://0404.go.kr/files/download/FILE_000000000101096/1,https://0404.go.kr/files/download/FILE_000000000101096/2"
+},
+{
+"title": "캄보디아(프놈펜) 여행경보 하향",
+"date": "2026-03-06",
+"url": "https://0404.go.kr/files/download/FILE_000000000100863/1"
+},
+{
+"title": "캄보디아 여행경보단계 일부 조정",
+"date": "2025-12-04",
+"url": "https://0404.go.kr/files/download/FILE_000000000100642/1"
+}
+],
+"embassy": [
+{
+"name": "주 캄보디아 대한민국 대사관",
+"type": "대사관",
+"addr": "Phum 14(Elite Rd. Koh Pich), Sangkat Tonle Bassac 2433 Khan Chamkarmon រាជធានី​ភ្នំពេញ, 12301 캄보디아",
+"tel": "+855-23-211-900~3",
+"emg": "+855-92-555-235, +855-93-"
+},
+{
+"name": "주 시엠립 대한민국 분관",
+"type": "분관",
+"addr": "13.377059213876406, 103.87734754764476",
+"tel": "(855) 63-99-0400",
+"emg": "+82-2-6747-0404"
+}
+],
+"diseases": [
+"dengue",
+"avianflu",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_259/3"
+},
+{
+"iso": "KE",
+"ko": "케냐",
+"en": "Kenya",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "만데라주, 와지르주, 가리사주, 라무주 전체, 타나강주 및 킬리피주 일부지역, 나이로비 북부 이스트레이 지역, 에티오피아 및 남수단 접경 25km 지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_206/3",
+"notices": [
+{
+"title": "케냐 일부지역 여행경보 3단계 발령",
+"date": "2025-01-07",
+"url": "https://0404.go.kr/files/download/FILE_000000000032592/0"
+}
+],
+"embassy": [
+{
+"name": "주 케냐 대한민국 대사관",
+"type": "대사관",
+"addr": "1st & 2nd Floor, Misha Tower, 47 Westlands Road, P.O. Box 30455-00100, Nairobi, Kenya",
+"tel": "+254-20-361-5000",
+"emg": "+254 708 984 891"
+}
+],
+"diseases": [
+"dengue",
+"marburg",
+"chikungunya",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_206/3"
+},
+{
+"iso": "KM",
+"ko": "코모로",
+"en": "Comoros",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_331/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_331/3"
+},
+{
+"iso": "XK",
+"ko": "코소보",
+"en": "Kosovo",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "미트로비차 북부(Zubin Potok, Zveçan, Leposaviq)"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_367/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 오스트리아 대한민국 대사관 겸 주 빈 국제기구대표부",
+"type": "대사관 겸 주 빈 국제기구대표부",
+"addr": "Gregor-Mendel-Straße 25, 1180 Wien, 오스트리아",
+"tel": "+43-1-478-1991",
+"emg": "+43-664-527-0743"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_367/3"
+},
+{
+"iso": "CR",
+"ko": "코스타리카",
+"en": "Costa Rica",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_209/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 코스타리카공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "C. 120, San José, San Rafael, Trejos Montealegre, 10203 코스타리카",
+"tel": "(+506)2588-0852",
+"emg": "(+82) 2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_209/3"
+},
+{
+"iso": "CI",
+"ko": "코트디부아르",
+"en": "Côte D'Ivoire",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_212/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 코트디부아르 대한민국 대사관",
+"type": "대사관",
+"addr": "18-19 Rue Ste Marie, Abidjan, 코트디부아르",
+"tel": "+225-27-2248-6701",
+"emg": "+225-07-8827-3480"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_212/3"
+},
+{
+"iso": "CO",
+"ko": "콜롬비아",
+"en": "Colombia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_213/3",
+"notices": [
+{
+"title": "콜롬비아 일부지역 여행경보단계 3단계로 상향",
+"date": "2024-06-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000032443/0"
+}
+],
+"embassy": [
+{
+"name": "주 콜롬비아 대한민국 대사관",
+"type": "대사관",
+"addr": "39, Cl. 94 #9, Bogotá, 콜롬비아",
+"tel": "+57-601-743-1610",
+"emg": "+57-321-976-3511"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_213/3"
+},
+{
+"iso": "CG",
+"ko": "콩고",
+"en": "Congo",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_214/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"ebola",
+"cholera",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_214/3"
+},
+{
+"iso": "CD",
+"ko": "콩고민주공화국",
+"en": "Democratic Republic of Congo",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "북키부주, 남키부주,이투리주"
+},
+{
+"level": 3,
+"area": "중앙아프리카공화국과의 국경 50km 이내 지역/ 바우엘레주, 오트우엘레주, 마니에마주, 카사이주, 카사이상트랄주, 카사이오리앙탈주,탕가니카주,오트로마미주"
+}
+]
+},
+"special": {
+"note": "3,4단계 지정 지역을 제외한 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_215/3",
+"notices": [
+{
+"title": "에볼라바이러스병 확산 관련 콩고민주공화국 이투리 주 여행금지 발령",
+"date": "2026-05-22",
+"url": "https://0404.go.kr/files/download/FILE_000000000101003/1"
+},
+{
+"title": "콩고민주공화국 남키부주 여행경보 4단계 (여행금지) 발령",
+"date": "2025-02-18",
+"url": "https://0404.go.kr/files/download/FILE_000000000032623/0"
+},
+{
+"title": "콩고민주공화국 북키부주 여행경보 4단계 (여행금지) 발령",
+"date": "2025-01-31",
+"url": "https://0404.go.kr/files/download/FILE_000000000032607/0"
+}
+],
+"embassy": [
+{
+"name": "주 콩고민주공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "63, Ave. de la Justice, Gombe, Kinshasa, Democratic Republic of Congo",
+"tel": "+243 821 911 712",
+"emg": "+82 2 3210-0404"
+}
+],
+"diseases": [
+"ebola",
+"cholera",
+"plague",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_215/3"
+},
+{
+"iso": "KW",
+"ko": "쿠웨이트",
+"en": "Kuwait",
+"alarm": {
+"level": 3,
+"partial": false,
+"regions": [
+{
+"level": 3,
+"area": "전지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_216/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 쿠웨이트 대한민국 대사관",
+"type": "대사관",
+"addr": "73G6+MGH, Mubarak Al-Abdullah, 쿠웨이트",
+"tel": "(965) 2537-8621",
+"emg": "(965) 9919-3048"
+}
+],
+"diseases": [
+"mers"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_216/3"
+},
+{
+"iso": "KI",
+"ko": "키리바시",
+"en": "Kiribati",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_312/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_312/3"
+},
+{
+"iso": "TJ",
+"ko": "타지키스탄",
+"en": "Tajikistan",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "아프가니스탄 접경지역"
+},
+{
+"level": 1,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_302/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 타지키스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "Tolstoy 9, Dushanbe, Republic of Tajikistan",
+"tel": "(+992)-37-229-3001",
+"emg": "+992 93 888 3038"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_302/3"
+},
+{
+"iso": "TZ",
+"ko": "탄자니아",
+"en": "Tanzania",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "음트와라(Mtwara) 주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_225/3",
+"notices": [
+{
+"title": "탄자니아 특별여행주의보 해제",
+"date": "2026-01-07",
+"url": "https://0404.go.kr/files/download/FILE_000000000100734/1"
+},
+{
+"title": "탄자니아 특별여행주의보 발령",
+"date": "2025-11-02",
+"url": "https://0404.go.kr/files/download/FILE_000000000100588/1"
+}
+],
+"embassy": [
+{
+"name": "주 탄자니아 대한민국 대사관",
+"type": "대사관",
+"addr": "탄자니아 Dar es Salaam, Ohio St, 19th Fl, Golden Jubilee Towers, City Centre",
+"tel": "+255 22 211 6086",
+"emg": "+82 2 3210 0404"
+}
+],
+"diseases": [
+"dengue",
+"ebola",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_225/3"
+},
+{
+"iso": "TH",
+"ko": "태국",
+"en": "Thailand",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "송클라 주 남부 말레이시아 접경지역, 파타니 주, 나라티왓 주, 얄라 주, 태국-캄보디아 국경 50km 이내"
+},
+{
+"level": 2,
+"area": "딱 주"
+},
+{
+"level": 1,
+"area": "2.3단계 및 특별여행주의보 발령 지역을 제외한 지역"
+}
+]
+},
+"special": {
+"note": "치앙센, 매싸이 국경검문소"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_260/3",
+"notices": [
+{
+"title": "특별여행주의보 연장 및 해제(15개국)",
+"date": "2026-09-04",
+"url": "https://0404.go.kr/files/download/FILE_000000000101266/1,https://0404.go.kr/files/download/FILE_000000000101266/2,https://0404.go.kr/files/download/FILE_000000000101266/3,https://0404.go.kr/files/download/FILE_000000000101266/4"
+},
+{
+"title": "태국-캄보디아 접경 지역 여행경보 상향 조정",
+"date": "2025-12-10",
+"url": "https://0404.go.kr/files/download/FILE_000000000100651/1,https://0404.go.kr/files/download/FILE_000000000100651/2"
+},
+{
+"title": "태국 일부 지역 여행경보 상향 조정",
+"date": "2025-07-27",
+"url": "https://0404.go.kr/files/download/FILE_000000000100461/1"
+}
+],
+"embassy": [
+{
+"name": "주 태국 대한민국 대사관",
+"type": "대사관",
+"addr": "23 Thiam Ruam Mit Rd, Khwaeng Huai Khwang, Khet Huai Khwang, Bangkok 10310 태국",
+"tel": "+66-2-481-6000",
+"emg": "+66-81-914-5803"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_260/3"
+},
+{
+"iso": "TG",
+"ko": "토고",
+"en": "Togo",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_296/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"cholera",
+"polio",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_296/3"
+},
+{
+"iso": "TM",
+"ko": "투르크메니스탄",
+"en": "Turkmenistan",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_366/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 투르크메니스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "«А»,, ул. Азади 17, Aşgabat, 투르크메니스탄",
+"tel": "+993 12 94 72 86~8",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_366/3"
+},
+{
+"iso": "TN",
+"ko": "튀니지",
+"en": "Tunisia",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "알제리 접경지역(까세린주 샴비산 일대 포함), 리비아 접경지역 및 크사르 길랜 이남 사막지역 전역"
+},
+{
+"level": 2,
+"area": "1, 3단계 지정 지역을 제외한 지역"
+},
+{
+"level": 1,
+"area": "튀니스와 수도권 지역/비제르트 주/나불 주/수스 주/모나스티르 주 마흐디아 주/스팍스 주/제르바 주"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_233/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 튀니지 대한민국 대사관",
+"type": "대사관",
+"addr": "R7X9+4CV, Immeuble Bluesquare،, Avenue De La Bourse، 2،1053, 튀니지",
+"tel": "+216-71-198-595",
+"emg": "+216-99-567-040"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_233/3"
+},
+{
+"iso": "TR",
+"ko": "튀르키예공화국",
+"en": "Republic of Turkiye",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
+},
+{
+"level": 2,
+"area": "가지안테프,샨르우르파,툰젤리,엘라지즈,디야르바키르,마르딘,반,비틀리스"
+},
+{
+"level": 1,
+"area": "2,3단계 및 특별여행주의보 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_228/3",
+"notices": [
+{
+"title": "튀르키예 동남부 일부 지역 특별여행주의보 발령",
+"date": "2026-03-12",
+"url": "https://0404.go.kr/files/download/FILE_000000000100918/1"
+},
+{
+"title": "튀르키예 일부지역 1단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032283/1"
+}
+],
+"embassy": [
+{
+"name": "주 튀르키예공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "Güvenevler Mah Alaçam Sokak, Cinnah Cd. No.5, Çankaya/Ankara, 튀르키예",
+"tel": "+90-312-468-4820",
+"emg": "+90-533-203-6535"
+},
+{
+"name": "주 이스탄불 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Asker Ocagi Caddesi Suzer Plaza No:6 Kat:4 Elmadag Sisli/İstanbul",
+"tel": "(90) 212-368-8368",
+"emg": "(90) 534-053-3849"
+}
+],
+"diseases": [
+"cchf",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_228/3"
+},
+{
+"iso": "TT",
+"ko": "트리니다드토바고",
+"en": "Trinidad & Tobago",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_328/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 트리니다드토바고 대한민국 대사관",
+"type": "대사관",
+"addr": "#36 Elizabeth Street, St. Clair, Port of Spain, Trinidad and Tobago, W.I.",
+"tel": "1-868-622-9081",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_328/3"
+},
+{
+"iso": "PA",
+"ko": "파나마",
+"en": "Panama",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "콜롬비아 국경지역 40Km 지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_235/3",
+"notices": [
+{
+"title": "파나마(콜롬비아 국경지역 40Km) 3단계로 상향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032273/1"
+}
+],
+"embassy": [
+{
+"name": "주 파나마 대한민국 대사관",
+"type": "대사관",
+"addr": "The Towers Business Plaza, Piso 5, Calle 50, San Francisco, Ciudad de Panama",
+"tel": "+507-264-8203",
+"emg": "+82-2-3210-0404(유료)"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_235/3"
+},
+{
+"iso": "PY",
+"ko": "파라과이",
+"en": "Paraguay",
+"alarm": {
+"level": 2,
+"partial": false,
+"regions": [
+{
+"level": 2,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_237/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 파라과이 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. República Argentina 678, Asunción 001412 파라과이",
+"tel": "+595-21-605-401",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_237/3"
+},
+{
+"iso": "PK",
+"ko": "파키스탄",
+"en": "Pakistan",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "발루치스탄"
+},
+{
+"level": 3,
+"area": "2단계(여행자제), 4단계(여행금지) 지역을 제외한 전 지역"
+},
+{
+"level": 2,
+"area": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_239/3",
+"notices": [
+{
+"title": "파키스탄 발루치스탄 주 여행금지 발령",
+"date": "2026-08-31",
+"url": "https://0404.go.kr/files/download/FILE_000000000101257/1"
+}
+],
+"embassy": [
+{
+"name": "주 파키스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "Block 13 Street 29, Ramna 4 G-5/4 Diplomatic Enclave, Islamabad, 파키스탄",
+"tel": "+92-51-227-9380",
+"emg": "+92-301-854-6944"
+},
+{
+"name": "주 카라치 대한민국 분관",
+"type": "분관",
+"addr": "House No.101, 29th Street، off Khayaban-e-Muhafiz, D.H.A(Defence Housing Authority) Phase 6 , Karachi, 75500",
+"tel": "(92) 21-3585-3950",
+"emg": "(92) 333-223-7271"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"cholera",
+"cchf",
+"polio",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_239/3"
+},
+{
+"iso": "PG",
+"ko": "파푸아뉴기니",
+"en": "Papua New Guinea : PNG",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "서던 하일랜즈 주, 헬라 주"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_240/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 파푸아뉴기니독립국 대한민국 대사관",
+"type": "대사관",
+"addr": "G5F2+78C, Port Moresby National Capital District, 파푸아뉴기니",
+"tel": "+675-321-5822",
+"emg": "+675-7394-6778"
+}
+],
+"diseases": [
+"polio"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_240/3"
+},
+{
+"iso": "PS",
+"ko": "팔레스타인",
+"en": "Palestine",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+},
+{
+"level": 3,
+"area": "4단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/FILE_000000332193458/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 팔레스타인 대한민국 대표사무소",
+"type": "대표사무소",
+"addr": "5F Padico Building, 17 Al-Quds Street, Al masyoun, Ramallah",
+"tel": "(972) 2-240-2846",
+"emg": "(972) 50-528-8345"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/FILE_000000332193458/3"
+},
+{
+"iso": "PE",
+"ko": "페루",
+"en": "Peru",
+"alarm": {
+"level": 3,
+"partial": true,
+"regions": [
+{
+"level": 3,
+"area": "아야쿠초 주 : 라 마르, 우안타 지역/ 우앙카벨리카 주 : 츄르캄파, 타야카하 지역/ 쿠스코 주 : 라 콘벤시온 지역/ 후닌 주 : 사티포, 우안카요, 콘셉시온 지역"
+},
+{
+"level": 2,
+"area": "3단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_243/3",
+"notices": [
+{
+"title": "페루(타크나주) 2단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032281/1"
+}
+],
+"embassy": [
+{
+"name": "주 페루 대한민국 대사관",
+"type": "대사관",
+"addr": "Calle Guillermo Marconi 165, San Isidro 15076 페루",
+"tel": "(+51-1) 632-5000",
+"emg": "(+51) 998 787 454"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_243/3"
+},
+{
+"iso": "PL",
+"ko": "폴란드",
+"en": "Poland",
+"alarm": {
+"level": 2,
+"partial": true,
+"regions": [
+{
+"level": 2,
+"area": "우크라이나 접경 30KM지역"
+},
+{
+"level": 1,
+"area": "2단계 지정 지역을 제외한 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_246/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 폴란드 대한민국 대사관",
+"type": "대사관",
+"addr": "Szwoleżerów 6, 00-464 Warszawa, 폴란드",
+"tel": "(48-22) 559-2900~04",
+"emg": "+48-887-46-0600"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_246/3"
+},
+{
+"iso": "FR",
+"ko": "프랑스",
+"en": "France",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_248/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 프랑스 대한민국 대사관",
+"type": "대사관",
+"addr": "41 Rue Saint-Dominique, 75007 Paris, 프랑스",
+"tel": "+33-1-4753-0101",
+"emg": "+33-6-8028-5396"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_248/3"
+},
+{
+"iso": "FJ",
+"ko": "피지",
+"en": "Fiji",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_249/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 피지 대한민국 대사관",
+"type": "대사관",
+"addr": "City Center, Vanua House, Victoria Parade, Suva, 피지",
+"tel": "+679-330-0977",
+"emg": "+679-992-2186"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_249/3"
+},
+{
+"iso": "PH",
+"ko": "필리핀",
+"en": "Philippines",
+"alarm": {
+"level": 4,
+"partial": true,
+"regions": [
+{
+"level": 4,
+"area": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
+},
+{
+"level": 3,
+"area": "팔라완섬 2단계 지역(아볼란, 나라, 케손) 이남, 민다나오섬 일부(2단계 및 4단계 지역 제외)"
+},
+{
+"level": 2,
+"area": "1, 3, 4단계 지역을 제외한 지역 , 시아르가오주 및 다바오 카가얀데오로시, 라귄딩안 공항 및 N9 도로 일부"
+},
+{
+"level": 1,
+"area": "수빅시, 보라카이섬, 보홀섬, 세부막탄섬(라푸라푸시)"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_252/3",
+"notices": [
+{
+"title": "필리핀(팔라완주 일부지역) 2단계로 하향",
+"date": "2024-02-23",
+"url": "https://0404.go.kr/files/download/FILE_000000000032276/0"
+}
+],
+"embassy": [
+{
+"name": "주 필리핀 대한민국 대사관",
+"type": "대사관",
+"addr": "McKinley Town Center, 122 Upper McKinley Hl, Fort Bonifacio, Taguig, 1634 Metro Manila, 필리핀",
+"tel": "+63-2-8856-9210",
+"emg": "+63-917-817-5703"
+},
+{
+"name": "주 세부 대한민국 분관",
+"type": "분관",
+"addr": "12F Chinabank Corporate Center, Samar Loop, Cebu City, 6000 Cebu, 필리핀",
+"tel": "+63-32-231-1516",
+"emg": "+82-02-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_252/3"
+},
+{
+"iso": "HK",
+"ko": "홍콩",
+"en": "Hongkong",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/FILE_000000000006687/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 홍콩 대한민국 총영사관",
+"type": "총영사관",
+"addr": "홍콩 Admiralty, Harcourt Rd, 16號, Far East Finance Centre, 5/F",
+"tel": "(+852)2529-4141",
+"emg": "(+852)9731-0092"
+}
+],
+"diseases": [
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/FILE_000000000006687/3"
+},
+{
+"iso": "GD",
+"ko": "그레나다",
+"en": "Grenada",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_316/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_316/3"
+},
+{
+"iso": "NL",
+"ko": "네덜란드",
+"en": "Netherlands",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_21/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 네덜란드 대한민국 대사관",
+"type": "대사관",
+"addr": "Verlengde Tolweg 8, 2517 JV Den Haag, 네덜란드",
+"tel": "31-70-740-0200",
+"emg": "31-64-264-8412"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_21/3"
+},
+{
+"iso": "NP",
+"ko": "네팔연방",
+"en": "Nepal",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": {
+"note": "룸비니 주,코시 주,간다키 주,바그마티 주"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_22/3",
+"notices": [
+{
+"title": "네팔 일부지역 특별여행주의보 발령",
+"date": "2026-08-28",
+"url": "https://0404.go.kr/files/download/FILE_000000000101245/1"
+},
+{
+"title": "네팔 특별여행주의보 조정",
+"date": "2026-03-13",
+"url": "https://0404.go.kr/files/download/FILE_000000000100921/1"
+},
+{
+"title": "네팔 일부지역 특별여행주의보 연장",
+"date": "2025-12-11",
+"url": "https://0404.go.kr/files/download/FILE_000000000100670/1"
+}
+],
+"embassy": [
+{
+"name": "주 네팔 대한민국 대사관",
+"type": "대사관",
+"addr": "Kathmandu 44600 네팔",
+"tel": "(+977-1) 537-0172",
+"emg": "(+977) 98510-33178"
+}
+],
+"diseases": [
+"dengue",
+"cholera",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_22/3"
+},
+{
+"iso": "NO",
+"ko": "노르웨이",
+"en": "Norway",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_23/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 노르웨이 대한민국 대사관",
+"type": "대사관",
+"addr": "Inkognitogata 3, 0258 Oslo, Norway",
+"tel": "+47 2254 7090, 7091",
+"emg": "+47 9026 3544"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_23/3"
+},
+{
+"iso": "NZ",
+"ko": "뉴질랜드",
+"en": "New Zealand",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_25/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 뉴질랜드 대한민국 대사관",
+"type": "대사관",
+"addr": "Level 20, ANZ Centre, 171 Featherston Street, Wellington 6011, New Zealand",
+"tel": "+64-4-473-9073",
+"emg": "+64-21-0269-3271"
+},
+{
+"name": "주 오클랜드 대한민국 분관",
+"type": "분관",
+"addr": "12/205 Queen Street, Auckland Central, Auckland 1010 뉴질랜드",
+"tel": "+64-9-379-0818",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_25/3"
+},
+{
+"iso": "NU",
+"ko": "니우에",
+"en": "Niue",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/FILE_000000000008142/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/FILE_000000000008142/3"
+},
+{
+"iso": "TW",
+"ko": "대만",
+"en": "Taiwan",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_372/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 타이베이 대한민국 대표부",
+"type": "대표부",
+"addr": "No. 333, Section 1, Keelung Rd, Xinyi District, Taipei City, 대만 110",
+"tel": "+886-2-2758-8320",
+"emg": "+886-912-069-230"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_372/3"
+},
+{
+"iso": "DM",
+"ko": "도미니카연방",
+"en": "Dominica",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_369/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_369/3"
+},
+{
+"iso": "DE",
+"ko": "독일",
+"en": "Germany",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_34/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 독일 대한민국 대사관",
+"type": "대사관",
+"addr": "Stülerstraße 8-10, 10787 Berlin, 독일",
+"tel": "(49) 30-260-650",
+"emg": "+49 -(0)173 - 407-6943"
+},
+{
+"name": "주 프랑크푸르트 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Generalkonsulat der Republik Korea, Lyoner Str. 34, 60528 Frankfurt am Main, Germany",
+"tel": "+49-69-9567520",
+"emg": "+49-173-363-4854"
+},
+{
+"name": "주 함부르크 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Kaiser-Wilhelm-Str 9, 20355 Hamburg, Germany",
+"tel": "+49 40 650 677 600",
+"emg": "+82 2 3210 0404"
+},
+{
+"name": "주 독일 연방공화국 대한민국 대사관 본분관",
+"type": "대사관 본분관",
+"addr": "Godesberger Allee 142-148, 53175 Bonn, 독일",
+"tel": "+49 228-943-790",
+"emg": "+49 170-337-9105"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_34/3"
+},
+{
+"iso": "LV",
+"ko": "라트비아",
+"en": "Latvia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_344/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 라트비아 대한민국 대사관",
+"type": "대사관",
+"addr": "Jura Alunāna iela 2, Centra rajons, Rīga, LV-1010 라트비아",
+"tel": "+371 6732 4274",
+"emg": "+371 2573 5627"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_344/3"
+},
+{
+"iso": "LU",
+"ko": "룩셈부르크",
+"en": "Luxembourg",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_337/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_337/3"
+},
+{
+"iso": "MC",
+"ko": "모나코",
+"en": "Monaco",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_341/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_341/3"
+},
+{
+"iso": "MU",
+"ko": "모리셔스",
+"en": "Mauritius",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_61/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_61/3"
+},
+{
+"iso": "ME",
+"ko": "몬테네그로",
+"en": "Montenegro",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_290/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_290/3"
+},
+{
+"iso": "MD",
+"ko": "몰도바",
+"en": "Moldova",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_65/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_65/3"
+},
+{
+"iso": "BB",
+"ko": "바베이도스",
+"en": "Barbados",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_318/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_318/3"
+},
+{
+"iso": "BS",
+"ko": "바하마",
+"en": "Bahamas",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_339/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_339/3"
+},
+{
+"iso": "MK",
+"ko": "북마케도니아",
+"en": "North Macedonia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_368/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_368/3"
+},
+{
+"iso": "BG",
+"ko": "불가리아",
+"en": "Bulgaria",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_98/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 불가리아 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea, Srebarna Street 2V, Mobi Art Building, Floor 4, Sofia, Bulgaria.",
+"tel": "+359-2-971-2181",
+"emg": "+359-88-750-3270"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_98/3"
+},
+{
+"iso": "BN",
+"ko": "브루나이",
+"en": "Brunei",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_105/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 브루나이 대한민국 대사관",
+"type": "대사관",
+"addr": "Lot 24160, Simpang 336, Diplomatic Enclave, Jalan Kebangsaan, Kampong Kianggeh, Bandar Seri Begawan, Brunei Darussalam, BS8111",
+"tel": "+673 233-0248",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_105/3"
+},
+{
+"iso": "WS",
+"ko": "사모아",
+"en": "Samoa",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_112/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_112/3"
+},
+{
+"iso": "RS",
+"ko": "세르비아",
+"en": "Serbia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_287/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 세르비아 대한민국 대사관",
+"type": "대사관",
+"addr": "Miloša Savčića 4, Beograd 11040 세르비아",
+"tel": "+381-11-3674-225",
+"emg": "+82-2-3210-0404"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_287/3"
+},
+{
+"iso": "SC",
+"ko": "세이셸",
+"en": "Seychelles",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_291/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_291/3"
+},
+{
+"iso": "LC",
+"ko": "세인트루시아",
+"en": "St. Lucia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_321/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_321/3"
+},
+{
+"iso": "VC",
+"ko": "세인트빈센트그레나딘",
+"en": "St. Vincent & the Grenadines",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_322/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_322/3"
+},
+{
+"iso": "KN",
+"ko": "세인트키츠네비스",
+"en": "St. Kitts-Nevis",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_320/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_320/3"
+},
+{
+"iso": "SE",
+"ko": "스웨덴",
+"en": "Sweden",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_126/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 스웨덴 대한민국 대사관",
+"type": "대사관",
+"addr": "Laboratoriegatan 10, 115 27 Stockholm, Sweden",
+"tel": "+46 8 5458 9400",
+"emg": "+46-73-564-1648"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_126/3"
+},
+{
+"iso": "SK",
+"ko": "슬로바키아",
+"en": "Slovakia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_129/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 슬로바키아 대한민국 대사관",
+"type": "대사관",
+"addr": "Štúrova 16, 811 02 Bratislava, Slovak Republic",
+"tel": "+421-2-3307-0711",
+"emg": "+421-904-934-053"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_129/3"
+},
+{
+"iso": "SG",
+"ko": "싱가포르",
+"en": "Singapore",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_134/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 싱가포르 대한민국 대사관",
+"type": "대사관",
+"addr": "47 Scotts Road #08-00 Goldbell Towers, Singapore 228233",
+"tel": "(65) 6256-1188",
+"emg": "(65) 9654-3528"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_134/3"
+},
+{
+"iso": "IE",
+"ko": "아일랜드",
+"en": "Ireland",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_141/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 아일랜드 대한민국 대사관",
+"type": "대사관",
+"addr": "72 Merrion Square South, Dublin 2, D02 TW54.",
+"tel": "+353 (0)1 609 9111",
+"emg": "+82 (0)2 3210 0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_141/3"
+},
+{
+"iso": "AD",
+"ko": "안도라",
+"en": "Andorra",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_340/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_340/3"
+},
+{
+"iso": "AG",
+"ko": "앤티가바부다",
+"en": "Antigua and Barbuda",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_325/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_325/3"
+},
+{
+"iso": "EE",
+"ko": "에스토니아",
+"en": "Estonia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_154/3",
+"notices": [],
+"embassy": [],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_154/3"
+},
+{
+"iso": "SV",
+"ko": "엘살바도르",
+"en": "El Salvador",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": {
+"note": "전 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_157/3",
+"notices": [
+{
+"title": "특별여행주의보 연장(16개국)",
+"date": "2026-06-19",
+"url": ""
+},
+{
+"title": "엘살바도르 특별여행주의보 연장",
+"date": "2024-02-23",
+"url": ""
+}
+],
+"embassy": [
+{
+"name": "주 엘살바도르 대한민국 대사관",
+"type": "대사관",
+"addr": "Calle del mirador &, 87 Avenida Norte, San Salvador, 엘살바도르",
+"tel": "(503) 2263-9145",
+"emg": "(503) 7609-1117"
+}
+],
+"diseases": [
+"dengue",
+"zika",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_157/3"
+},
+{
+"iso": "UG",
+"ko": "우간다",
+"en": "Uganda",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": {
+"note": "전 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_166/3",
+"notices": [
+{
+"title": "에볼라바이러스병 확산 관련 우간다 특별여행주의보 발령",
+"date": "2026-05-22",
+"url": "https://0404.go.kr/files/download/FILE_000000000101000/1"
+}
+],
+"embassy": [
+{
+"name": "주 우간다 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea, Plot 14 Ternan Avenue, Nakasero, Kampala, Uganda",
+"tel": "+256-414-500-197",
+"emg": "+256-774-478-376"
+}
+],
+"diseases": [
+"ebola",
+"cholera",
+"cchf",
+"measles",
+"yellowfever"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_166/3"
+},
+{
+"iso": "UY",
+"ko": "우루과이",
+"en": "Uruguay",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_167/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 우루과이 대한민국 대사관",
+"type": "대사관",
+"addr": "Torre II, WTC, Av. Luis Alberto de Herrera 1248, 11300 Montevideo, Departamento de Montevideo, 우루과이",
+"tel": "(598) 2628-9374",
+"emg": "(598) 94-111-593"
+}
+],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_167/3"
+},
+{
+"iso": "UZ",
+"ko": "우즈베키스탄",
+"en": "Uzbekistan",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_168/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 우즈베키스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "Afrosiyob ko'chasi 7, 100029, Тоshkent, Toshkent, 우즈베키스탄",
+"tel": "+998-71-252- 3151",
+"emg": "+998-90-029-6963"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_168/3"
+},
+{
+"iso": "CZ",
+"ko": "체코",
+"en": "Czech",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_195/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 체코 대한민국 대사관",
+"type": "대사관",
+"addr": "Slavickova 5, 160 00 Praha 6-Bubenec, Czech Republic",
+"tel": "(420) 234-090-411",
+"emg": "(420) 725-352-420"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_195/3"
+},
+{
+"iso": "CV",
+"ko": "카보베르데",
+"en": "Cabo Verde",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_200/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_200/3"
+},
+{
+"iso": "KZ",
+"ko": "카자흐스탄",
+"en": "Kazakhstan",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_201/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 카자흐스탄 대한민국 대사관",
+"type": "대사관",
+"addr": "Embassy of the Republic of Korea to the Republic of Kazakhstan Obagan 5, Astana,010009 Kazakhstan",
+"tel": "+7-7172-572-100",
+"emg": "+7-705-757-9922"
+},
+{
+"name": "주 알마티 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Kaldayakov st. 66A, Bogenbai batyr st. corner, Almaty",
+"tel": "+7-727-291-0490/291-0449",
+"emg": "+7-777-705-6634"
+}
+],
+"diseases": [
+"cchf",
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_201/3"
+},
+{
+"iso": "CA",
+"ko": "캐나다",
+"en": "Canada",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_204/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 캐나다 대한민국 대사관",
+"type": "대사관",
+"addr": "150 Boteler St, Ottawa, ON K1N 5A6",
+"tel": "+1-613-244-5010",
+"emg": "+1-613-986-0482"
+},
+{
+"name": "주 토론토 대한민국 총영사관",
+"type": "총영사관",
+"addr": "555 Avenue Road, Toronto, Ontario M4V 2J7, Canada",
+"tel": "1-416-920-3809",
+"emg": "1-416-994-4490"
+},
+{
+"name": "주 밴쿠버 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Suite 1600, 1090 West Georgia St. Vancouver, BC Canada V6E 3V7",
+"tel": "+1-604-681-9581",
+"emg": "+1-604-313-0911"
+},
+{
+"name": "주 몬트리올 대한민국 총영사관 겸 주국제민간항공기구대표부",
+"type": "총영사관 겸 주국제민간항공기구대표부",
+"addr": "1250 Rene-Levesque Bld. West, Suite 3600(36층), Montreal Quebec, Canada, H3B 4W8",
+"tel": "+1-514-845-2555",
+"emg": "+1-514-261-4677"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_204/3"
+},
+{
+"iso": "CU",
+"ko": "쿠바",
+"en": "Cuba",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": {
+"note": "전 지역"
+},
+"map": "https://www.0404.go.kr/files/image/COUNTRY_327/3",
+"notices": [
+{
+"title": "쿠바 전역 특별여행주의보 발령",
+"date": "2026-05-20",
+"url": "https://0404.go.kr/files/download/FILE_000000000100994/1"
+},
+{
+"title": "쿠바 전역에 여행경보 2단계(여행자제) 발령",
+"date": "2026-02-13",
+"url": "https://0404.go.kr/files/download/FILE_000000000100785/1"
+},
+{
+"title": "쿠바 전역에 여행경보 1단계(여행유의) 발령",
+"date": "2025-11-12",
+"url": "https://0404.go.kr/files/download/FILE_000000000100605/1"
+}
+],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_327/3"
+},
+{
+"iso": "CK",
+"ko": "쿡제도",
+"en": "Cook Islands",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_330/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_330/3"
+},
+{
+"iso": "HR",
+"ko": "크로아티아",
+"en": "Croatia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_218/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 크로아티아 대한민국 대사관",
+"type": "대사관",
+"addr": "Ksaverska cesta 111/A-B, 10000 Zagreb, Croatia",
+"tel": "+385-1-4821-282",
+"emg": "02-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_218/3"
+},
+{
+"iso": "KG",
+"ko": "키르기즈공화국",
+"en": "Kyrgyz Republic",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_301/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 키르기즈공화국 대한민국 대사관",
+"type": "대사관",
+"addr": "35 Akhunbayev St, Bishkek, 키르기스스탄",
+"tel": "+996-312-57-00-55",
+"emg": "+996-500-579-773"
+}
+],
+"diseases": [
+"measles"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_301/3"
+},
+{
+"iso": "TO",
+"ko": "통가",
+"en": "Tonga",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_230/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_230/3"
+},
+{
+"iso": "TV",
+"ko": "투발루",
+"en": "Tuvalu",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_313/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_313/3"
+},
+{
+"iso": "PW",
+"ko": "팔라우",
+"en": "Palau",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_314/3",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_314/3"
+},
+{
+"iso": "PT",
+"ko": "포르투갈",
+"en": "Portugal",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_244/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 포르투갈 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. Miguel Bombarda 36-7, 1050-165 Lisboa",
+"tel": "(+351) 21-793-7200",
+"emg": "(+82) 2-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_244/3"
+},
+{
+"iso": "FI",
+"ko": "핀란드",
+"en": "Finland",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_251/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 핀란드 대한민국 대사관",
+"type": "대사관",
+"addr": "Pohjoinen Makasiinikatu 4 3rd Floor, 00130 Helsinki, 핀란드",
+"tel": "+358-9-2515-000",
+"emg": "+358-40-903-1021"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_251/3"
+},
+{
+"iso": "HU",
+"ko": "헝가리",
+"en": "Hungary",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_254/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 헝가리 대한민국 대사관",
+"type": "대사관",
+"addr": "Budapest, Andrássy út 109, 1062 헝가리",
+"tel": "+36-1-462-3080",
+"emg": "+36-30-550-9922"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_254/3"
+},
+{
+"iso": "AU",
+"ko": "호주",
+"en": "Australia",
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_255/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 호주 대한민국 대사관",
+"type": "대사관",
+"addr": "113 Empire Circuit, Yarralumla ACT 2600, Australia",
+"tel": "(61) 2-6270-4100",
+"emg": "(61) 408-815-922"
+},
+{
+"name": "주 시드니 대한민국 총영사관",
+"type": "총영사관",
+"addr": "Level 10, 44 Market Street Sydney NSW 2000",
+"tel": "(61) 2-9210-0200",
+"emg": "(82) 2-3210-0404"
+},
+{
+"name": "주 멜번 대한민국 분관",
+"type": "분관",
+"addr": "Level 10, 636 St kilda rd, Melbourne VIC 3004",
+"tel": "(61) 3-9533-3800",
+"emg": "(82) 2-3210-0404"
+}
+],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_255/3"
+},
+{
+"iso": "GP",
+"ko": "과들루프",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "NC",
+"ko": "뉴칼레도니아",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "MQ",
+"ko": "마르티니크",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "YT",
+"ko": "마요트",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": ""
+},
+{
+"iso": "VI",
+"ko": "미국령버진제도",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "BM",
+"ko": "버뮤다제도",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "BL",
+"ko": "생바르텔레미",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "MF",
+"ko": "세인트마틴섬",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "SX",
+"ko": "신트마르턴",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "AW",
+"ko": "아루바",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "AI",
+"ko": "안굴라",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "VG",
+"ko": "영국령버진제도",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "WF",
+"ko": "왈리,푸트나제도",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "TC",
+"ko": "터크스",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "TK",
+"ko": "토켈로",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "PR",
+"ko": "푸에르토리코",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+},
+{
+"iso": "RE",
+"ko": "프랑스(레위니옹섬)",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya"
+],
+"mapImg": ""
+},
+{
+"iso": "GF",
+"ko": "프랑스령기아나",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue",
+"chikungunya",
+"yellowfever"
+],
+"mapImg": ""
+},
+{
+"iso": "PF",
+"ko": "프랑스령폴리네시아",
+"en": null,
+"alarm": {
+"level": 0,
+"partial": false,
+"regions": []
+},
+"special": null,
+"map": "",
+"notices": [],
+"embassy": [],
+"diseases": [
+"dengue"
+],
+"mapImg": ""
+}
+]
+}

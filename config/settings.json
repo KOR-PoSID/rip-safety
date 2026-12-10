@@ -1,0 +1,16 @@
+{
+ "contact": {
+  "name": "우체국금융개발원 안전보건관리팀",
+  "tel": "",
+  "note": "출장 중 사고·질병 발생 시 연락"
+ },
+ "featured": [
+  "CN",
+  "VN",
+  "JP",
+  "US",
+  "PH",
+  "TH"
+ ],
+ "show_risk_map": true
+}
