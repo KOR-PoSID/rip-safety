@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-19",
-"special": "2026-12-19",
-"embassy": "2026-12-19",
-"quarantine": "2026-12-19",
-"notice": "2026-12-19"
+"alarm": "2026-12-22",
+"special": "2026-12-22",
+"embassy": "2026-12-22",
+"quarantine": "2026-12-22",
+"notice": "2026-12-22"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -493,6 +493,7 @@
 "diseases": [
 "dengue",
 "lassa",
+"ebola",
 "cholera",
 "polio",
 "measles",
@@ -1618,7 +1619,8 @@
 ],
 "diseases": [
 "dengue",
-"cholera"
+"cholera",
+"measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_75/3"
 },
@@ -4540,6 +4542,7 @@
 "diseases": [
 "dengue",
 "marburg",
+"ebola",
 "chikungunya",
 "cholera",
 "measles",
