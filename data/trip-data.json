@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-23",
-"special": "2026-12-23",
-"embassy": "2026-12-23",
-"quarantine": "2026-12-23",
-"notice": "2026-12-23"
+"alarm": "2026-12-24",
+"special": "2026-12-24",
+"embassy": "2026-12-24",
+"quarantine": "2026-12-24",
+"notice": "2026-12-24"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -577,15 +577,11 @@
 "en": "Niger",
 "alarm": {
 "level": 4,
-"partial": true,
+"partial": false,
 "regions": [
 {
 "level": 4,
-"area": "수도 니아메 제외 전 지역"
-},
-{
-"level": 3,
-"area": "니아메"
+"area": "전 지역"
 }
 ]
 },
@@ -661,7 +657,7 @@
 "type": "대사관",
 "addr": "Svanemøllevej 104, 2900 Hellerup, 덴마크",
 "tel": "+45 39 46 04 00",
-"emg": "+45 25 21 74 61"
+"emg": "+82-2-3210-0404"
 }
 ],
 "diseases": [],
@@ -688,7 +684,7 @@
 {
 "name": "주 도미니카공화국 대한민국 대사관",
 "type": "대사관",
-"addr": "Av Enriquillo 75, Santo Domingo, 도미니카 공화국",
+"addr": "Torre Forum, Av 27 de Febrero, Santo Domingo, 도미니카 공화국",
 "tel": "+1-809-482-6505",
 "emg": "+1-809-383-9091"
 }
@@ -1389,7 +1385,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": "+82-2-3210-0404"
+"emg": ""
 }
 ],
 "diseases": [
@@ -1846,7 +1842,7 @@
 "name": "주 방글라데시 대한민국 대사관",
 "type": "대사관",
 "addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
-"tel": "+880-2-5881-2088",
+"tel": "+880-2-5881-2088~90",
 "emg": "+880-175-563-9618"
 }
 ],
@@ -1897,11 +1893,15 @@
 "en": "Venezuela",
 "alarm": {
 "level": 3,
-"partial": false,
+"partial": true,
 "regions": [
 {
 "level": 3,
-"area": "전 지역"
+"area": "2단계 지정 지역 외 전 지역"
+},
+{
+"level": 2,
+"area": "수도구(카라카스), 미란다주, 라과이아주, 카라보보주, 야라쿠이주, 팔콘주, 라라주, 코헤데스주, 포르투게사주, 트루히요주, 메리다주, 누에바에스파르타주, 안소아테기주"
 }
 ]
 },
@@ -1920,7 +1920,7 @@
 "type": "대사관",
 "addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
 "tel": "+58-212-954-1270",
-"emg": "+58-412-261-0754"
+"emg": ""
 }
 ],
 "diseases": [
@@ -2195,18 +2195,27 @@
 "ko": "부르키나파소",
 "en": "Burkina Faso",
 "alarm": {
-"level": 3,
-"partial": false,
+"level": 4,
+"partial": true,
 "regions": [
 {
+"level": 4,
+"area": "3단계 지정 지역 외 전 지역"
+},
+{
 "level": 3,
-"area": "전 지역"
+"area": "와가두구, 보보디울라소"
 }
 ]
 },
 "special": null,
 "map": "https://www.0404.go.kr/files/image/COUNTRY_94/3",
 "notices": [
+{
+"title": "2026년도 하반기 여행경보 정기 조정",
+"date": "2026-12-22",
+"url": "https://0404.go.kr/files/download/FILE_000000000101434/1,https://0404.go.kr/files/download/FILE_000000000101434/2,https://0404.go.kr/files/download/FILE_000000000101434/3,https://0404.go.kr/files/download/FILE_000000000101434/4,https://0404.go.kr/files/download/FILE_000000000101434/5,https://0404.go.kr/files/download/FILE_000000000101434/6,https://0404.go.kr/files/download/FILE_000000000101434/7"
+},
 {
 "title": "부르키나파소 와가두구 및 보보디울라소에 3단계 여행경보(철수권고) 발령",
 "date": "2025-11-07",
@@ -4449,15 +4458,15 @@
 "regions": [
 {
 "level": 3,
-"area": "캄보디아-태국 국경 50km 이내,시하누크빌 시 ,캄폿 주 보코산 지역, 바벳 시, 포이펫 시,"
+"area": "캄보디아-태국 국경 50km 이내, 보코산 지역, 포이펫시"
 },
 {
 "level": 2,
-"area": "시하누크빌 주"
+"area": "시하누크빌주(시하누크빌시 포함), 바벳시"
 },
 {
 "level": 1,
-"area": "2․3 단계 발령 지역 외 전 지역"
+"area": "2단계 3단계 발령 지역 외 전역"
 }
 ]
 },
@@ -4651,11 +4660,11 @@
 "regions": [
 {
 "level": 3,
-"area": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
+"area": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
 },
 {
 "level": 2,
-"area": "3단계 지정 지역을 제외한 지역"
+"area": "3단계 지정 지역 외 전 지역"
 }
 ]
 },
@@ -4689,11 +4698,11 @@
 "regions": [
 {
 "level": 3,
-"area": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주"
+"area": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
 },
 {
 "level": 2,
-"area": "3단계 지정 지역을 제외한 지역"
+"area": "3단계 지정 지역 외 전 지역"
 }
 ]
 },
@@ -5178,7 +5187,7 @@
 {
 "name": "주 트리니다드토바고 대한민국 대사관",
 "type": "대사관",
-"addr": "#36 Elizabeth Street, St. Clair, Port of Spain, Trinidad and Tobago, W.I.",
+"addr": "36 Elizabeth Street, Port of Spain, 트리니다드 토바고",
 "tel": "1-868-622-9081",
 "emg": "+82-2-3210-0404"
 }
@@ -5434,6 +5443,35 @@
 "yellowfever"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_243/3"
+},
+{
+"iso": "PT",
+"ko": "포르투갈",
+"en": "Portugal",
+"alarm": {
+"level": 1,
+"partial": false,
+"regions": [
+{
+"level": 1,
+"area": "전 지역"
+}
+]
+},
+"special": null,
+"map": "https://www.0404.go.kr/files/image/COUNTRY_244/3",
+"notices": [],
+"embassy": [
+{
+"name": "주 포르투갈 대한민국 대사관",
+"type": "대사관",
+"addr": "Av. Miguel Bombarda 36-7, 1050-165 Lisboa",
+"tel": "(+351) 21-793-7200",
+"emg": "(+82) 2-3210-0404"
+}
+],
+"diseases": [],
+"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_244/3"
 },
 {
 "iso": "PL",
@@ -6723,30 +6761,6 @@
 "dengue"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_314/3"
-},
-{
-"iso": "PT",
-"ko": "포르투갈",
-"en": "Portugal",
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "https://www.0404.go.kr/files/image/COUNTRY_244/3",
-"notices": [],
-"embassy": [
-{
-"name": "주 포르투갈 대한민국 대사관",
-"type": "대사관",
-"addr": "Av. Miguel Bombarda 36-7, 1050-165 Lisboa",
-"tel": "(+351) 21-793-7200",
-"emg": "(+82) 2-3210-0404"
-}
-],
-"diseases": [],
-"mapImg": "https://www.0404.go.kr/files/image/COUNTRY_244/3"
 },
 {
 "iso": "FI",
