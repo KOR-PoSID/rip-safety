@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-24",
-"special": "2026-12-24",
-"embassy": "2026-12-24",
-"quarantine": "2026-12-24",
-"notice": "2026-12-24"
+"alarm": "2026-12-26",
+"special": "2026-12-26",
+"embassy": "2026-12-26",
+"quarantine": "2026-12-26",
+"notice": "2026-12-26"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -684,7 +684,7 @@
 {
 "name": "주 도미니카공화국 대한민국 대사관",
 "type": "대사관",
-"addr": "Torre Forum, Av 27 de Febrero, Santo Domingo, 도미니카 공화국",
+"addr": "Av Enriquillo 75, Santo Domingo, 도미니카 공화국",
 "tel": "+1-809-482-6505",
 "emg": "+1-809-383-9091"
 }
@@ -1385,7 +1385,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": ""
+"emg": "+82-2-3210-0404"
 }
 ],
 "diseases": [
@@ -1842,7 +1842,7 @@
 "name": "주 방글라데시 대한민국 대사관",
 "type": "대사관",
 "addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
-"tel": "+880-2-5881-2088~90",
+"tel": "+880-2-5881-2088",
 "emg": "+880-175-563-9618"
 }
 ],
@@ -1920,7 +1920,7 @@
 "type": "대사관",
 "addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
 "tel": "+58-212-954-1270",
-"emg": ""
+"emg": "+58-412-261-0754"
 }
 ],
 "diseases": [
@@ -2462,9 +2462,9 @@
 {
 "name": "주 세네갈 대한민국 대사관",
 "type": "대사관",
-"addr": "Immeuble Rahmane, Lot 12 Petite, Cor des Almadies, Dakar, 세네갈",
+"addr": "Ambassade de la République de Corée, L'immeuble Rahmane Lot 12, situé Direction Générale de l'ASECNA, Petite Corniche des Almadies, Dakar, Sénégal",
 "tel": "+221 33 824 06 72",
-"emg": "+221-77-639-51-09"
+"emg": "+221 77 639 5109"
 }
 ],
 "diseases": [
@@ -4660,7 +4660,7 @@
 "regions": [
 {
 "level": 3,
-"area": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
+"area": "폴롱, 텡그렐라, 음뱅게, 출로고, 분카니"
 },
 {
 "level": 2,
@@ -5187,7 +5187,7 @@
 {
 "name": "주 트리니다드토바고 대한민국 대사관",
 "type": "대사관",
-"addr": "36 Elizabeth Street, Port of Spain, 트리니다드 토바고",
+"addr": "#36 Elizabeth Street, St. Clair, Port of Spain, Trinidad and Tobago, W.I.",
 "tel": "1-868-622-9081",
 "emg": "+82-2-3210-0404"
 }
