@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-26",
-"special": "2026-12-26",
-"embassy": "2026-12-26",
-"quarantine": "2026-12-26",
-"notice": "2026-12-26"
+"alarm": "2026-12-27",
+"special": "2026-12-27",
+"embassy": "2026-12-27",
+"quarantine": "2026-12-27",
+"notice": "2026-12-27"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -684,7 +684,7 @@
 {
 "name": "주 도미니카공화국 대한민국 대사관",
 "type": "대사관",
-"addr": "Av Enriquillo 75, Santo Domingo, 도미니카 공화국",
+"addr": "Torre Forum, Av 27 de Febrero, Santo Domingo, 도미니카 공화국",
 "tel": "+1-809-482-6505",
 "emg": "+1-809-383-9091"
 }
@@ -2462,9 +2462,9 @@
 {
 "name": "주 세네갈 대한민국 대사관",
 "type": "대사관",
-"addr": "Ambassade de la République de Corée, L'immeuble Rahmane Lot 12, situé Direction Générale de l'ASECNA, Petite Corniche des Almadies, Dakar, Sénégal",
+"addr": "Immeuble Rahmane, Lot 12 Petite, Cor des Almadies, Dakar, 세네갈",
 "tel": "+221 33 824 06 72",
-"emg": "+221 77 639 5109"
+"emg": "+221-77-639-51-09"
 }
 ],
 "diseases": [
