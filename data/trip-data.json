@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-27",
-"special": "2026-12-27",
-"embassy": "2026-12-27",
-"quarantine": "2026-12-27",
-"notice": "2026-12-27"
+"alarm": "2026-12-28",
+"special": "2026-12-28",
+"embassy": "2026-12-28",
+"quarantine": "2026-12-28",
+"notice": "2026-12-28"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -684,7 +684,7 @@
 {
 "name": "주 도미니카공화국 대한민국 대사관",
 "type": "대사관",
-"addr": "Torre Forum, Av 27 de Febrero, Santo Domingo, 도미니카 공화국",
+"addr": "Av Enriquillo 75, Santo Domingo, 도미니카 공화국",
 "tel": "+1-809-482-6505",
 "emg": "+1-809-383-9091"
 }
@@ -1385,7 +1385,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": "+82-2-3210-0404"
+"emg": ""
 }
 ],
 "diseases": [
