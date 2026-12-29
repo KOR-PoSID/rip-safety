@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-29",
-"special": "2026-12-29",
-"embassy": "2026-12-29",
-"quarantine": "2026-12-29",
-"notice": "2026-12-29"
+"alarm": "2026-12-30",
+"special": "2026-12-30",
+"embassy": "2026-12-30",
+"quarantine": "2026-12-30",
+"notice": "2026-12-30"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -917,7 +917,7 @@
 {
 "name": "주 레바논 대한민국 대사관",
 "type": "대사관",
-"addr": "RGQW+XVP، Nadim Munla Bldg. Officers Club street,, Yarzeh 레바논",
+"addr": "Embassy of the Republic of Korea, Bldg.4, Elias Sarkis Road 1209, Yarzeh, Baabda P.O.Box 40-290 Baabda, Lebanon",
 "tel": "(961)5 922 846",
 "emg": "(961) 81 007 491"
 }
@@ -1019,7 +1019,7 @@
 {
 "name": "주 르완다 대한민국 대사관",
 "type": "대사관",
-"addr": "34 KG 13 Ave, Kigali, 르완다",
+"addr": "P.O. Box 6404, 34 KG 13 Ave(Golf Course Road), Nyarutarama, Kigali, Rwanda",
 "tel": "+250-252-577-577",
 "emg": "+82-2-3210-0404"
 }
@@ -1385,7 +1385,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": ""
+"emg": "+82-2-3210-0404"
 }
 ],
 "diseases": [
@@ -1842,7 +1842,7 @@
 "name": "주 방글라데시 대한민국 대사관",
 "type": "대사관",
 "addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
-"tel": "+880-2-5881-2088~90",
+"tel": "+880-2-5881-2088",
 "emg": "+880-175-563-9618"
 }
 ],
@@ -1920,7 +1920,7 @@
 "type": "대사관",
 "addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
 "tel": "+58-212-954-1270",
-"emg": ""
+"emg": "+58-412-261-0754"
 }
 ],
 "diseases": [
@@ -2552,9 +2552,9 @@
 {
 "name": "주 수단 대한민국 대사관",
 "type": "대사관",
-"addr": "3rd Floor, Building No.44, Palestine Road, New Maadi, Cairo. A.R.E, Egypt",
-"tel": "+20-2-2754-7340",
-"emg": "+82-2-3210-0404"
+"addr": "House No.55, Al-Jazira Street 56، Khartoum 2، الخرطوم 수단",
+"tel": "+20-2-2754-7340~1,3",
+"emg": "+82-2-6747-0404"
 }
 ],
 "diseases": [
@@ -2624,9 +2624,9 @@
 {
 "name": "주 스리랑카 대한민국 대사관",
 "type": "대사관",
-"addr": "98 Srimath Anagarika Dharmapala Mawatha, Colombo 00700 스리랑카",
+"addr": "No. 98, Dharmapala Mawatha, Colombo 7, Sri Lanka",
 "tel": "+94 -11-269-9036~9038",
-"emg": "+94-77-332-5676"
+"emg": "+82-2-3210-0404"
 }
 ],
 "diseases": [
@@ -4543,7 +4543,7 @@
 {
 "name": "주 케냐 대한민국 대사관",
 "type": "대사관",
-"addr": "Parklands, Misha Towers, Westlands Rd, Nairobi, 케냐",
+"addr": "1st & 2nd Floor, Misha Tower, 47 Westlands Road, P.O. Box 30455-00100, Nairobi, Kenya",
 "tel": "+254-20-361-5000",
 "emg": "+254 708 984 891"
 }
@@ -5830,7 +5830,7 @@
 {
 "name": "주 뉴질랜드 대한민국 대사관",
 "type": "대사관",
-"addr": "ANZ Centre Level 20/171 Featherston Street, Wellington Central, Wellington 6011 뉴질랜드",
+"addr": "Level 20, ANZ Centre, 171 Featherston Street, Wellington 6011, New Zealand",
 "tel": "+64-4-473-9073",
 "emg": "+64-21-0269-3271"
 },
