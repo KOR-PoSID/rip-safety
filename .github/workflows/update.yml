@@ -3,6 +3,7 @@ name: 국외출장 안내 페이지 자동 갱신
 on:
   schedule:
     - cron: '40 22 * * *'   # 매일 오전 7시 40분(한국 시간)
+    - cron: '37 21 * * *'   # 매일 오전 6시 37분(한국 시간)
   workflow_dispatch:
 
 permissions:
