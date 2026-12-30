@@ -1,0 +1,124 @@
+{
+ "_설명": [
+  "외교부 공공데이터의 공관 연락처가 틀렸거나 빠졌을 때 고치는 파일입니다.",
+  "고치기: overrides 에 공관 이름을 쓰고 addr(주소), tel(대표), emg(긴급)을 적습니다. 긴급번호가 따로 없으면 emg 를 \"\" 로 둡니다(화면에는 영사안전콜센터가 나옵니다).",
+  "숨기기: {\"hide\": true}   /   빠진 공관 넣기: add 에 나라 코드(iso)와 함께 적습니다.",
+  "틀린값: 고칠 당시 공공데이터에 있던 잘못된 대표번호입니다. 공공데이터가 바뀌면 실행 화면에 알림이 나옵니다.",
+  "긴급번호(emg)는 외교부 「현지연락처」 자료로 날마다 대조합니다. 여기에 emg 를 적으면 그 번호를 우선해서 씁니다."
+ ],
+ "확인일": "2026-12-30 (각 공관 누리집의 연락처와 대조)",
+ "overrides": {
+  "주 베트남 대한민국 대사관": {
+   "addr": "SQ4 Diplomatic Complex, Do Nhuan st., Xuan Dinh, Ha Noi",
+   "tel": "+84-24-3771-0404",
+   "emg": "+84-90-402-6126",
+   "틀린값": "+84-(0)236-3566-100"
+  },
+  "주 다낭 대한민국 총영사관": {
+   "addr": "Tang 3-4, Lo A1-2 Chuong Duong, P. Khue My, Q. Ngu Hanh Son, TP. Da Nang, Vietnam",
+   "tel": "+84-236-3566-100",
+   "emg": "",
+   "틀린값": "+84-(0)24-3831-5111"
+  },
+  "주 멕시코 대한민국 대사관": {
+   "addr": "Lope Díaz de Armendariz No.110, Col. Lomas Virreyes, C.P. 11000, México, CDMX",
+   "tel": "+52-55-5202-9866",
+   "emg": "+52-55-8581-2808",
+   "틀린값": "+53) 7204-0977, 0988"
+  },
+  "주 청두 대한민국 총영사관": {
+   "addr": "中国四川省成都市东御街18号百扬大厦14楼",
+   "tel": "+86-28-8616-5800",
+   "emg": "+86-139-8095-6348",
+   "틀린값": "+56-2-2729-3999"
+  },
+  "주 라고스 대한민국 분관": {
+   "addr": "26 Oyinkan Abayomi Dr, Ikoyi, Lagos, Nigeria",
+   "tel": "+234-201-466-2335",
+   "emg": "+234-906-877-4619",
+   "틀린값": "(+234) 810-389-0991"
+  }
+ },
+ "add": [
+  {
+   "iso": "CN",
+   "name": "주 광저우 대한민국 총영사관",
+   "type": "총영사관",
+   "addr": "No.18, Youlin Road 3, Chigang Consulate Area, Haizhu District, Guangzhou 510310 (广州市海珠区赤岗领事馆区友邻三路18号)",
+   "tel": "+86-20-2919-2999",
+   "emg": "+86-139-2247-3457"
+  },
+  {
+   "iso": "ID",
+   "name": "주 인도네시아 대한민국 대사관 발리 분관",
+   "type": "분관",
+   "addr": "Jl. Bypass Ngurah Rai No.243, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80361",
+   "tel": "+62-361-9588-040",
+   "emg": ""
+  },
+  {
+   "iso": "MY",
+   "name": "주 코타키나발루 대한민국 분관",
+   "type": "분관",
+   "addr": "L7.02, Level 7, Plaza Shell, 29 Jalan Tunku Abdul Rahman, 88000 Kota Kinabalu, Sabah",
+   "tel": "+60-88-206-110",
+   "emg": ""
+  },
+  {
+   "iso": "AU",
+   "name": "주 브리즈번 대한민국 출장소",
+   "type": "출장소",
+   "addr": "Level 1, 102 Adelaide St, Brisbane City QLD 4000",
+   "tel": "+61-7-3221-1440",
+   "emg": ""
+  },
+  {
+   "iso": "LT",
+   "name": "주 리투아니아 대한민국 대사관",
+   "type": "대사관",
+   "addr": "Liubarto g. 33, Vilnius, Lithuania 08117",
+   "tel": "+370-520-31202",
+   "emg": "+370-610-76201"
+  },
+  {
+   "iso": "SI",
+   "name": "주 슬로베니아 대한민국 대사관",
+   "type": "대사관",
+   "addr": "Slovenska cesta 54 12F, 1000 Ljubljana, Slovenia",
+   "tel": "+386-1-432-2120",
+   "emg": ""
+  },
+  {
+   "iso": "LU",
+   "name": "주 룩셈부르크 대한민국 대사관",
+   "type": "대사관",
+   "addr": "5 Rue Pierre d'Aspelt, L-1142 Luxembourg",
+   "tel": "+352-2699-7012",
+   "emg": "+352-621-523-488"
+  },
+  {
+   "iso": "EE",
+   "name": "주 에스토니아 대한민국 대사관",
+   "type": "대사관",
+   "addr": "Liivalaia 13, 4.korrus, 10118 Tallinn",
+   "tel": "+372-604-0100",
+   "emg": "+372-5906-8900"
+  },
+  {
+   "iso": "CU",
+   "name": "주 쿠바 대한민국 대사관",
+   "type": "대사관",
+   "addr": "5ta Avenida entre Calle 76 y 78, Edificio Barcelona, Oficina 301, Centro de Negocios Miramar, Playa, La Habana, Cuba",
+   "tel": "+53-7204-0977",
+   "emg": ""
+  },
+  {
+   "iso": "US",
+   "name": "주 필라델피아 대한민국 출장소",
+   "type": "출장소",
+   "addr": "2 Penn Center, 1500 John F. Kennedy Boulevard, Suite 1830, Philadelphia, PA 19102",
+   "tel": "+1-267-807-1830",
+   "emg": ""
+  }
+ ]
+}
