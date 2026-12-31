@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2026-12-30",
-"special": "2026-12-30",
-"embassy": "2026-12-30",
-"quarantine": "2026-12-30",
-"notice": "2026-12-30"
+"alarm": "2027-01-01",
+"special": "2027-01-01",
+"embassy": "2027-01-01",
+"quarantine": "2027-01-01",
+"notice": "2027-01-01"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -596,6 +596,7 @@
 ],
 "embassy": [],
 "diseases": [
+"dengue",
 "cholera",
 "polio",
 "measles",
@@ -630,7 +631,8 @@
 }
 ],
 "diseases": [
-"dengue"
+"dengue",
+"chikungunya"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_28/3"
 },
@@ -787,7 +789,6 @@
 "notices": [],
 "embassy": [],
 "diseases": [
-"dengue",
 "lassa",
 "measles",
 "yellowfever"
@@ -1259,6 +1260,7 @@
 ],
 "diseases": [
 "dengue",
+"chikungunya",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_56/3"
@@ -1289,6 +1291,7 @@
 "embassy": [],
 "diseases": [
 "dengue",
+"polio",
 "measles",
 "yellowfever"
 ],
@@ -1342,7 +1345,6 @@
 ],
 "diseases": [
 "dengue",
-"zika",
 "chikungunya",
 "measles"
 ],
@@ -1385,7 +1387,7 @@
 "type": "대사관",
 "addr": "41 Av. Mehdi Ben Barka, Rabat, 모로코",
 "tel": "+212(0)5 3775 1767",
-"emg": "+82-2-3210-0404"
+"emg": ""
 }
 ],
 "diseases": [
@@ -1423,6 +1425,7 @@
 "embassy": [],
 "diseases": [
 "dengue",
+"cchf",
 "measles",
 "yellowfever"
 ],
@@ -1508,7 +1511,6 @@
 "embassy": [],
 "diseases": [
 "dengue",
-"zika",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_309/3"
@@ -1567,7 +1569,6 @@
 }
 ],
 "diseases": [
-"plague",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_68/3"
@@ -1847,7 +1848,6 @@
 }
 ],
 "diseases": [
-"nipah",
 "dengue",
 "avianflu",
 "zika",
@@ -1881,7 +1881,6 @@
 "embassy": [],
 "diseases": [
 "dengue",
-"polio",
 "measles",
 "yellowfever"
 ],
@@ -1924,6 +1923,8 @@
 }
 ],
 "diseases": [
+"dengue",
+"zika",
 "chikungunya",
 "yellowfever"
 ],
@@ -2001,9 +2002,7 @@
 "emg": "+32-(0)476-45-7506"
 }
 ],
-"diseases": [
-"measles"
-],
+"diseases": [],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_87/3"
 },
 {
@@ -2256,7 +2255,7 @@
 "embassy": [],
 "diseases": [
 "dengue",
-"measles"
+"chikungunya"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_329/3"
 },
@@ -2352,6 +2351,7 @@
 }
 ],
 "diseases": [
+"dengue",
 "mers",
 "measles"
 ],
@@ -2425,7 +2425,9 @@
 "map": "https://www.0404.go.kr/files/image/COUNTRY_371/3",
 "notices": [],
 "embassy": [],
-"diseases": [],
+"diseases": [
+"dengue"
+],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_371/3"
 },
 {
@@ -2501,6 +2503,7 @@
 ],
 "embassy": [],
 "diseases": [
+"ebola",
 "chikungunya",
 "cholera",
 "polio",
@@ -2559,6 +2562,7 @@
 ],
 "diseases": [
 "dengue",
+"ebola",
 "cholera",
 "polio",
 "measles",
@@ -2662,7 +2666,9 @@
 "emg": "+41-(0)79-897-4086"
 }
 ],
-"diseases": [],
+"diseases": [
+"chikungunya"
+],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_127/3"
 },
 {
@@ -2757,6 +2763,7 @@
 "diseases": [
 "mers",
 "cholera",
+"polio",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_131/3"
@@ -2780,8 +2787,6 @@
 "notices": [],
 "embassy": [],
 "diseases": [
-"dengue",
-"measles",
 "yellowfever"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_292/3"
@@ -3394,7 +3399,6 @@
 "diseases": [
 "mers",
 "cholera",
-"polio",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_294/3"
@@ -3719,8 +3723,7 @@
 }
 ],
 "diseases": [
-"mers",
-"measles"
+"mers"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_177/3"
 },
@@ -4280,6 +4283,7 @@
 "notices": [],
 "embassy": [],
 "diseases": [
+"ebola",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_191/3"
@@ -4508,6 +4512,7 @@
 "diseases": [
 "dengue",
 "avianflu",
+"chikungunya",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_259/3"
@@ -4554,6 +4559,7 @@
 "ebola",
 "chikungunya",
 "cholera",
+"polio",
 "measles",
 "yellowfever"
 ],
@@ -4579,7 +4585,6 @@
 "embassy": [],
 "diseases": [
 "dengue",
-"chikungunya",
 "measles"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_331/3"
@@ -4660,7 +4665,7 @@
 "regions": [
 {
 "level": 3,
-"area": "폴롱, 텡그렐라, 음뱅게, 출로고, 분카니"
+"area": "폴롱, 텡그렐라, 음벵게, 출로고, 분카니"
 },
 {
 "level": 2,
@@ -4834,6 +4839,11 @@
 "map": "https://www.0404.go.kr/files/image/COUNTRY_327/3",
 "notices": [
 {
+"title": "쿠바 전역 여행경보 3단계(출국권고) 상향 조정 안내(12.28)",
+"date": "2026-12-30",
+"url": "https://0404.go.kr/files/download/FILE_000000000101442/1"
+},
+{
 "title": "쿠바 전역 특별여행주의보 발령",
 "date": "2026-05-20",
 "url": "https://0404.go.kr/files/download/FILE_000000000100994/1"
@@ -4842,11 +4852,6 @@
 "title": "쿠바 전역에 여행경보 2단계(여행자제) 발령",
 "date": "2026-02-13",
 "url": "https://0404.go.kr/files/download/FILE_000000000100785/1"
-},
-{
-"title": "쿠바 전역에 여행경보 1단계(여행유의) 발령",
-"date": "2025-11-12",
-"url": "https://0404.go.kr/files/download/FILE_000000000100605/1"
 }
 ],
 "embassy": [],
@@ -5227,7 +5232,7 @@
 {
 "name": "주 트리니다드토바고 대한민국 대사관",
 "type": "대사관",
-"addr": "#36 Elizabeth Street, St. Clair, Port of Spain, Trinidad and Tobago, W.I.",
+"addr": "36 Elizabeth Street, Port of Spain, 트리니다드 토바고",
 "tel": "1-868-622-9081",
 "emg": "+82-2-3210-0404"
 }
@@ -5397,13 +5402,11 @@
 "name": "주 파푸아뉴기니독립국 대한민국 대사관",
 "type": "대사관",
 "addr": "G5F2+78C, Port Moresby National Capital District, 파푸아뉴기니",
-"tel": "+675-321-5822",
-"emg": "+675-7394-6778"
+"tel": "+675-321-5822~5",
+"emg": "+675-7232-6688"
 }
 ],
-"diseases": [
-"polio"
-],
+"diseases": [],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_240/3"
 },
 {
@@ -5883,7 +5886,6 @@
 }
 ],
 "diseases": [
-"dengue",
 "chikungunya"
 ],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_372/3"
@@ -6057,9 +6059,7 @@
 "map": "https://www.0404.go.kr/files/image/COUNTRY_65/3",
 "notices": [],
 "embassy": [],
-"diseases": [
-"measles"
-],
+"diseases": [],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_65/3"
 },
 {
@@ -6489,9 +6489,7 @@
 "emg": "(598) 94-111-593"
 }
 ],
-"diseases": [
-"dengue"
-],
+"diseases": [],
 "mapImg": "https://www.0404.go.kr/files/image/COUNTRY_167/3"
 },
 {
@@ -6928,24 +6926,6 @@
 "mapImg": ""
 },
 {
-"iso": "VI",
-"ko": "미국령버진제도",
-"en": null,
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "",
-"notices": [],
-"embassy": [],
-"diseases": [
-"dengue"
-],
-"mapImg": ""
-},
-{
 "iso": "BM",
 "ko": "버뮤다제도",
 "en": null,
@@ -6964,80 +6944,8 @@
 "mapImg": ""
 },
 {
-"iso": "BL",
-"ko": "생바르텔레미",
-"en": null,
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "",
-"notices": [],
-"embassy": [],
-"diseases": [
-"dengue"
-],
-"mapImg": ""
-},
-{
 "iso": "MF",
 "ko": "세인트마틴섬",
-"en": null,
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "",
-"notices": [],
-"embassy": [],
-"diseases": [
-"dengue"
-],
-"mapImg": ""
-},
-{
-"iso": "SX",
-"ko": "신트마르턴",
-"en": null,
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "",
-"notices": [],
-"embassy": [],
-"diseases": [
-"dengue"
-],
-"mapImg": ""
-},
-{
-"iso": "AW",
-"ko": "아루바",
-"en": null,
-"alarm": {
-"level": 0,
-"partial": false,
-"regions": []
-},
-"special": null,
-"map": "",
-"notices": [],
-"embassy": [],
-"diseases": [
-"dengue"
-],
-"mapImg": ""
-},
-{
-"iso": "AI",
-"ko": "안굴라",
 "en": null,
 "alarm": {
 "level": 0,
