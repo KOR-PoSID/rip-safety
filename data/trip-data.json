@@ -2,11 +2,11 @@
 "sample": false,
 "partial": [],
 "updated": {
-"alarm": "2027-01-01",
-"special": "2027-01-01",
-"embassy": "2027-01-01",
-"quarantine": "2027-01-01",
-"notice": "2027-01-01"
+"alarm": "2027-01-02",
+"special": "2027-01-02",
+"embassy": "2027-01-02",
+"quarantine": "2027-01-02",
+"notice": "2027-01-02"
 },
 "contact": {
 "name": "우체국금융개발원 안전보건관리팀",
@@ -1843,7 +1843,7 @@
 "name": "주 방글라데시 대한민국 대사관",
 "type": "대사관",
 "addr": "4 Madani Avenue, Baridhara, Dhaka-1212 Bangladesh",
-"tel": "+880-2-5881-2088",
+"tel": "+880-2-5881-2088~90",
 "emg": "+880-175-563-9618"
 }
 ],
@@ -1919,7 +1919,7 @@
 "type": "대사관",
 "addr": "베네수엘라 Caracas, Av. Francisco de Miranda, Centro Lido, Torre B, Piso 9, Ofic.91-92-B",
 "tel": "+58-212-954-1270",
-"emg": "+58-412-261-0754"
+"emg": ""
 }
 ],
 "diseases": [
@@ -5232,7 +5232,7 @@
 {
 "name": "주 트리니다드토바고 대한민국 대사관",
 "type": "대사관",
-"addr": "36 Elizabeth Street, Port of Spain, 트리니다드 토바고",
+"addr": "#36 Elizabeth Street, St. Clair, Port of Spain, Trinidad and Tobago, W.I.",
 "tel": "1-868-622-9081",
 "emg": "+82-2-3210-0404"
 }
